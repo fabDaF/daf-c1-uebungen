@@ -602,6 +602,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .sp-intro { color: var(--sp-muted); line-height: 1.6; margin: 0 0 14px; }
 .sp-cue .sp-luecke:empty { display: none; }
 #sec-sprechen { padding: 0 0 10px; }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -655,7 +658,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   <div style="padding: 28px 30px;">
 
     <h2>📖 Entdecke die Regel selbst</h2>
-    <div class="entdeck-intro">
+    <div class="entdeck-intro fb-entdeck-sticky">
       <h3>🤔 Modalverben mit subjektiver Bedeutung</h3>
       <p>Modalverben können nicht nur Notwendigkeit oder Möglichkeit ausdrücken — sie können auch die <em>Haltung des Sprechers</em> zur Aussage signalisieren: Wie sicher ist er? Behauptet er nur, was andere sagen? Wie viel räumt er der Vermutung Wahrscheinlichkeit ein? Lies die Satzpaare und vergleiche.</p>
     </div>

@@ -591,6 +591,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .sp-intro { color: var(--sp-muted); line-height: 1.6; margin: 0 0 14px; }
 .sp-cue .sp-luecke:empty { display: none; }
 #sec-sprechen { padding: 0 0 10px; }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -641,7 +644,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   <img src="https://images.pexels.com/photos/1591056/pexels-photo-1591056.jpeg?auto=compress&cs=tinysrgb&w=1000&h=180&fit=crop" class="tab-banner" alt="Satzarchitektur">
   <div class="sec-inner">
     <h2>📖 Entdecken</h2>
-    <div class="entdeck-intro">
+    <div class="entdeck-intro fb-entdeck-sticky">
       <h3>Betrachte diese Varianten — wo stehen die markierten Elemente?</h3>
       <p>Die Kommission hat <span class="hl">den Bericht</span> <span class="hl">nach eingehender Prüfung</span> verabschiedet.
          &nbsp;→&nbsp; Die Kommission hat den Bericht verabschiedet, <span class="hl">nach eingehender Prüfung</span>.</p>

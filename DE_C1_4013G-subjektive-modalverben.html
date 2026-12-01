@@ -603,6 +603,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .sp-intro { color: var(--sp-muted); line-height: 1.6; margin: 0 0 14px; }
 .sp-cue .sp-luecke:empty { display: none; }
 #sec-sprechen { padding: 0 0 10px; }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -656,7 +659,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCI+CjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI2VlZjBmYiIvPgo8ZyBmaWxsPSJub25lIiBzdHJva2U9IiM3NjRiYTIiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iMC4yNSI+CjxsaW5lIHgxPSIwIiB5MT0iNTAiIHgyPSIxMjAwIiB5Mj0iNTAiLz48bGluZSB4MT0iMCIgeTE9IjEwMCIgeDI9IjEyMDAiIHkyPSIxMDAiLz48bGluZSB4MT0iMCIgeTE9IjE1MCIgeDI9IjEyMDAiIHkyPSIxNTAiLz4KPC9nPgo8ZyBmb250LWZhbWlseT0iR2VvcmdpYSwgc2VyaWYiIGZvbnQtc2l6ZT0iMzIiIGZpbGw9IiM2NjdlZWEiIG9wYWNpdHk9IjAuOSI+CjxyZWN0IHg9IjkwIiB5PSI2MCIgd2lkdGg9IjE1MCIgaGVpZ2h0PSI2MCIgcng9IjEyIiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjciLz4KPHRleHQgeD0iMTIwIiB5PSIxMDAiPm11c3M8L3RleHQ+CjxyZWN0IHg9IjMwMCIgeT0iOTAiIHdpZHRoPSIxNjAiIGhlaWdodD0iNjAiIHJ4PSIxMiIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC43Ii8+Cjx0ZXh0IHg9IjMyOCIgeT0iMTMwIj5kw7xyZnRlPC90ZXh0Pgo8cmVjdCB4PSI1MjAiIHk9IjUwIiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjYwIiByeD0iMTIiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuNyIvPgo8dGV4dCB4PSI1NDgiIHk9IjkwIj5rw7ZubnRlPC90ZXh0Pgo8cmVjdCB4PSI3NTAiIHk9IjEwMCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSI2MCIgcng9IjEyIiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjciLz4KPHRleHQgeD0iNzg1IiB5PSIxNDAiPnNvbGw8L3RleHQ+CjxyZWN0IHg9Ijk0MCIgeT0iNjAiIHdpZHRoPSIxMzAiIGhlaWdodD0iNjAiIHJ4PSIxMiIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC43Ii8+Cjx0ZXh0IHg9Ijk3NSIgeT0iMTAwIj53aWxsPC90ZXh0Pgo8L2c+Cjwvc3ZnPg==" alt="Die Vermutungs-Skala: muss, dürfte, könnte, soll, will">
     <div class="sec-inner">
       <div class="section-title">📖 Entdecke die Regel selbst</div>
-      <div class="entdeck-intro">
+      <div class="entdeck-intro fb-entdeck-sticky">
         <h3>👀 Sätze aus den beiden Lektionen — was fällt auf?</h3>
         <p>Die Deutung <span class="hl">dürfte</span> sich kaum je direkt beweisen lassen.</p>
         <p>Vergangenheit, Gegenwart und Zukunft <span class="hl">könnten</span> gleichermaßen existieren.</p>
