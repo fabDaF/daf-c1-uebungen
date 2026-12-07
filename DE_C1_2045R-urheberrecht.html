@@ -650,6 +650,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -716,7 +743,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Was geschützt ist und was frei — Eine Einführung in Urheberrecht und Creative Commons</div>
       <div class="section-sub">Eine rechts­kulturelle Hintergrundanalyse über das Spannungsfeld zwischen Schutz und Offenheit, Lizenzbausteinen und KI-Training.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Wer 2026 ein Foto von Caspar David Friedrichs <em>Wanderer über dem Nebelmeer</em> in eine Präsentation einbaut, darf das ohne Frage tun: Friedrich starb 1840, das Werk ist seit fast zwei Jahrhunderten <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">gemeinfrei</span>. Wer dasselbe mit einem Foto eines lebenden Künstlers tut, riskiert dagegen eine Abmahnung — denn das deutsche <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Urheberrecht</span> schützt Werke 70 Jahre über den Tod des Urhebers hinaus. Diese einfache Linie zwischen geschützt und frei ist das Fundament des modernen Urheberrechts. Sie ist gleichzeitig eines der heikelsten Kapitel der digitalen Kultur.</p>
 
         <h3>Das deutsche Urheberrecht — kurz erklärt</h3>
@@ -734,13 +762,13 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Die größte Schlagzeile der jüngeren Urheberrechts­diskussion betrifft die generative Künstliche Intelligenz. Modelle wie GPT, Claude, Gemini, Stable Diffusion und Midjourney wurden mit Milliarden urheberrechtlich geschützter Texte und Bilder trainiert — meist ohne ausdrückliche Lizenz. Im Dezember 2023 verklagte die <em>New York Times</em> OpenAI und Microsoft wegen unautorisierter Nutzung ihrer Artikel als <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">KI-Trainingsdaten</span>. Im Februar 2024 schloss sich Getty Images mit einer ähnlichen Klage gegen Stability AI an. Im April 2025 erließ das Hamburger Landgericht ein erstes Grundsatzurteil zugunsten der Verlage; ein Berufungsverfahren läuft. Die Frage, ob KI-Konzerne urheberrechtlich geschützte Werke als <em>fair use</em> betrachten dürfen oder Lizenzgebühren zahlen müssen, wird die Rechtsprechung der nächsten Jahre prägen — und das Geschäftsmodell der KI-Konzerne grundlegend mit beeinflussen.</p>
 
         <h3>Plagiate in Politik und Wissenschaft</h3>
-        <p>Das Urheberrecht überschneidet sich mit der akademischen Plagiatsdebatte. Die deutsche Politik kennt das Phänomen schwer aus den Affären der 2010er-Jahre: Karl-Theodor zu Guttenberg trat 2011 als Bundesverteidigungs­minister zurück, nachdem nachgewiesen worden war, dass weite Teile seiner Doktorarbeit aus fremden Texten ohne Quellenangabe übernommen waren. Annette Schavan verlor 2013 ihren Doktortitel und ihr Ministeramt aus ähnlichen Gründen. Die Vorwürfe wurden öffentlich gemacht durch das Plattform-Projekt VroniPlag, das seit 2011 Plagiate kollaborativ dokumentiert. Im Frühjahr 2025 hat das Format eine zweite Welle erlebt, weil KI-Texterkennungs­tools nun systematisch geprüft werden können. Plagiat bleibt akademisch das schwerste Vergehen; es ist die direkte Verletzung des Urheberrechts in Form der Aneignung.</p>
+        <p>Das Urheberrecht überschneidet sich mit der akademischen Plagiatsdebatte. Die deutsche Politik kennt das Phänomen gut aus den Affären der 2010er-Jahre: Karl-Theodor zu Guttenberg trat 2011 als Bundesverteidigungs­minister zurück, nachdem nachgewiesen worden war, dass weite Teile seiner Doktorarbeit aus fremden Texten ohne Quellenangabe übernommen waren. Annette Schavan verlor 2013 ihren Doktortitel und ihr Ministeramt aus ähnlichen Gründen. Die Vorwürfe wurden öffentlich gemacht durch das Plattform-Projekt VroniPlag, das seit 2011 Plagiate kollaborativ dokumentiert. Im Frühjahr 2025 hat das Format eine zweite Welle erlebt, weil Texte mit KI-Texterkennungs­tools nun systematisch geprüft werden können. Plagiat bleibt akademisch das schwerste Vergehen; es ist die direkte Verletzung des Urheberrechts in Form der Aneignung.</p>
 
         <h3>Eine kulturpolitische Frage</h3>
         <p>Hinter dem Urheberrecht steckt eine alte kulturpolitische Frage: Wem gehört das, was Menschen schaffen? Die Antwort hat sich über die Jahrhunderte verschoben. Vor 1710 gab es kein Urheberrecht — wer ein Buch nachdruckte, war frei. Mit dem englischen <em>Statute of Anne</em> 1710 entstand erstmals ein gesetzlich gewährtes Verlagsrecht. Im 19. Jahrhundert wurde es schrittweise zum Schöpferrecht erweitert — der Urheber als Person trat ins Zentrum. Heute streiten wir um die Verlängerung dieser Schutzfristen, die seit 1998 in den USA und Europa bei 70 Jahren liegen. Manche Stimmen — Lessig selbst, aber auch der Berliner Rechtswissenschaftler Reto Hilty — fordern eine Verkürzung auf 50 oder gar 25 Jahre. Andere, vor allem Verleger und Erben großer Autoren, plädieren für längere Fristen. Der Streit ist der gleiche wie 1710 — nur die Werkzeuge sind digitaler.</p>
 
         <h3>Bilanz: Schutz und Offenheit gehören zusammen</h3>
-        <p>Was bleibt, ist die Einsicht, dass Urheberrecht und Offenheit keine Gegensätze sind, sondern zwei Seiten eines kulturellen Vertrags. Schutz ermöglicht es Schöpfern, von ihrer Arbeit zu leben. Offenheit ermöglicht es der Gesellschaft, auf vorhandenem Wissen aufzubauen. Creative Commons hat gezeigt, dass beides nebeneinander funktioniert — wenn die Lizenzlogik klar genug ist, dass jeder versteht, was er darf. Wer 2026 fotografiert, schreibt oder filmt, sollte zumindest wissen, dass es zwei Wege gibt: das klassische <em>alle Rechte vorbehalten</em> und das modulare <em>einige Rechte vorbehalten</em>. Welcher der richtige ist, hängt vom Werk und vom Zweck ab. Eine Wahl, die jeder Schöpfer heute bewusst treffen sollte.</p>
+        <p>Was bleibt, ist die Einsicht, dass Urheberrecht und Offenheit keine Gegensätze sind, sondern zwei Seiten eines kulturellen Vertrags. Schutz ermöglicht es Schöpfern, von ihrer Arbeit zu leben. Offenheit ermöglicht es der Gesellschaft, auf vorhandenem Wissen aufzubauen. Creative Commons hat gezeigt, dass beides nebeneinander funktioniert — wenn die Lizenzlogik klar genug ist, dass jeder versteht, was er darf. Wer 2026 fotografiert, schreibt oder filmt, sollte zumindest wissen, dass es zwei Wege gibt: das klassische <em>alle Rechte vorbehalten</em> und das modulare <em>einige Rechte vorbehalten</em>. Welcher der richtige ist, hängt vom Werk und vom Zweck ab. Eine Wahl, die sich jeder Schöpfer heute gut <span class="idiom idiom-ende" data-nr="3" tabindex="0" role="button">durch den Kopf gehen lassen</span> sollte.</p>
       </div>
     </div>
   </div>
@@ -1110,6 +1138,7 @@ var WORTSCHATZ = [
   { id:12, type:"adj", en:"💼 commercial",                            artikel:"",    de:"kommerziell",           plural:"–" },
   { id:13, type:"v", en:"🛡️ to protect, secure (a right)",              artikel:"",    de:"schützen",              plural:"–" },
   { id:14, type:"v", en:"📤 to license (a work)",                     artikel:"",    de:"lizenzieren",           plural:"–" }
+ ,{"id": "rw3", "type": "p", "en": "💬 to think sth. over", "de": "durch den Kopf gehen lassen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2421,6 +2450,7 @@ var SP_DATA = [
   ],
   "loesung": "lizenzieren"
  }
+ ,{"cue": "💬 to think sth. over", "luecke": "", "ok": ["lass|kopf", "ließ|kopf", "gelassen|kopf"], "loesung": "durch den Kopf gehen lassen (über etwas in Ruhe nachdenken)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2594,6 +2624,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 3, "grundform": "sich etw. durch den Kopf gehen lassen", "bedeutung": "über etwas in Ruhe nachdenken", "bild": "Ein Gedanke wandert eine Weile durch den Kopf.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Lassen Sie sich das Angebot bis Montag durch den Kopf gehen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

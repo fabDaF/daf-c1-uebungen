@@ -650,6 +650,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -716,7 +743,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Die Aura ist verschwunden — Walter Benjamin und das Original im Zeitalter der Kopien</div>
       <div class="section-sub">Eine philosophiehistorische Hintergrundanalyse über Benjamins Aufsatz von 1935 und die Frage, was vom Original übrig bleibt, wenn alles kopierbar ist.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Es gibt einen kurzen Aufsatz aus dem Jahr 1935, der die Diskussion über Kunst, Bild und Massenmedien bis heute prägt. Walter Benjamin, jüdisch-deutscher Philosoph, schrieb ihn im Pariser Exil; gedruckt wurde er erstmals in der <em>Zeitschrift für Sozialforschung</em> auf Französisch. Der Titel: <em>Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit</em>. Der Aufsatz fragt, was eigentlich passiert, wenn man ein Bild, eine Statue oder eine Komposition beliebig oft kopieren kann — und seine Antwort hat sich in den letzten neunzig Jahren als bemerkenswert haltbar erwiesen.</p>
 
         <h3>Wer war Walter Benjamin?</h3>
@@ -737,7 +765,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Was den Aufsatz so haltbar macht, ist seine politische Klammer. Benjamin schrieb 1935 unter dem Eindruck des aufsteigenden Faschismus, der die Massenmedien entdeckt hatte. Riefenstahls Filme, Hitlers Reden vor riesigen Lautsprechertürmen, die Bildpropaganda in Wochenschauen — all das nutzte die technische Reproduzierbarkeit für politische Mobilisierung. Benjamin sah klar, dass die Massenmedien zwei entgegengesetzte Möglichkeiten eröffnen: die ästhetisierte Politik des Faschismus (Krieg als großes Bild) und die politisierte Kunst des Sozialismus (Bilder, die zur Veränderung aufrufen). Welche der beiden sich durchsetzt, hängt nicht an der Technik selbst, sondern an ihrer gesellschaftlichen Einbettung. Diese Einsicht ist im Zeitalter sozialer Medien aktueller denn je.</p>
 
         <h3>Was die Digitalisierung hinzufügt</h3>
-        <p>Wäre Benjamin 2026 noch am Leben, hätte er ein neues Kapitel hinzuzufügen. Die digitale Reproduktion potenziert das, was die analoge begann. Eine Aufnahme der Mona Lisa lässt sich in zehn Sekunden auf jedes Smartphone der Welt laden, beliebig oft kopieren, mit Filtern verändern, in soziale Medien einspeisen. NFT-Kunst hat seit 2021 versucht, künstliche Verknappung digital wiederherzustellen — mit ambivalentem Erfolg: Der NFT-Markt ist zwischen 2022 und 2024 auf weniger als zehn Prozent seines Spitzenniveaus geschrumpft. Generative KI-Bilder erzeugen seit 2023 eine neue Klasse von Werken, die nicht einmal mehr ein Original haben — sie sind Reproduktionen ohne Ursprung. Was Benjamin diagnostizierte, ist ungebrochen: Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Aura</span> wird schwächer, je leichter das Werk reproduzierbar ist.</p>
+        <p>Wäre Benjamin 2026 noch am Leben, hätte er ein neues Kapitel hinzuzufügen. Die digitale Reproduktion <span class="idiom idiom-ende" data-nr="79" tabindex="0" role="button">treibt auf die Spitze</span>, was die analoge begann. Eine Aufnahme der Mona Lisa lässt sich in zehn Sekunden auf jedes Smartphone der Welt laden, beliebig oft kopieren, mit Filtern verändern, in soziale Medien einspeisen. NFT-Kunst hat seit 2021 versucht, künstliche Verknappung digital wiederherzustellen — mit ambivalentem Erfolg: Der NFT-Markt ist zwischen 2022 und 2024 auf weniger als zehn Prozent seines Spitzenniveaus geschrumpft. Generative KI-Bilder erzeugen seit 2023 eine neue Klasse von Werken, die nicht einmal mehr ein Original haben — sie sind Reproduktionen ohne Ursprung. Was Benjamin diagnostizierte, ist ungebrochen: Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Aura</span> wird schwächer, je leichter das Werk reproduzierbar ist.</p>
 
         <h3>Was bleibt vom Original</h3>
         <p>Trotz aller technischen Verfügbarkeit reisen 2024 nach Angaben des Louvre rund 8,7 Millionen Menschen jährlich nach Paris, um die echte Mona Lisa für durchschnittlich 38 Sekunden zu sehen. Das Original behält also einen Pull, den die Reproduktion nicht hat — gerade <em>weil</em> es das Original ist. Benjamins These ist damit nicht widerlegt, sondern feiner gezeichnet: Die Aura verschwindet nicht, sie wird zum Knappheitsgut. Wer das Original sieht, sieht nicht mehr Bedeutung, aber er sieht sich selbst als jemand, der das Original gesehen hat. Damit kehrt die Aura auf merkwürdige Weise zurück — als Erlebnisversprechen einer Erfahrung, die sich von keinem Bildschirm einfangen lässt. Es ist die kleinste, aber zähste Restmenge des Originals: die Tatsache, einmal davor gestanden zu haben.</p>
@@ -1124,6 +1152,7 @@ var WORTSCHATZ = [
   { id:12, type:"v", en:"🎯 to capture, to grasp (intellectually)",     artikel:"",    de:"erfassen",              plural:"–" },
   { id:13, type:"v", en:"🚀 to accelerate",                              artikel:"",    de:"beschleunigen",         plural:"–" },
   { id:14, type:"v", en:"💡 to enable, to qualify someone for",          artikel:"",    de:"befähigen",             plural:"–" }
+ ,{"id": "rw79", "type": "p", "en": "💬 to take sth. to extremes", "de": "auf die Spitze treiben", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2435,6 +2464,7 @@ var SP_DATA = [
   ],
   "loesung": "befähigen"
  }
+ ,{"cue": "💬 to take sth. to extremes", "luecke": "", "ok": ["treib|spitze", "trieb|spitze", "getrieben|spitze"], "loesung": "auf die Spitze treiben (etwas bis zum Extrem steigern)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2608,6 +2638,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 79, "grundform": "etw. auf die Spitze treiben", "bedeutung": "etwas bis zum Extrem steigern", "bild": "Man treibt etwas so weit hinauf, bis es ganz oben auf der Spitze steht.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Mit seiner Kritik hat er den Streit auf die Spitze getrieben."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

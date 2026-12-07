@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,34 +646,35 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Friedrich-Wanderer zur UNESCO-Liste — Eine Geschichte der Sächsischen Schweiz</div>
       <div class="section-sub">Eine geologisch-kulturhistorische Hintergrundanalyse zum Elbsandsteingebirge und seiner Wirkung auf die Kunst.</div>
-      <div class="lese-text"><p>Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sächsische Schweiz</span> ist eine deutsche Landschaft, die zwei berühmte Geschichten erzählt: eine geologische, die 100 Millionen Jahre umfasst, und eine kulturelle, die in der deutschen Romantik des frühen 19. Jahrhunderts ihren Höhepunkt fand. Der Name selbst ist eine sympathische Übertreibung — geprägt 1768 von zwei jungen Schweizer Malern, Adrian Zingg und Anton Graff, die als Hochschullehrer an die Dresdner Kunstakademie berufen wurden und die nahe Felsenlandschaft <em>so wie zu Hause</em> empfanden. Der Name blieb. Die Landschaft entdeckte er sich selbst neu — als Ort der Romantik, des Kletterns, des Naturschutzes.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sächsische Schweiz</span> ist eine deutsche Landschaft, die zwei berühmte Geschichten erzählt: eine geologische, die 100 Millionen Jahre umfasst, und eine kulturelle, die in der deutschen Romantik des frühen 19. Jahrhunderts ihren Höhepunkt fand. Der Name selbst ist eine sympathische Übertreibung — geprägt 1768 von zwei jungen Schweizer Malern, Adrian Zingg und Anton Graff, die als Hochschullehrer an die Dresdner Kunstakademie berufen wurden und die nahe Felsenlandschaft <em>so wie zu Hause</em> empfanden. Der Name blieb. Die Landschaft wurde neu entdeckt — als Ort der Romantik, des Kletterns, des Naturschutzes.</p>
 
 <h3>Geologie — 100 Millionen Jahre Sandstein</h3>
 <p>Vor 100 Millionen Jahren, in der mittleren Kreidezeit, bedeckte ein flaches Meer das heutige Sachsen, Böhmen und das nördliche Mitteleuropa. Quarzsand wurde am Meeresgrund abgelagert; über Millionen Jahre verfestigte er sich zu Sandstein — bis 600 m mächtig. Vor etwa 60 Millionen Jahren begann die alpidische Gebirgsbildung; die afrikanische Platte schob sich nordwärts; die Sandsteinplatte wurde teils gehoben, teils gebrochen. Erosion durch Wasser und Wind formte über die Eiszeiten die heutige Landschaft: das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Elbsandsteingebirge</span> mit Tafelbergen, tiefen Schluchten, freistehenden Türmen. Die Elbe selbst hat sich in den vergangenen 5 Millionen Jahren etwa 200 m tief in den Sandstein eingeschnitten.</p>
 
 <h3>Tafelberge und Felstürme</h3>
-<p>Charakteristisch sind die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Tafelberge</span> — flach geformte Berge mit senkrechten Wänden. Königstein (361 m), Lilienstein (415 m), Pfaffenstein (434 m), Gohrisch (440 m) sind die berühmtesten. Daneben gibt es etwa 1 100 freistehende Felstürme — meist nur 20-50 m hoch, aber mit senkrechten Wänden auf allen Seiten. Diese sind das Klettererparadies der Sächsischen Schweiz. Der Falkenstein, 1 864 m. ü. NN, hat ikonischen Status: Hier begann am 6. März 1864 das organisierte Klettern Deutschlands. Paul Illmer und drei Kollegen erkletterten ihn als Erste — die Geburtsstunde des deutschen Bergsports.</p>
+<p>Charakteristisch sind die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Tafelberge</span> — flach geformte Berge mit senkrechten Wänden. Königstein (361 m), Lilienstein (415 m), Pfaffenstein (434 m), Gohrisch (440 m) sind die berühmtesten. Daneben gibt es etwa 1 100 freistehende Felstürme — meist nur 20-50 m hoch, aber mit senkrechten Wänden auf allen Seiten. Diese sind das Klettererparadies der Sächsischen Schweiz. Der Falkenstein (381 m ü. NN) hat ikonischen Status: Hier begann 1864 das sportliche Klettern in Deutschland, als vier Schandauer Turner ihn als Erste erkletterten — die Geburtsstunde des deutschen Bergsports.</p>
 
 <h3>Caspar David Friedrich und der Romantiker-Blick</h3>
 <p><span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Caspar David Friedrich</span> (1774-1840) ist der berühmteste Maler der deutschen Romantik. In Greifswald geboren, lebte er ab 1798 in Dresden — in der Nähe der Sächsischen Schweiz. Seine Bilder zeigen häufig diese Landschaft, manchmal direkt, manchmal verfremdet. Sein berühmtestes Werk, <em>Der Wanderer über dem Nebelmeer</em> (1818), zeigt eine Rückenfigur auf einem Felsvorsprung, unter sich Nebel, am Horizont schemenhaft Berge. Die Forscher streiten, welche Felsformation Friedrich konkret gemalt hat — wahrscheinlich eine Komposition aus Königstein und Lilienstein. Das Bild gilt als Ikone der Romantik: ein einzelner Mensch vor der erhabenen Natur, Wahrnehmung als individuelle, fast religiöse Erfahrung. 2024 wurde Friedrichs 250. Geburtstag mit einer Jubiläumsausstellung in Dresden, Berlin und Hamburg gefeiert — über 1,5 Millionen Besucher kamen, die größte Friedrich-Schau aller Zeiten.</p>
 
 <h3>Die Bastei und ihre Brücke</h3>
-<p>Das touristisch wichtigste Ziel ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Bastei</span>. 194 m über der Elbe gelegen, bietet sie den klassischen Sachsen-Schweiz-Blick: Lilienstein gegenüber, Elbe in der Tiefe, Schluchten unter den Füßen. Die <em>Basteibrücke</em> — 76 m lang, im romantischen Sandstein-Stil 1851 erbaut — verbindet die Felstürme miteinander und ermöglicht das Begehen der Aussichtspunkte. Sie ersetzte eine ursprüngliche Holzbrücke aus 1824. Heute, 2026, kommen jährlich 1,5 Millionen Besucher; die Bastei ist nach Schloss Neuschwanstein das meistbesuchte deutsche Naturziel. Der Nationalpark hat seit 2018 ein Reservierungssystem für Hauptsaison-Wochenenden, um den Andrang zu regulieren.</p>
+<p>Das touristisch wichtigste Ziel ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Bastei</span>. 194 m über der Elbe gelegen, bietet sie den klassischen Sachsen-Schweiz-Blick: Lilienstein gegenüber, Elbe in der Tiefe, Schluchten unter den Füßen. Die <em>Basteibrücke</em> — 76 m lang, im romantischen Sandstein-Stil 1851 erbaut — verbindet die Felstürme miteinander und ermöglicht das Begehen der Aussichtspunkte. Sie ersetzte eine ursprüngliche Holzbrücke von 1824. Heute, 2026, kommen jährlich 1,5 Millionen Besucher; die Bastei ist eines der meistbesuchten Naturziele Deutschlands. Der Nationalpark hat seit 2018 ein Reservierungssystem für Hauptsaison-Wochenenden, um den Andrang zu regulieren.</p>
 
 <h3>Festung Königstein — die uneinnehmbare</h3>
 <p>Eine zweite Touristenattraktion ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Festung Königstein</span>. Auf einem 240 m hohen Tafelberg gelegen, wurde sie ab 1241 urkundlich erwähnt, im 16. und 17. Jahrhundert von den sächsischen Kurfürsten zur stärksten Festung Sachsens ausgebaut. Sie wurde nie eingenommen — weder im Dreißigjährigen Krieg noch im Siebenjährigen. August der Starke (Kurfürst 1694-1733) ließ hier die Schatzkammer der sächsischen Krone aufbewahren — Goldschätze, Diamanten, Porzellan. Im Zweiten Weltkrieg wurden hier die Dresdner Kunstschätze (darunter die Sixtinische Madonna von Raffael) vor Bombardement geschützt — bis sie 1945 von der Roten Armee in die Sowjetunion verschleppt und 1955 zurückgegeben wurden. Heute ist die Festung Museum mit 600 000 Besuchern pro Jahr.</p>
 
 <h3>Sandsteinklettern — ein deutsches Original</h3>
-<p>Die deutsche Klettertradition hat in der Sächsischen Schweiz ihren Ursprung. <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sandsteinklettern</span> hat strenge ethische Regeln, die seit 1864 evolviert wurden. Erstens: Keine künstlichen Hilfsmittel — kein Bohrhaken, keine Klemmkeile. Sicherung nur durch Schlingen aus eigenem Seil, gelegt um Felsknubbel. Zweitens: Sandstein wird durch Magnesium (Chalk) angegriffen, daher ist Chalk verboten. Drittens: Klettern nur bei trockenem Fels (regennasser Sandstein bröckelt). Viertens: Eine ungeschriebene Regel: Eine bekletterte Linie darf nicht <em>repetiert</em> werden bis 24 Stunden nach Erstbegehung. Diese Ethik prägte das spätere globale <em>Free Climbing</em>-Konzept, das ab den 1970ern in Yosemite (USA) entwickelt wurde. Reinhold Messner und Bernd Arnold (Sächsischer Bergführer) sind zwei Pioniere, die die Brücke zwischen sächsischer und globaler Klettertradition bauten.</p>
+<p>Die deutsche Klettertradition hat in der Sächsischen Schweiz ihren Ursprung. <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sandsteinklettern</span> hat strenge ethische Regeln, die sich seit 1864 entwickelt haben. Erstens: Keine künstlichen Hilfsmittel — kein Bohrhaken, keine Klemmkeile. Sicherung nur durch Schlingen aus eigenem Seil, gelegt um Felsknubbel. Zweitens: Sandstein wird durch Magnesium (Chalk) angegriffen, daher ist Chalk verboten. Drittens: Klettern nur bei trockenem Fels (regennasser Sandstein bröckelt). Viertens: Eine ungeschriebene Regel: Eine bekletterte Linie darf nicht <em>repetiert</em> werden bis 24 Stunden nach Erstbegehung. Diese Ethik prägte das spätere globale <em>Free Climbing</em>-Konzept, das ab den 1970ern in Yosemite (USA) entwickelt wurde. Reinhold Messner und Bernd Arnold (sächsischer Bergführer) sind zwei Pioniere, die die Brücke zwischen sächsischer und globaler Klettertradition bauten.</p>
 
 <h3>Nationalpark seit 1990</h3>
-<p>Während der DDR-Zeit war die Sächsische Schweiz formal geschützt, aber durch Schwerindustrie und Schwefeldioxid-Emissionen aus Böhmen massiv geschädigt. Sterbende Wälder, saurer Regen, Felsverwitterung waren Realität. Mit der Wende 1990 gründete das Land Sachsen den Nationalpark Sächsische Schweiz — 93 km² Kerngebiet, 1 700 km² Schutzgebiet einschließlich Pufferzonen. Auf böhmischer Seite folgte 2000 der Nationalpark Böhmische Schweiz; beide arbeiten als <em>Internationaler Nationalpark</em> zusammen. Schutzziele: Wildkatze, Schwarzstorch, Uhu, Fischotter, Mauereidechse, Sumpfschildkröte. Die Buchenwälder erholen sich seit den 1990ern rapide; die Schwefeldioxid-Belastung ist auf 5 Prozent des DDR-Niveaus gefallen.</p>
+<p>Während der DDR-Zeit war die Sächsische Schweiz formal geschützt, aber durch Schwerindustrie und Schwefeldioxid-Emissionen aus Böhmen massiv geschädigt. Sterbende Wälder, saurer Regen, Felsverwitterung waren Realität. Im September 1990, kurz vor der Wiedervereinigung, beschloss der DDR-Ministerrat die Gründung des Nationalparks Sächsische Schweiz — 93 km² Kerngebiet, dazu ein rund 370 km² großes Landschaftsschutzgebiet. Auf böhmischer Seite folgte 2000 der Nationalpark Böhmische Schweiz; beide arbeiten als <em>Internationaler Nationalpark</em> zusammen. Schutzziele: Wildkatze, Schwarzstorch, Uhu, Fischotter, Mauereidechse, Sumpfschildkröte. Die Buchenwälder erholen sich seit den 1990ern rapide; die Schwefeldioxid-Belastung ist auf 5 Prozent des DDR-Niveaus gefallen.</p>
 
 <h3>Tourismus und Übernutzung</h3>
-<p>Das andere Problem ist heute die Beliebtheit. Die Bastei mit 1,5 Millionen Besuchern pro Jahr ist überlaufen; Wanderwege erodieren; Trampelpfade entstehen. Der Nationalpark hat 2018 ein digitales Wegegebote-System eingeführt — App-basiert wird gewarnt, wenn ein Trail überfüllt ist. 2024 wurde eine Eintrittsgebühr für die Bastei diskutiert (5 Euro) — aber abgelehnt, weil die Bastei ein <em>frei zugängliches</em> Naturerlebnis bleiben soll. Stattdessen kommen Parkraum-Beschränkungen, Shuttle-Busse, Online-Reservierung. Die Spannung zwischen Schutz und Zugänglichkeit ist 2026 noch nicht gelöst.</p>
+<p>Das andere Problem ist heute die Beliebtheit. Die Bastei mit 1,5 Millionen Besuchern pro Jahr <span class="idiom idiom-ende" data-nr="70" tabindex="0" role="button">platzt aus allen Nähten</span>; Wanderwege erodieren; Trampelpfade entstehen. Der Nationalpark hat 2018 ein digitales Wegegebote-System eingeführt — App-basiert wird gewarnt, wenn ein Trail überfüllt ist. 2024 wurde eine Eintrittsgebühr für die Bastei diskutiert (5 Euro) — aber abgelehnt, weil die Bastei ein <em>frei zugängliches</em> Naturerlebnis bleiben soll. Stattdessen kommen Parkraum-Beschränkungen, Shuttle-Busse, Online-Reservierung. Die Spannung zwischen Schutz und Zugänglichkeit ist 2026 noch nicht gelöst.</p>
 
 <h3>Bilanz</h3>
-<p>Die Sächsische Schweiz ist eine Landschaft mit doppelter Identität — Naturwunder und Kunstort, Wanderparadies und Klettermekka, sächsisches Erbe und deutsches Romantik-Symbol. Ihre Geologie ist einzigartig in Mitteleuropa; ihre Kultur prägt die deutsche Vorstellung von <em>Natur</em> bis heute. Wer Friedrich&apos;s <em>Wanderer</em> kennt — und das tun die meisten Deutschen, vom Schulbuch bis zur Werbung — kennt einen Blick auf diese Landschaft, ohne es zu wissen. Die Aufgabe der nächsten Jahrzehnte wird sein, sie zu erhalten — vor Klimawandel, vor Massentourismus, vor Vergessen. Sie verdient es.</p></div>
+<p>Die Sächsische Schweiz ist eine Landschaft mit doppelter Identität — Naturwunder und Kunstort, Wanderparadies und Klettermekka, sächsisches Erbe und deutsches Romantik-Symbol. Ihre Geologie ist einzigartig in Mitteleuropa; ihre Kultur prägt die deutsche Vorstellung von <em>Natur</em> bis heute. Wer Friedrichs <em>Wanderer</em> kennt — und das tun die meisten Deutschen, vom Schulbuch bis zur Werbung — kennt einen Blick auf diese Landschaft, ohne es zu wissen. Die Aufgabe der nächsten Jahrzehnte wird sein, sie zu erhalten — vor Klimawandel, vor Massentourismus, vor Vergessen. Sie verdient es.</p></div>
     </div>
   </div>
 
@@ -826,7 +854,9 @@ var satzbauData = [
     valid: [['die', 'Festung', 'Königstein', 'wurde', 'nie', 'im', 'Krieg', 'eingenommen', ',', 'weil', 'ihre', 'Lage', 'sie', 'nahezu', 'uneinnehmbar', 'machte']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🏔️ the Elbe Sandstone Mountains", "artikel": "das", "de": "Elbsandsteingebirge", "plural": "–"}, {"id": 2, "type": "n", "en": "🌄 the Saxon Switzerland", "artikel": "die", "de": "Sächsische Schweiz", "plural": "–"}, {"id": 3, "type": "n", "en": "⛰️ the table mountain", "artikel": "der", "de": "Tafelberg", "plural": "Tafelberge"}, {"id": 4, "type": "n", "en": "🏰 the fortress", "artikel": "die", "de": "Festung", "plural": "Festungen"}, {"id": 5, "type": "n", "en": "🎨 the romanticism", "artikel": "die", "de": "Romantik", "plural": "–"}, {"id": 6, "type": "n", "en": "🧗 the sandstone climbing", "artikel": "das", "de": "Sandsteinklettern", "plural": "–"}, {"id": 7, "type": "n", "en": "🌉 the Bastei", "artikel": "die", "de": "Bastei", "plural": "–"}, {"id": 8, "type": "n", "en": "🚶 the wanderer", "artikel": "der", "de": "Wanderer", "plural": "Wanderer"}, {"id": 9, "type": "n", "en": "🌅 the panorama", "artikel": "das", "de": "Panorama", "plural": "Panoramen"}, {"id": 10, "type": "n", "en": "🏞️ the gorge", "artikel": "die", "de": "Schlucht", "plural": "Schluchten"}, {"id": 11, "type": "adj", "en": "🏔️ scenic", "artikel": "", "de": "landschaftlich", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌟 picturesque", "artikel": "", "de": "malerisch", "plural": "–"}, {"id": 13, "type": "v", "en": "⛰️ to climb", "artikel": "", "de": "erklimmen", "plural": "–"}, {"id": 14, "type": "v", "en": "🥾 to hike", "artikel": "", "de": "wandern", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🏔️ the Elbe Sandstone Mountains", "artikel": "das", "de": "Elbsandsteingebirge", "plural": "–"}, {"id": 2, "type": "n", "en": "🌄 the Saxon Switzerland", "artikel": "die", "de": "Sächsische Schweiz", "plural": "–"}, {"id": 3, "type": "n", "en": "⛰️ the table mountain", "artikel": "der", "de": "Tafelberg", "plural": "Tafelberge"}, {"id": 4, "type": "n", "en": "🏰 the fortress", "artikel": "die", "de": "Festung", "plural": "Festungen"}, {"id": 5, "type": "n", "en": "🎨 the romanticism", "artikel": "die", "de": "Romantik", "plural": "–"}, {"id": 6, "type": "n", "en": "🧗 the sandstone climbing", "artikel": "das", "de": "Sandsteinklettern", "plural": "–"}, {"id": 7, "type": "n", "en": "🌉 the Bastei", "artikel": "die", "de": "Bastei", "plural": "–"}, {"id": 8, "type": "n", "en": "🚶 the wanderer", "artikel": "der", "de": "Wanderer", "plural": "Wanderer"}, {"id": 9, "type": "n", "en": "🌅 the panorama", "artikel": "das", "de": "Panorama", "plural": "Panoramen"}, {"id": 10, "type": "n", "en": "🏞️ the gorge", "artikel": "die", "de": "Schlucht", "plural": "Schluchten"}, {"id": 11, "type": "adj", "en": "🏔️ scenic", "artikel": "", "de": "landschaftlich", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌟 picturesque", "artikel": "", "de": "malerisch", "plural": "–"}, {"id": 13, "type": "v", "en": "⛰️ to climb", "artikel": "", "de": "erklimmen", "plural": "–"}, {"id": 14, "type": "v", "en": "🥾 to hike", "artikel": "", "de": "wandern", "plural": "–"}
+ ,{"id": "rw70", "type": "p", "en": "💬 to be bursting at the seams", "de": "aus allen Nähten platzen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3046SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1776,6 +1806,7 @@ var SP_DATA = [
   ],
   "loesung": "wandern"
  }
+ ,{"cue": "💬 to be bursting at the seams", "luecke": "", "ok": ["nähten"], "loesung": "aus allen Nähten platzen (viel zu voll, zu eng sein)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1949,6 +1980,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 70, "grundform": "aus allen Nähten platzen", "bedeutung": "viel zu voll, zu eng sein", "bild": "Wie eine Hose, die so eng ist, dass die Nähte reißen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Schule platzt aus allen Nähten."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

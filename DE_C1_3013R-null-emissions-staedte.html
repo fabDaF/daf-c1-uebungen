@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,28 +647,29 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Von Masdar bis Kopenhagen — Eine Geschichte der Null-Emissions-Stadt</div>
       <div class="section-sub">Eine stadtplanerische und klimapolitische Hintergrundanalyse zu emissionsfreien Städten und Kreislaufwirtschaft.</div>
-      <div class="lese-text"><p>Die Idee einer Stadt ohne Emissionen ist alt — aber als technisch greifbares Projekt gibt es sie erst seit etwa zwei Jahrzehnten. Das erste systematisch geplante Null-Emissions-Vorhaben der Welt ist Masdar City in Abu Dhabi, ein vom britischen Architekturbüro Foster + Partners entworfener Stadtteil, dessen Bau 2008 begann. Die Vision: 50 000 Einwohner, vollständige Versorgung durch Solarenergie, fahrzeugfreies Stadtinnere, autonome Elektro-Pods statt Autos. Bis April 2026 ist Masdar nicht ganz fertig — die ursprünglichen Ziele wurden mehrfach reduziert —, doch die Pilotanlagen funktionieren und das Modell hat weltweit Architekten inspiriert.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Die Idee einer Stadt ohne Emissionen ist alt — aber als technisch greifbares Projekt gibt es sie erst seit etwa zwei Jahrzehnten. Das erste systematisch geplante Null-Emissions-Vorhaben der Welt ist Masdar City in Abu Dhabi, ein vom britischen Architekturbüro Foster + Partners entworfener Stadtteil, dessen Bau 2008 begann. Die Vision: 50 000 Einwohner, vollständige Versorgung durch Solarenergie, fahrzeugfreies Stadtinnere, autonome Elektro-Pods statt Autos. Auch Ende 2026 ist Masdar noch nicht fertig — die ursprünglichen Ziele wurden mehrfach reduziert —, doch die Pilotanlagen funktionieren und das Modell hat weltweit Architekten inspiriert.</p>
 
 <h3>Kopenhagen — der pragmatische Vorreiter</h3>
-<p>Auf der anderen Seite der Welt verfolgt Kopenhagen seit 2009 das Ziel, bis 2025 die erste klimaneutrale Hauptstadt der Welt zu werden. Die dänische Strategie ist weniger spektakulär als Masdar — und gerade deshalb wirksamer. Statt einen neuen Stadtteil von Grund auf zu bauen, wird die bestehende Stadt umgerüstet: Fernwärme aus Müllverbrennung und Biomasse, ein dichtes Fahrradwegenetz (62 Prozent aller Berufspendler radeln 2024), Offshore-Windparks vor der Küste, energetische Sanierung von Bestandsbauten. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Vorreiterrolle</span> Kopenhagens hat in Stadtplanungs-Konferenzen einen festen Platz; Ähnliches versuchen Stockholm, Oslo und Helsinki.</p>
+<p>Auf der anderen Seite der Welt verfolgte Kopenhagen seit 2009 das Ziel, bis 2025 die erste klimaneutrale Hauptstadt der Welt zu werden — 2022 musste die Stadt einräumen, dass sie es verfehlen würde. Die dänische Strategie ist weniger spektakulär als Masdar — und gerade deshalb wirksamer. Statt einen neuen Stadtteil von Grund auf zu bauen, wird die bestehende Stadt umgerüstet: Fernwärme aus Müllverbrennung und Biomasse, ein dichtes Fahrradwegenetz (62 Prozent aller Berufspendler radeln 2024), Offshore-Windparks vor der Küste, energetische Sanierung von Bestandsbauten. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Vorreiterrolle</span> Kopenhagens hat in Stadtplanungs-Konferenzen einen festen Platz; Ähnliches versuchen Stockholm, Oslo und Helsinki.</p>
 
 <h3>Vauban — das Freiburger Stadtviertel</h3>
-<p>Auch in Deutschland gibt es Modelle. Vauban in Freiburg im Breisgau, ab 1993 auf einem ehemaligen französischen Militärgelände entwickelt, gilt als europäisches Pionierprojekt. 5 500 Einwohner leben dort 2026 in fast vollständig autofreier Umgebung; viele Häuser sind als Plus-Energie-Häuser konzipiert, die mehr Strom erzeugen, als sie verbrauchen. Wolfgang Feist hatte 1990 in Darmstadt das erste Passivhaus errichtet — der Standard wurde europäisch und ist heute bei Neubauten in der EU verpflichtend (EU-Gebäude-Richtlinie 2024). Die Idee: Ein Haus benötigt durch Dämmung, Wärmerückgewinnung und Solarausrichtung nur 15 kWh pro Quadratmeter und Jahr — etwa zehn Mal weniger als ein Altbau aus den 1970ern.</p>
+<p>Auch in Deutschland gibt es Modelle. Vauban in Freiburg im Breisgau, ab 1993 auf einem ehemaligen französischen Militärgelände entwickelt, gilt als europäisches Pionierprojekt. 5 500 Einwohner leben dort 2026 in fast vollständig autofreier Umgebung; viele Häuser sind als Plus-Energie-Häuser konzipiert, die mehr Strom erzeugen, als sie verbrauchen. Wolfgang Feist hatte 1990 in Darmstadt das erste Passivhaus errichtet — der Standard verbreitete sich in ganz Europa (die EU-Gebäuderichtlinie von 2024 schreibt für Neubauten ab 2030 sogar Nullemissionsgebäude vor). Die Idee: Ein Haus benötigt durch Dämmung, Wärmerückgewinnung und Solarausrichtung nur 15 kWh pro Quadratmeter und Jahr — etwa zehn Mal weniger als ein Altbau aus den 1970ern.</p>
 
 <h3>Erneuerbare Energien — die Grundbedingung</h3>
-<p>Eine emissionsfreie Stadt braucht <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">erneuerbare Energie</span>. In Deutschland deckten 2024 etwa 56 Prozent des Stromverbrauchs aus regenerativen Quellen — Wind 31 Prozent, Solar 14 Prozent, Biomasse 8 Prozent, Wasser 3 Prozent (BMWK-Bericht 2025). Das Erneuerbare-Energien-Gesetz vom April 2000 hatte diese Wende durch garantierte Einspeisevergütungen ausgelöst und gilt international als Modell — von Kalifornien bis Südkorea. Auch die Erdwärme spielt eine Rolle: Island deckt 100 Prozent seines Strombedarfs aus geothermischen und hydroelektrischen Quellen — das einzige Industrieland weltweit, das diesen Status erreicht hat.</p>
+<p>Eine emissionsfreie Stadt braucht <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">erneuerbare Energie</span>. In Deutschland stammten 2024 etwa 56 Prozent des Stromverbrauchs aus regenerativen Quellen — Wind 31 Prozent, Solar 14 Prozent, Biomasse 8 Prozent, Wasser 3 Prozent (BMWK-Bericht 2025). Das Erneuerbare-Energien-Gesetz vom April 2000 hatte diese Wende durch garantierte Einspeisevergütungen ausgelöst und gilt international als Modell — von Kalifornien bis Südkorea. Auch die Erdwärme spielt eine Rolle: Island deckt 100 Prozent seines Strombedarfs aus geothermischen und hydroelektrischen Quellen — das einzige Industrieland weltweit, das diesen Status erreicht hat.</p>
 
 <h3><em>Kreislaufwirtschaft</em> — vom Müll zum Rohstoff</h3>
 <p>Die zweite Säule einer Null-Emissions-Stadt ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Kreislaufwirtschaft</span>. Müll wird nicht mehr verbrannt oder deponiert, sondern als Sekundärrohstoff aufgefasst und wieder ins Wirtschaftssystem eingespeist. Die EU verpflichtete sich im Aktionsplan vom März 2020 (<em>Circular Economy Action Plan</em>), bis 2050 vollständig kreislauforientiert zu wirtschaften. In Deutschland gilt das Kreislaufwirtschaftsgesetz seit 1996 — Glas, Papier, Kunststoff und Bio-Abfall werden seither getrennt eingesammelt; die Recycling-Quote liegt 2024 bei 67 Prozent (Eurostat). Vorbildlich ist die Stadt Treviso in Italien: Mit 87 Prozent Recycling-Quote führt sie alle italienischen Städte an. Vorbildlich ist auch Kalundborg in Dänemark, eine industrielle Symbiose seit den 1960ern, in der die Abwärme einer Raffinerie das Fernwärme-Netz beheizt und das Abwasser einer Pharmafabrik als Düngung in benachbarter Landwirtschaft eingesetzt wird.</p>
 
 <h3>Verkehr — der schwierigste Sektor</h3>
-<p>Der Verkehrssektor ist der härteste Brocken. In Deutschland stagnieren die Verkehrs-Emissionen seit 1990 — während alle anderen Sektoren reduziert haben, hat der Verkehr nichts geliefert. Die Antwort der Stadtplaner ist mehrdimensional: Förderung des Rads (Niederlande, Dänemark als Vorbild), des öffentlichen Nahverkehrs (Wien hat seit 2012 das 365-Euro-Jahresticket), der Elektromobilität (Norwegen verkauft seit Januar 2025 nur noch E-Autos) und der 15-Minuten-Stadt (Carlos Moreno, Sorbonne 2016 — alle Alltagsziele in 15 Gehminuten erreichbar). Paris und Mailand setzen dieses Konzept seit 2020 um. Die Idee: Wenn die Stadt klein genug ist, brauchen die Bewohner kein Auto.</p>
+<p>Der Verkehrssektor ist der härteste Brocken. In Deutschland <span class="idiom" data-nr="88" tabindex="0" role="button">tritt</span> der Verkehr bei den Emissionen seit 1990 <span class="idiom idiom-ende" data-nr="88" tabindex="0" role="button">auf der Stelle</span> — während alle anderen Sektoren reduziert haben, hat der Verkehr nichts geliefert. Die Antwort der Stadtplaner ist mehrdimensional: Förderung des Rads (Niederlande, Dänemark als Vorbild), des öffentlichen Nahverkehrs (Wien hatte von 2012 bis 2025 das 365-Euro-Jahresticket), der Elektromobilität (in Norwegen waren 2025 fast alle neu zugelassenen Autos E-Autos) und der 15-Minuten-Stadt (Carlos Moreno, Sorbonne 2016 — alle Alltagsziele in 15 Gehminuten erreichbar). Paris und Mailand setzen dieses Konzept seit 2020 um. Die Idee: Wenn die Stadt klein genug ist, brauchen die Bewohner kein Auto.</p>
 
 <h3>Der <em>ökologische Fußabdruck</em> — das Maß</h3>
 <p>Wie misst man, ob eine Stadt klimaneutral lebt? Das Konzept des <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">ökologischen Fußabdrucks</span> wurde 1994 von dem Schweizer Mathis Wackernagel und dem Kanadier William Rees an der University of British Columbia entwickelt. Es quantifiziert den Flächenbedarf, den eine Person für ihren Lebensstil benötigt — Nahrung, Verkehr, Wohnen, Konsum, Müll. Pro Erdenbürger stehen 1,7 Hektar zur Verfügung; ein durchschnittlicher Deutscher beansprucht 4,7 Hektar (Global Footprint Network 2024). Würden alle Menschen wie Deutsche leben, bräuchten wir 2,8 Erden. Die <em>Earth Overshoot Day</em>-Kampagne berechnet jährlich, an welchem Tag die Menschheit die jährlich verfügbaren Ressourcen aufgebraucht hat — 2024 fiel dieser Tag auf den 1. August.</p>
 
 <h3>Bilanz und Ausblick</h3>
-<p>Eine vollständig emissionsfreie Stadt ist 2026 noch keine Realität — aber sie ist näher gerückt. Die Bausteine existieren: Passivhäuser, erneuerbare Energien, Kreislaufwirtschaft, autoreduzierte Verkehrsplanung, 15-Minuten-Stadt. Die Hindernisse sind nicht primär technisch, sondern politisch und sozial: Wer trägt die Kosten der Sanierung? Wie gewinnt man die Bewohner für Verhaltensänderungen? Wer entscheidet, ob Innenstädte autofrei werden? Die nächsten Jahrzehnte werden zeigen, ob die Vision der Null-Emissions-Stadt vom Leuchtturmprojekt zum Standard wird. Klar ist: Die Erde verfügt nicht über <em>unerschöpfliche</em> Ressourcen, und die Städte, in denen 2050 zwei Drittel der Menschheit wohnen werden, müssen Teil der Lösung sein — nicht des Problems.</p></div>
+<p>Eine vollständig emissionsfreie Stadt ist 2026 noch keine Realität — aber sie ist näher gerückt. Die Bausteine existieren: Passivhäuser, erneuerbare Energien, Kreislaufwirtschaft, autoreduzierte Verkehrsplanung, 15-Minuten-Stadt. Die Hindernisse sind nicht primär technisch, sondern politisch und sozial: Wer trägt die Kosten der Sanierung? Wie gewinnt man die Bewohner für Verhaltensänderungen? Wer entscheidet, ob Innenstädte autofrei werden? Ob die Vision der Null-Emissions-Stadt in den nächsten Jahrzehnten vom Leuchtturmprojekt zum Standard wird, <span class="idiom" data-nr="61" tabindex="0" role="button">steht</span> noch <span class="idiom idiom-ende" data-nr="61" tabindex="0" role="button">in den Sternen</span>. Klar ist: Die Erde verfügt nicht über <em>unerschöpfliche</em> Ressourcen, und die Städte, in denen 2050 zwei Drittel der Menschheit wohnen werden, müssen Teil der Lösung sein — nicht des Problems.</p></div>
     </div>
   </div>
 
@@ -819,7 +848,10 @@ var satzbauData = [
     valid: [['die', 'Kreislaufwirtschaft', 'verwandelt', 'Müll', 'in', 'neue', 'Rohstoffe', ',', 'sodass', 'Deponien', 'langfristig', 'überflüssig', 'werden', 'könnten']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌱 the zero-emissions city", "artikel": "die", "de": "Null-Emissions-Stadt", "plural": "Null-Emissions-Städte"}, {"id": 2, "type": "n", "en": "♻️ the circular economy", "artikel": "die", "de": "Kreislaufwirtschaft", "plural": "–"}, {"id": 3, "type": "n", "en": "☀️ the renewable energy", "artikel": "die", "de": "erneuerbare Energie", "plural": "erneuerbare Energien"}, {"id": 4, "type": "n", "en": "🦶 the ecological footprint", "artikel": "der", "de": "ökologische Fußabdruck", "plural": "ökologische Fußabdrücke"}, {"id": 5, "type": "n", "en": "🗑️ the waste separation", "artikel": "die", "de": "Mülltrennung", "plural": "–"}, {"id": 6, "type": "n", "en": "🏆 the pioneering role", "artikel": "die", "de": "Vorreiterrolle", "plural": "Vorreiterrollen"}, {"id": 7, "type": "n", "en": "🛢️ the fossil fuel", "artikel": "der", "de": "fossile Brennstoff", "plural": "fossile Brennstoffe"}, {"id": 8, "type": "n", "en": "💨 the wind power", "artikel": "die", "de": "Windenergie", "plural": "–"}, {"id": 9, "type": "n", "en": "🌋 the geothermal energy", "artikel": "die", "de": "Erdwärme", "plural": "–"}, {"id": 10, "type": "adj", "en": "🌿 emission-free", "artikel": "", "de": "emissionsfrei", "plural": "–"}, {"id": 11, "type": "adj", "en": "♾️ inexhaustible", "artikel": "", "de": "unerschöpflich", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌍 sustainable", "artikel": "", "de": "nachhaltig", "plural": "–"}, {"id": 13, "type": "v", "en": "🛢️ to use up / exhaust", "artikel": "", "de": "aufbrauchen", "plural": "–"}, {"id": 14, "type": "v", "en": "♻️ to reuse", "artikel": "", "de": "weiterverwenden", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌱 the zero-emissions city", "artikel": "die", "de": "Null-Emissions-Stadt", "plural": "Null-Emissions-Städte"}, {"id": 2, "type": "n", "en": "♻️ the circular economy", "artikel": "die", "de": "Kreislaufwirtschaft", "plural": "–"}, {"id": 3, "type": "n", "en": "☀️ the renewable energy", "artikel": "die", "de": "erneuerbare Energie", "plural": "erneuerbare Energien"}, {"id": 4, "type": "n", "en": "🦶 the ecological footprint", "artikel": "der", "de": "ökologische Fußabdruck", "plural": "ökologische Fußabdrücke"}, {"id": 5, "type": "n", "en": "🗑️ the waste separation", "artikel": "die", "de": "Mülltrennung", "plural": "–"}, {"id": 6, "type": "n", "en": "🏆 the pioneering role", "artikel": "die", "de": "Vorreiterrolle", "plural": "Vorreiterrollen"}, {"id": 7, "type": "n", "en": "🛢️ the fossil fuel", "artikel": "der", "de": "fossile Brennstoff", "plural": "fossile Brennstoffe"}, {"id": 8, "type": "n", "en": "💨 the wind power", "artikel": "die", "de": "Windenergie", "plural": "–"}, {"id": 9, "type": "n", "en": "🌋 the geothermal energy", "artikel": "die", "de": "Erdwärme", "plural": "–"}, {"id": 10, "type": "adj", "en": "🌿 emission-free", "artikel": "", "de": "emissionsfrei", "plural": "–"}, {"id": 11, "type": "adj", "en": "♾️ inexhaustible", "artikel": "", "de": "unerschöpflich", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌍 sustainable", "artikel": "", "de": "nachhaltig", "plural": "–"}, {"id": 13, "type": "v", "en": "🛢️ to use up / exhaust", "artikel": "", "de": "aufbrauchen", "plural": "–"}, {"id": 14, "type": "v", "en": "♻️ to reuse", "artikel": "", "de": "weiterverwenden", "plural": "–"}
+ ,{"id": "rw61", "type": "p", "en": "💬 to be anyone's guess", "de": "in den Sternen stehen", "plural": ""} /*RW*/
+ ,{"id": "rw88", "type": "p", "en": "💬 to make no progress", "de": "auf der Stelle treten", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3013RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1769,6 +1801,8 @@ var SP_DATA = [
   ],
   "loesung": "weiterverwenden"
  }
+ ,{"cue": "💬 to be anyone's guess", "luecke": "", "ok": ["sternen"], "loesung": "in den Sternen stehen (noch völlig unsicher sein (Zukunft))"} /*RW*/
+ ,{"cue": "💬 to make no progress", "luecke": "", "ok": ["tret|stelle", "tritt|stelle", "trat|stelle", "getreten|stelle"], "loesung": "auf der Stelle treten (keinen Fortschritt machen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1942,6 +1976,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 61, "grundform": "in den Sternen stehen", "bedeutung": "noch völlig unsicher sein (Zukunft)", "bild": "Nur ein Sterndeuter könnte es vorhersagen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Ob das Projekt weitergeht, steht noch in den Sternen."}, {"nr": 88, "grundform": "auf der Stelle treten", "bedeutung": "keinen Fortschritt machen", "bild": "Man marschiert, bewegt sich aber nicht vorwärts.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Verhandlungen treten seit Wochen auf der Stelle."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

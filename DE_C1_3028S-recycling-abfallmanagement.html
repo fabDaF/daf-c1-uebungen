@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,31 +647,32 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Grünen Punkt zur Pfandflasche — Eine Geschichte des deutschen Mülltrennsystems</div>
       <div class="section-sub">Eine umweltpolitische und wirtschaftshistorische Hintergrundanalyse zum deutschen Recyclingsystem und seinen internationalen Vorbildern.</div>
-      <div class="lese-text"><p>Die Deutschen sind Weltmeister im Mülltrennen — diese Behauptung hört man in Reisefilmen, in Schulbüchern, in Stammtisch-Gesprächen. Sie stimmt sogar: Mit einer Recyclingquote von rund 67 Prozent (Eurostat 2024) liegt Deutschland an der EU-Spitze, gefolgt von Österreich, Schweden und den Niederlanden. Doch wie ist es zu diesem System gekommen? Und welche Konsequenzen hat es für die globale Klimapolitik?</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Die Deutschen sind Weltmeister im Mülltrennen — diese Behauptung hört man in Reisefilmen, in Schulbüchern, in Stammtisch-Gesprächen. Sie stimmt sogar: Mit einer Recyclingquote von rund 67 Prozent (Eurostat 2024) liegt Deutschland an der EU-Spitze, gefolgt von Österreich, Schweden und den Niederlanden. Doch wie ist es zu diesem System gekommen? Und welche Konsequenzen hat es für die globale Klimapolitik?</p>
 
 <h3>Der Anfang — Müllberge der 1980er</h3>
-<p>Bis in die 1980er Jahre kannte Deutschland keine systematische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mülltrennung</span>. Der Hausabfall ging in einen großen schwarzen Container und von dort entweder auf eine Deponie oder in eine Müllverbrennungsanlage. In den 1980ern wuchsen die Müllberge dramatisch — die deutsche Wirtschaft produzierte Verpackung in atemberaubender Menge, vor allem nach dem Aufkommen des Tetra Paks (1952), der Plastikflasche (1973) und des Mehrlagen-Verpackungsdesigns. 1989 reisten deutsche Müllschiffe nach Südostasien und Afrika, um Abfall loszuwerden — der Skandal der <em>Khian Sea</em>, die mit 14 000 Tonnen Verbrennungsasche jahrelang auf der Suche nach einem Hafen über die Weltmeere driftete, sorgte für internationale Empörung. Die Kombination aus wachsenden Bergen, drohender Rohstoffknappheit und politischem Druck löste ein Umdenken aus.</p>
+<p>Bis in die 1980er Jahre kannte Deutschland keine systematische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mülltrennung</span>. Der Hausabfall ging in einen großen schwarzen Container und von dort entweder auf eine Deponie oder in eine Müllverbrennungsanlage. In den 1980ern wuchsen die Müllberge dramatisch — die deutsche Wirtschaft produzierte Verpackung in atemberaubender Menge, vor allem nach dem Aufkommen des Tetra Paks (1952), der Plastikflasche (1973) und des Mehrlagen-Verpackungsdesigns. Ende der 1980er-Jahre gerieten Müllexporte in die Kritik: Der Fall des Frachtschiffs <em>Khian Sea</em>, das mit 14 000 Tonnen Verbrennungsasche aus Philadelphia jahrelang auf der Suche nach einem Hafen über die Weltmeere driftete, sorgte für internationale Empörung. Die Kombination aus wachsenden Bergen, drohender Rohstoffknappheit und politischem Druck löste ein Umdenken aus.</p>
 
 <h3>Die <em>Verpackungsverordnung</em> 1991</h3>
-<p>Die politische Antwort kam unter Umweltminister Klaus Töpfer (CDU). Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Verpackungsverordnung</span> vom 12. Juni 1991 war weltweit das erste Gesetz, das Hersteller-Verantwortung für Verpackungen einforderte: Wer Produkte in Verpackungen verkauft, muss die Verpackung nach Gebrauch zurücknehmen — oder eine Verwertungsorganisation beauftragen. Töpfer hatte gegen Widerstände der Industrie durchgesetzt; die Verordnung sollte zu einem Modell werden, das in der EU-Verpackungsrichtlinie 1994 und in über 30 Ländern weltweit übernommen wurde. In Deutschland wurde sie 2019 durch das Verpackungsgesetz ersetzt — mit höheren Mindestquoten und Lizenzgebühren-Wettbewerb.</p>
+<p>Die politische Antwort kam unter Umweltminister Klaus Töpfer (CDU). Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Verpackungsverordnung</span> vom 12. Juni 1991 war weltweit das erste Gesetz, das Hersteller-Verantwortung für Verpackungen einforderte: Wer Produkte in Verpackungen verkauft, muss die Verpackung nach Gebrauch zurücknehmen — oder eine Verwertungsorganisation beauftragen. Töpfer hatte sie gegen Widerstände der Industrie durchgesetzt; die Verordnung sollte zu einem Modell werden, das in der EU-Verpackungsrichtlinie 1994 und in über 30 Ländern weltweit übernommen wurde. In Deutschland wurde sie 2019 durch das Verpackungsgesetz ersetzt — mit höheren Mindestquoten und Lizenzgebühren-Wettbewerb.</p>
 
 <h3>Der <em>Grüne Punkt</em> und das Duale System</h3>
-<p>Aus der Verordnung entstand 1990 das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Duale System</span> — eine private Verwertungsorganisation, die parallel zur kommunalen Müllabfuhr operiert. Hermann Pfähler (Bonn) gründete die Duales System Deutschland (DSD) GmbH; das Symbol — der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Grüne Punkt</span>, zwei ineinandergeschlungene grüne Pfeile — wurde 1991 als Marke eingetragen. Hersteller zahlen DSD eine Lizenzgebühr (etwa 1 Cent pro Joghurtbecher); im Gegenzug darf der Verpacker den Grünen Punkt aufdrucken; die Sammlung erfolgt über die <em>Gelbe Tonne</em> (für Kunststoffe und Verbundverpackungen) und den <em>Gelben Sack</em>. Daneben sammelt die Kommune über die blaue Tonne (Papier), grüne/braune Tonne (Bio), schwarze Tonne (Restabfall) und Glas-Container (oft farbsortiert). Diese Logistik ist 2026 der Standard in jeder deutschen Kommune.</p>
+<p>Im Vorgriff auf die Verordnung entstand 1990 das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Duale System</span> — eine private Verwertungsorganisation, die parallel zur kommunalen Müllabfuhr operiert. Unternehmen aus Handel und Industrie gründeten in Bonn die Duales System Deutschland (DSD) GmbH; das Symbol — der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Grüne Punkt</span>, zwei ineinandergeschlungene grüne Pfeile — wurde 1991 als Marke eingetragen. Hersteller zahlen DSD eine Lizenzgebühr (etwa 1 Cent pro Joghurtbecher); im Gegenzug darf der Verpacker den Grünen Punkt aufdrucken; die Sammlung erfolgt über die <em>Gelbe Tonne</em> (für Kunststoffe und Verbundverpackungen) und den <em>Gelben Sack</em>. Daneben sammelt die Kommune über die blaue Tonne (Papier), grüne/braune Tonne (Bio), schwarze Tonne (Restabfall) und Glas-Container (oft farbsortiert). Diese Logistik ist 2026 in jeder deutschen Kommune <span class="idiom idiom-ende" data-nr="24" tabindex="0" role="button">gang und gäbe</span>.</p>
 
 <h3>Das <em>Pfandsystem</em> — Schritt für Schritt</h3>
-<p>Eine zweite Säule des deutschen Recyclings ist das Pfand. Mehrweg-Glasflaschen kannte man seit den 1970ern (15 Pfennig pro Bierflasche). 1991 führte die Mineralwasser-Industrie das 25-Pfennig-Pfand für Mehrweg-PET-Flaschen ein. Die wirkliche Revolution kam aber zum 1. Januar 2003: das <em>Einweg-Pfand</em> für Bierdosen (8 Cent), Kunststoff- und Aluminiumdosen (15 Cent) und Einweg-PET-Flaschen unter 1,5 Liter (25 Cent). Auslöser war die Mehrweg-Quote, die unter 72 Prozent gefallen war (gesetzliches Minimum); das Pfand sollte Verbraucher zur Rückgabe motivieren. Es wirkte: Die Recycling-Quote für PET-Flaschen liegt heute bei 98 Prozent — die höchste der Welt. 2022 wurde das Pfand auf <em>alle</em> Einweg-Plastikflaschen (auch Saft, Smoothies) ausgeweitet; ab Januar 2025 gilt es auch für Milch-Plastikflaschen. Das deutsche <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Pfandsystem</span> dient inzwischen als Vorbild — 16 von 27 EU-Mitgliedsstaaten haben es übernommen oder planen es.</p>
+<p>Eine zweite Säule des deutschen Recyclings ist das Pfand. Mehrweg-Glasflaschen kannte man seit den 1970ern (15 Pfennig pro Bierflasche). 1991 führte die Mineralwasser-Industrie das 25-Pfennig-Pfand für Mehrweg-PET-Flaschen ein. Die wirkliche Revolution kam aber zum 1. Januar 2003: das <em>Einweg-Pfand</em> für Getränkedosen und Einwegflaschen (25 Cent bis 1,5 Liter, 50 Cent darüber; seit 2006 einheitlich 25 Cent). Auslöser war die Mehrweg-Quote, die unter 72 Prozent gefallen war (gesetzliches Minimum); das Pfand sollte Verbraucher zur Rückgabe motivieren. Es wirkte: Die Recycling-Quote für PET-Flaschen liegt heute bei 98 Prozent — die höchste der Welt. 2022 wurde das Pfand auf <em>alle</em> Einweg-Plastikflaschen (auch Saft, Smoothies) ausgeweitet; seit Januar 2024 gilt es auch für Milch-Plastikflaschen. Das deutsche <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Pfandsystem</span> dient inzwischen als Vorbild — 16 von 27 EU-Mitgliedsstaaten haben es übernommen oder planen es.</p>
 
 <h3>Recycling vs. <em>Down-Cycling</em></h3>
-<p>Doch nicht alles, was als <em>recycelt</em> deklariert wird, wird zur gleichwertigen Ware. Die Wahrheit: Etwa 60 Prozent der gesammelten Plastik-Verpackungen werden zu Kunststoff-Produkten geringerer Qualität (Parkbänken, Gartenmöbeln, Fasern) — sogenanntes <em>Down-Cycling</em>. Eine echte <em>Closed-Loop-Recycling</em>-Quote (PET-Flasche → PET-Flasche) liegt nur bei rund 36 Prozent (Umweltbundesamt 2024). Der Rest wird verbrannt oder ins Ausland exportiert (vor allem nach Malaysia, Türkei, Rumänien, bis 2018 nach China — China hat seine Müll-Importe 2018 abrupt gestoppt, was die globale Recycling-Industrie bis heute prägt).</p>
+<p>Doch nicht alles, was als <em>recycelt</em> deklariert wird, wird zur gleichwertigen Ware. <span class="idiom idiom-ende" data-nr="99" tabindex="0" role="button">Auf gut Deutsch</span>: Etwa 60 Prozent der gesammelten Plastik-Verpackungen werden zu Kunststoff-Produkten geringerer Qualität (Parkbänken, Gartenmöbeln, Fasern) — sogenanntes <em>Down-Cycling</em>. Eine echte <em>Closed-Loop-Recycling</em>-Quote (PET-Flasche → PET-Flasche) liegt nur bei rund 36 Prozent (Umweltbundesamt 2024). Der Rest wird verbrannt oder ins Ausland exportiert (vor allem nach Malaysia, Türkei, Rumänien, bis 2018 nach China — China hat seine Müll-Importe 2018 abrupt gestoppt, was die globale Recycling-Industrie bis heute prägt).</p>
 
 <h3>Die <em>Müllverbrennungsanlage</em> als Energiequelle</h3>
-<p>Was nicht recyclebar ist, wird in 96 deutschen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Müllverbrennungsanlage</span>n verbrannt. Die thermische Verwertung produziert Strom (etwa drei Prozent des deutschen Strombedarfs) und Fernwärme. Die größte Anlage ist die TRV in Hamburg-Stellinger Moor (jährliche Kapazität 320 000 Tonnen). Schweden hat das Konzept perfektioniert: Mit über 30 Anlagen und einer Recyclingquote von 99 Prozent (kein Müll geht auf Deponie) ist das Land Vorreiter. Das schwedische Energieunternehmen Fortum importiert seit 2015 jährlich rund 1,5 Millionen Tonnen Müll aus Norwegen, England, Italien — gegen Bezahlung der exportierenden Länder. Eine bizarre Wirtschaft: Müll wird als Energierohstoff zum Handelsgut.</p>
+<p>Was nicht recyclebar ist, wird in 96 deutschen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Müllverbrennungsanlage</span>n verbrannt. Die thermische Verwertung produziert Strom (etwa drei Prozent des deutschen Strombedarfs) und Fernwärme. Die größte Anlage ist die TRV in Hamburg-Stellinger Moor (jährliche Kapazität 320 000 Tonnen). Schweden hat das Konzept perfektioniert: Mit über 30 Anlagen und einer Deponiequote von unter einem Prozent ist das Land Vorreiter. Das schwedische Energieunternehmen Fortum importiert seit 2015 jährlich rund 1,5 Millionen Tonnen Müll aus Norwegen, England, Italien — gegen Bezahlung der exportierenden Länder. Eine bizarre Wirtschaft: Müll wird als Energierohstoff zum Handelsgut.</p>
 
 <h3>EU-Kreislaufwirtschaft und Circular Economy</h3>
-<p>Die EU verfolgt seit dem Aktionsplan vom März 2020 das Ziel der vollständigen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Kreislaufwirtschaft</span>. Die Verordnungen reichen vom Verbot von Einweg-Plastik (Strohhalme, Wattestäbchen, Besteck) ab Juli 2021 über das Recht auf Reparatur (Februar 2024 in Deutschland) bis zur EU-Verpackungsverordnung (Dezember 2024 verabschiedet, gilt ab 2030). Die EU-Verpackungsverordnung legt verbindliche Mindestquoten für recycelten Inhalt fest: 30 Prozent in Plastikflaschen ab 2030, 65 Prozent in Verpackungen ab 2040. Weiter sind alle Verpackungen ab 2030 vollständig recyclebar zu gestalten. Die Verordnung wird Industrie-Lobbygruppen zur Anpassung zwingen und ist die strengste weltweit.</p>
+<p>Die EU verfolgt seit dem Aktionsplan vom März 2020 das Ziel der vollständigen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Kreislaufwirtschaft</span>. Die Verordnungen reichen vom Verbot von Einweg-Plastik (Strohhalme, Wattestäbchen, Besteck) ab Juli 2021 über das Recht auf Reparatur (EU-Richtlinie 2024, bis Juli 2026 in nationales Recht umzusetzen) bis zur EU-Verpackungsverordnung (Dezember 2024 verabschiedet, gilt seit August 2026; viele Pflichten greifen ab 2030). Die EU-Verpackungsverordnung legt verbindliche Mindestquoten für recycelten Inhalt fest: 30 Prozent in Plastikflaschen ab 2030, 65 Prozent in Verpackungen ab 2040. Weiter sind alle Verpackungen ab 2030 vollständig recyclebar zu gestalten. Die Verordnung wird Industrie-Lobbygruppen zur Anpassung zwingen und ist die strengste weltweit.</p>
 
 <h3>Verbraucherperspektive — Zero Waste</h3>
-<p>Eine Bewegung, die das Mülltrennen radikal weiterdenkt, ist die <em>Zero-Waste-Bewegung</em>. Bea Johnson, Französin in Kalifornien, popularisierte sie ab 2009 mit ihrem Blog und dem Buch <em>Zero Waste Home</em> (2013). Ihre Vier-Personen-Familie produziert pro Jahr ein Glas Müll. Die fünf Prinzipien: Refuse, Reduce, Reuse, Recycle, Rot (kompostieren). In Deutschland hat sich Zero Waste in Städten wie Berlin, Köln, München durchgesetzt — Unverpackt-Läden (etwa <em>Original Unverpackt</em> in Berlin seit 2014), Lebensmittelretter-Apps wie ToGoodToGo (2015), Reparaturcafés (gegründet 2009 in Amsterdam, in Deutschland heute über 1 000). Die Bewegung ist klein im Vergleich zum Mainstream-Konsum — aber kulturell prägend.</p>
+<p>Eine Bewegung, die das Mülltrennen radikal weiterdenkt, ist die <em>Zero-Waste-Bewegung</em>. Bea Johnson, Französin in Kalifornien, popularisierte sie ab 2009 mit ihrem Blog und dem Buch <em>Zero Waste Home</em> (2013). Ihre Vier-Personen-Familie produziert pro Jahr ein Glas Müll. Die fünf Prinzipien: Refuse, Reduce, Reuse, Recycle, Rot (kompostieren). In Deutschland hat sich Zero Waste in Städten wie Berlin, Köln, München durchgesetzt — Unverpackt-Läden (etwa <em>Original Unverpackt</em> in Berlin seit 2014), Lebensmittelretter-Apps wie Too Good To Go (2015), Reparaturcafés (gegründet 2009 in Amsterdam, in Deutschland heute über 1 000). Die Bewegung ist klein im Vergleich zum Mainstream-Konsum — aber kulturell prägend.</p>
 
 <h3>Bilanz</h3>
 <p>Das deutsche Recyclingsystem ist eine politische und wirtschaftliche Leistung der letzten 35 Jahre. Es beweist, dass Umweltschutz nicht nur Verbot bedeutet, sondern auch Wirtschaftsmodell sein kann — über die Lizenzgebühren des Dualen Systems wird ein Milliardenumsatz pro Jahr generiert, etwa 25 000 Arbeitsplätze hängen an der Verwertungsindustrie. Doch das System hat auch Grenzen: Down-Cycling, Export von Restmüll, hoher Verpackungsbedarf, langsame Reduktion. Die Aufgabe der nächsten Jahre ist nicht mehr <em>Müll besser trennen</em>, sondern <em>weniger Müll erzeugen</em> — über Mehrweg-Förderung, kürzere Lieferketten, langlebigere Produkte und das Recht auf Reparatur. Die Mülltonne ist seit 1991 zum politischen Symbol geworden — und sie wird es bleiben.</p></div>
@@ -830,7 +859,10 @@ var satzbauData = [
     valid: [['die', 'EU', 'strebt', 'bis', '2050', 'eine', 'vollständige', 'Kreislaufwirtschaft', 'an', ',', 'in', 'der', 'kaum', 'noch', 'Abfall', 'entsteht']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "♻️ the recycling", "artikel": "das", "de": "Recycling", "plural": "–"}, {"id": 2, "type": "n", "en": "🗑️ the waste", "artikel": "der", "de": "Müll", "plural": "–"}, {"id": 3, "type": "n", "en": "📦 the packaging", "artikel": "die", "de": "Verpackung", "plural": "Verpackungen"}, {"id": 4, "type": "n", "en": "💰 the deposit", "artikel": "das", "de": "Pfand", "plural": "Pfänder"}, {"id": 5, "type": "n", "en": "🟢 the green dot", "artikel": "der", "de": "Grüne Punkt", "plural": "–"}, {"id": 6, "type": "n", "en": "🗑️ the waste separation", "artikel": "die", "de": "Mülltrennung", "plural": "–"}, {"id": 7, "type": "n", "en": "🔥 the incineration plant", "artikel": "die", "de": "Müllverbrennungsanlage", "plural": "Müllverbrennungsanlagen"}, {"id": 8, "type": "n", "en": "♻️ the circular economy", "artikel": "die", "de": "Kreislaufwirtschaft", "plural": "–"}, {"id": 9, "type": "n", "en": "🏭 the manufacturer", "artikel": "der", "de": "Hersteller", "plural": "Hersteller"}, {"id": 10, "type": "n", "en": "🛒 the consumer", "artikel": "der", "de": "Verbraucher", "plural": "Verbraucher"}, {"id": 11, "type": "adj", "en": "♻️ recyclable", "artikel": "", "de": "verwertbar", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌱 sustainable", "artikel": "", "de": "nachhaltig", "plural": "–"}, {"id": 13, "type": "v", "en": "🗑️ to dispose of", "artikel": "", "de": "entsorgen", "plural": "–"}, {"id": 14, "type": "v", "en": "♻️ to reprocess", "artikel": "", "de": "wiederaufbereiten", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "♻️ the recycling", "artikel": "das", "de": "Recycling", "plural": "–"}, {"id": 2, "type": "n", "en": "🗑️ the waste", "artikel": "der", "de": "Müll", "plural": "–"}, {"id": 3, "type": "n", "en": "📦 the packaging", "artikel": "die", "de": "Verpackung", "plural": "Verpackungen"}, {"id": 4, "type": "n", "en": "💰 the deposit", "artikel": "das", "de": "Pfand", "plural": "Pfänder"}, {"id": 5, "type": "n", "en": "🟢 the green dot", "artikel": "der", "de": "Grüne Punkt", "plural": "–"}, {"id": 6, "type": "n", "en": "🗑️ the waste separation", "artikel": "die", "de": "Mülltrennung", "plural": "–"}, {"id": 7, "type": "n", "en": "🔥 the incineration plant", "artikel": "die", "de": "Müllverbrennungsanlage", "plural": "Müllverbrennungsanlagen"}, {"id": 8, "type": "n", "en": "♻️ the circular economy", "artikel": "die", "de": "Kreislaufwirtschaft", "plural": "–"}, {"id": 9, "type": "n", "en": "🏭 the manufacturer", "artikel": "der", "de": "Hersteller", "plural": "Hersteller"}, {"id": 10, "type": "n", "en": "🛒 the consumer", "artikel": "der", "de": "Verbraucher", "plural": "Verbraucher"}, {"id": 11, "type": "adj", "en": "♻️ recyclable", "artikel": "", "de": "verwertbar", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌱 sustainable", "artikel": "", "de": "nachhaltig", "plural": "–"}, {"id": 13, "type": "v", "en": "🗑️ to dispose of", "artikel": "", "de": "entsorgen", "plural": "–"}, {"id": 14, "type": "v", "en": "♻️ to reprocess", "artikel": "", "de": "wiederaufbereiten", "plural": "–"}
+ ,{"id": "rw24", "type": "p", "en": "💬 common practice", "de": "gang und gäbe", "plural": ""} /*RW*/
+ ,{"id": "rw99", "type": "p", "en": "💬 in plain English", "de": "auf gut Deutsch", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3028SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1780,6 +1812,8 @@ var SP_DATA = [
   ],
   "loesung": "wiederaufbereiten"
  }
+ ,{"cue": "💬 common practice", "luecke": "", "ok": ["gang|gäbe"], "loesung": "gang und gäbe (üblich, normal sein)"} /*RW*/
+ ,{"cue": "💬 in plain English", "luecke": "", "ok": ["gut|deutsch"], "loesung": "auf gut Deutsch (klar und direkt gesagt)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1953,6 +1987,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 24, "grundform": "gang und gäbe sein", "bedeutung": "üblich, normal sein", "bild": "Alte Formel: „gang“ = gängig, „gäbe“ = gern angenommen, ursprünglich von Münzen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Homeoffice ist heute in vielen Firmen gang und gäbe."}, {"nr": 99, "grundform": "auf gut Deutsch", "bedeutung": "klar und direkt gesagt", "bild": "", "register_text": "💬 Im Gespräch – Besprechung, Kollegen, lockere Mail", "hinweis": "Leitet oft eine deutliche, unhöfliche Aussage ein.", "beispiel": "Auf gut Deutsch: Das Projekt ist gescheitert."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

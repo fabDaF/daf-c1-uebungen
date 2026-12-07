@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,34 +646,35 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Philosophical Transactions zur arXiv-Plattform — Eine Geschichte des wissenschaftlichen Artikels</div>
       <div class="section-sub">Eine wissenschaftstheoretische und schreibdidaktische Hintergrundanalyse zur Struktur und Lesetechnik wissenschaftlicher Texte.</div>
-      <div class="lese-text"><p>Wer 2026 an der Universität studiert, in der Forschungsabteilung eines Pharmakonzerns arbeitet oder den Wissenschaftsteil einer Tageszeitung redigiert, kennt sie: die wissenschaftlichen Artikel — kurze, präzise, mathematisch oder philologisch streng formulierte Texte, die das aktuelle Wissen der Welt komprimiert weitergeben. Sie sind das wichtigste Kommunikationsmedium der Wissenschaft. Wer sie nicht lesen kann, ist von einem zentralen Bereich des Wissens ausgeschlossen. Doch wie lernt man sie zu lesen — und wie sind sie überhaupt entstanden?</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wer 2026 an der Universität studiert, in der Forschungsabteilung eines Pharmakonzerns arbeitet oder den Wissenschaftsteil einer Tageszeitung redigiert, kennt sie: die wissenschaftlichen Artikel — kurze, präzise, mathematisch oder philologisch streng formulierte Texte, die das aktuelle Wissen der Welt komprimiert weitergeben. Sie sind das wichtigste Kommunikationsmedium der Wissenschaft. Wer sie nicht lesen kann, ist von einem zentralen Bereich des Wissens ausgeschlossen. Doch wie lernt man sie zu lesen — und wie sind sie überhaupt entstanden?</p>
 
 <h3>Die <em>Philosophical Transactions</em> 1665</h3>
-<p>Die Geschichte des wissenschaftlichen Artikels beginnt am 6. März 1665 in London. An diesem Tag erschien das erste Heft der <em>Philosophical Transactions of the Royal Society of London</em> — die älteste durchgehend erscheinende Wissenschaftszeitschrift der Welt. Herausgeber war Henry Oldenburg, deutscher Diplomat und Privatsekretär; er sammelte Briefe von Forschern aus ganz Europa und veröffentlichte sie systematisch. Der Vorteil: Statt persönliche Briefkommunikation gab es nun ein öffentliches, datierbares Forum, das Prioritätsstreitigkeiten regelte — wer hatte die Idee zuerst? Oldenburg führte zudem ein Begutachtungsverfahren ein: Vor Veröffentlichung lasen unabhängige Mitglieder der Royal Society die Manuskripte. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Peer Review</span> war geboren.</p>
+<p>Die Geschichte des wissenschaftlichen Artikels beginnt am 6. März 1665 in London. An diesem Tag erschien das erste Heft der <em>Philosophical Transactions of the Royal Society of London</em> — die älteste durchgehend erscheinende Wissenschaftszeitschrift der Welt. Herausgeber war Henry Oldenburg, deutscher Diplomat und Privatsekretär; er sammelte Briefe von Forschern aus ganz Europa und veröffentlichte sie systematisch. Der Vorteil: Statt persönlicher Briefkommunikation gab es nun ein öffentliches, datierbares Forum, das Prioritätsstreitigkeiten regelte — wer hatte die Idee zuerst? Oldenburg holte zudem gelegentlich das Urteil anderer Mitglieder der Royal Society ein, bevor er Manuskripte veröffentlichte. Hier liegen die Wurzeln der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Peer Review</span>.</p>
 
 <h3>Vom Brief zur Standardform</h3>
 <p>In den nächsten 250 Jahren entwickelte sich die Form des wissenschaftlichen Artikels. Im 19. Jahrhundert war sie noch lang, narrativ, persönlich; viele Aufsätze begannen mit autobiographischen Anmerkungen. Im 20. Jahrhundert kürzte sich die Form. 1972 etablierten die Naturwissenschaften das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">IMRaD-Schema</span> — Introduction, Methods, Results, Discussion. Diese Vier-Teile-Struktur, ergänzt um <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Abstract</span>, Quellenliste und manchmal Conclusion, ist 2026 globaler Standard. Das International Committee of Medical Journal Editors (ICMJE) schrieb sie 1991 für medizinische Zeitschriften vor; andere Disziplinen folgten. In den Geisteswissenschaften ist die Form weniger streng — Aufsätze in Philosophie, Geschichte oder Literaturwissenschaft folgen narrativen, argumentativen Strukturen.</p>
 
 <h3>Karl Popper und das Falsifikationsprinzip</h3>
-<p>Eine Voraussetzung des modernen wissenschaftlichen Artikels ist das Wissenschaftsverständnis, das Karl Popper 1934 in seiner <em>Logik der Forschung</em> formulierte. Popper, in Wien geboren und später in London emigriert, postulierte: Eine wissenschaftliche Aussage ist nur dann wissenschaftlich, wenn sie falsifizierbar ist — also durch potenziell widersprechende Beobachtungen widerlegt werden kann. <em>Alle Schwäne sind weiß</em> ist falsifizierbar (ein schwarzer Schwan reicht); <em>Heimkehrende Geister beeinflussen das Wetter</em> nicht. Aus dieser Prämisse folgt, dass eine <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Hypothese</span> die Methode klar formulieren muss, um die eigene Falsifikation zu ermöglichen. Diese Forderung prägt den IMRaD-Aufbau: Methoden müssen so beschrieben sein, dass die Studie wiederholbar ist.</p>
+<p>Eine Voraussetzung des modernen wissenschaftlichen Artikels ist das Wissenschaftsverständnis, das Karl Popper 1934 in seiner <em>Logik der Forschung</em> formulierte. Popper, in Wien geboren und später über Neuseeland nach London emigriert, postulierte: Eine wissenschaftliche Aussage ist nur dann wissenschaftlich, wenn sie falsifizierbar ist — also durch potenziell widersprechende Beobachtungen widerlegt werden kann. <em>Alle Schwäne sind weiß</em> ist falsifizierbar (ein schwarzer Schwan reicht); <em>Heimkehrende Geister beeinflussen das Wetter</em> nicht. Aus dieser Prämisse folgt, dass eine <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Hypothese</span> die Methode klar formulieren muss, um die eigene Falsifikation zu ermöglichen. Diese Forderung prägt den IMRaD-Aufbau: Methoden müssen so beschrieben sein, dass die Studie wiederholbar ist.</p>
 
 <h3>Aufbau im Detail — was wo steht</h3>
 <p>Ein typischer Artikel besteht aus folgenden Teilen. Erstens das Abstract (150-300 Wörter): Forschungsfrage, Methode, zentrale Ergebnisse, Schlussfolgerung. Zweitens die Einleitung (500-1500 Wörter): Stand der Forschung, Forschungslücke, eigene Forschungsfrage und Hypothese. Drittens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Methode</span>n (variabel): Versuchsaufbau, Datensammlung, Analysemethoden — alles so detailliert, dass eine andere Forschungsgruppe die Studie wiederholen könnte. Viertens die Ergebnisse: Daten, Tabellen, Grafiken, statistische Werte (p-Werte, Konfidenzintervalle, Effektstärken). Fünftens die Diskussion: Interpretation der Ergebnisse, Vergleich mit bisheriger Forschung, Einschränkungen, Ausblick. Sechstens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Quellenangabe</span> — alle zitierten Werke, oft 30-100 Quellen. Wer diesen Aufbau kennt, weiß, wo welche Information zu finden ist.</p>
 
 <h3>Lese-Strategie für Wissenschaft</h3>
-<p>Wissenschaftliche Artikel werden nicht von vorne nach hinten gelesen. Erfahrene Wissenschaftler verfolgen eine Drei-Pass-Strategie. Pass 1 (5 Minuten): Abstract lesen, Schlussfolgerungen anschauen, Grafiken überfliegen — entscheiden, ob der Artikel relevant ist. Pass 2 (30 Minuten): Einleitung detailliert lesen, Hauptergebnisse prüfen, Diskussion folgen. Pass 3 (1-2 Stunden): Methodenabschnitt durcharbeiten, statistische Berechnungen prüfen, Quellen verfolgen, eigene Notizen machen. Diese Stufung spart Zeit; sie verhindert auch, dass man sich in einem schlechten Artikel verbeißt. Zusätzlich: <em>active reading</em> — Markieren, Randnotizen machen, eigene Fragen stellen, mit anderen diskutieren.</p>
+<p>Wissenschaftliche Artikel werden nicht von vorne nach hinten gelesen. Erfahrene Wissenschaftler verfolgen eine Drei-Pass-Strategie. Pass 1 (5 Minuten): Abstract lesen, Schlussfolgerungen anschauen, Grafiken überfliegen — entscheiden, ob der Artikel relevant ist. Pass 2 (30 Minuten): Einleitung detailliert lesen, Hauptergebnisse prüfen, der Diskussion folgen. Pass 3 (1-2 Stunden): Methodenabschnitt durcharbeiten, statistische Berechnungen prüfen, Quellen verfolgen, eigene Notizen machen. Diese Stufung <span class="idiom idiom-ende" data-nr="97" tabindex="0" role="button">schlägt zwei Fliegen mit einer Klappe</span>: Sie spart Zeit und verhindert, dass man sich in einem schlechten Artikel verbeißt. Zusätzlich: <em>active reading</em> — Markieren, Randnotizen machen, eigene Fragen stellen, mit anderen diskutieren.</p>
 
 <h3>Die <em>Reproduzierbarkeit</em>skrise</h3>
-<p>Seit etwa 2010 erschüttert eine ernste Krise den Wissenschaftsbetrieb. 2005 publizierte der Stanford-Epidemiologe John Ioannidis im PLoS Medicine den Aufsatz <em>Why Most Published Research Findings Are False</em>. Seine These: Aufgrund kleiner Stichproben, statistischer Tricks und Publikationsbias sind die Mehrheit der publizierten Studien falsch oder nicht reproduzierbar. Bayer Healthcare versuchte 2011, 67 publizierte Krebsforschungsergebnisse zu reproduzieren — nur 25 Prozent gelangen. Amgen meldete 2012 ähnliche Quoten. Ein 2015 vom Center for Open Science (Brian Nosek, Charlottesville) durchgeführtes <em>Reproducibility Project</em> versuchte, 100 Psychologie-Studien zu reproduzieren — nur 39 Prozent gelangen. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Reproduzierbarkeit</span>skrise hat Reformen ausgelöst: Präregistrierung von Studien, offene Daten (Open Data), strengere Peer Review.</p>
+<p>Seit etwa 2010 erschüttert eine ernste Krise den Wissenschaftsbetrieb. 2005 publizierte der Stanford-Epidemiologe John Ioannidis im PLoS Medicine den Aufsatz <em>Why Most Published Research Findings Are False</em>. Seine These: Aufgrund kleiner Stichproben, statistischer Tricks und Publikationsbias ist die Mehrheit der publizierten Studien falsch oder nicht reproduzierbar. Bayer Healthcare versuchte 2011, 67 publizierte Krebsforschungsergebnisse zu reproduzieren — nur 25 Prozent gelangen. Amgen meldete 2012 ähnliche Quoten. Ein 2015 vom Center for Open Science (Brian Nosek, Charlottesville) durchgeführtes <em>Reproducibility Project</em> versuchte, 100 Psychologie-Studien zu reproduzieren — nur 39 Prozent gelangen. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Reproduzierbarkeit</span>skrise hat Reformen ausgelöst: Präregistrierung von Studien, offene Daten (Open Data), strengere Peer Review.</p>
 
 <h3>Open Access und arXiv</h3>
 <p>Eine zweite Reformbewegung ist Open Access — der freie Zugang zu wissenschaftlicher Forschung. Seit den 1990ern entwickelten Forscher Plattformen, auf denen sie Manuskripte vor der formalen Peer Review veröffentlichen konnten. Die einflussreichste ist <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">arXiv</span>, gegründet 1991 von Paul Ginsparg am Los Alamos National Laboratory. arXiv (sprich: <em>archive</em>) bietet Preprints in Physik, Mathematik, Informatik. 2026 enthält die Plattform über 2,5 Millionen Texte, jährlich kommen 250 000 hinzu. Andere Preprint-Server: bioRxiv für Lebenswissenschaften (2013), medRxiv für Medizin (2019), SSRN für Sozialwissenschaften (1994). Die EU-Plan-S-Initiative (Anfang 2021) verlangt von 17 nationalen Forschungsförderern, dass alle aus öffentlichen Mitteln geförderten Forschungsergebnisse Open Access veröffentlicht werden. In Deutschland fördert die DFG (Deutsche Forschungsgemeinschaft) seit 2018 Open-Access-Publikationen mit Kosten-Übernahme.</p>
 
 <h3>KI und der wissenschaftliche Artikel 2026</h3>
-<p>Eine neue Welle der Veränderung kommt durch Künstliche Intelligenz. ChatGPT, Claude und Gemini schreiben seit 2022 zunehmend wissenschaftliche Texte — ganze Abstracts, Einleitungen, Diskussionen. Eine Stanford-Studie 2024 zeigte: Etwa zehn Prozent der 2024 publizierten medizinischen Artikel enthalten KI-generierte Passagen. Wissenschaftsverlage reagieren ambivalent: Nature, Science, Cell verbieten seit Januar 2024 ChatGPT als Mit-Autor (KI kann nicht haftbar gemacht werden); andere fordern eine transparente Deklaration der KI-Nutzung. Eine zweite Anwendung ist die Lese-Hilfe: Tools wie Elicit, SciSpace und Consensus.app fassen wissenschaftliche Artikel automatisch zusammen, beantworten Fragen, vergleichen Studien. Sie ersetzen das Lesen nicht — aber sie machen es effizienter, vor allem bei Literatur-Recherche.</p>
+<p>Eine neue Welle der Veränderung kommt durch Künstliche Intelligenz. ChatGPT, Claude und Gemini schreiben seit 2022 zunehmend wissenschaftliche Texte — ganze Abstracts, Einleitungen, Diskussionen. Eine Stanford-Studie 2024 zeigte: Etwa zehn Prozent der 2024 publizierten medizinischen Artikel enthalten KI-generierte Passagen. Wissenschaftsverlage reagieren ambivalent: Nature, Science, Cell verbieten seit Januar 2023 ChatGPT als Mit-Autor (KI kann nicht haftbar gemacht werden); andere fordern eine transparente Deklaration der KI-Nutzung. Eine zweite Anwendung ist die Lese-Hilfe: Tools wie Elicit, SciSpace und Consensus.app fassen wissenschaftliche Artikel automatisch zusammen, beantworten Fragen, vergleichen Studien. Sie ersetzen das Lesen nicht — aber sie machen es effizienter, vor allem bei Literatur-Recherche.</p>
 
 <h3>Bilanz</h3>
-<p>Den wissenschaftlichen Artikel zu lesen, ist eine erlernbare Fertigkeit. Wer sie beherrscht, hat Zugang zu einem zentralen Speicher menschlichen Wissens; wer sie nicht beherrscht, ist auf populärwissenschaftliche Übersetzungen angewiesen, die oft unvollständig oder verzerrt sind. Die Form des wissenschaftlichen Artikels ist 360 Jahre alt; ihre Standardisierung im IMRaD ist 50 Jahre alt; ihre digitalen Plattformen sind 35 Jahre alt; ihre KI-Erweiterungen sind drei Jahre alt. Doch die Grundtechniken bleiben dieselben: kritisches Lesen, methodologisches Verstehen, Quellenverfolgung, Reproduzierbarkeitsdenken. Wer 2026 wissenschaftliche Artikel lesen lernt, lernt eine Disziplin, die sich an die Wurzeln aller modernen Erkenntnis anschließt — von der Royal Society 1665 bis zum arXiv-Preprint heute Morgen.</p></div>
+<p>Den wissenschaftlichen Artikel zu lesen, ist eine erlernbare Fertigkeit. Wer sie beherrscht, hat Zugang zu einem zentralen Speicher menschlichen Wissens; wer sie nicht beherrscht, ist auf populärwissenschaftliche Übersetzungen angewiesen, die oft unvollständig oder verzerrt sind. Die Form des wissenschaftlichen Artikels ist 360 Jahre alt; ihre Standardisierung im IMRaD ist 50 Jahre alt; ihre digitalen Plattformen sind 35 Jahre alt; ihre KI-Erweiterungen sind vier Jahre alt. Doch die Grundtechniken bleiben dieselben: kritisches Lesen, methodologisches Verstehen, Quellenverfolgung, Reproduzierbarkeitsdenken. Wer 2026 wissenschaftliche Artikel lesen lernt, lernt eine Disziplin, die sich an die Wurzeln aller modernen Erkenntnis anschließt — von der Royal Society 1665 bis zum arXiv-Preprint heute Morgen.</p></div>
     </div>
   </div>
 
@@ -830,7 +858,9 @@ var satzbauData = [
     valid: [['Quellenangaben', 'sind', 'das', 'Rückgrat', 'wissenschaftlicher', 'Integrität', ',', 'ohne', 'das', 'jede', 'seriöse', 'Forschung', 'sofort', 'zusammenbrechen', 'würde']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "📄 the abstract", "artikel": "das", "de": "Abstract", "plural": "Abstracts"}, {"id": 2, "type": "n", "en": "📐 the IMRaD scheme", "artikel": "das", "de": "IMRaD-Schema", "plural": "–"}, {"id": 3, "type": "n", "en": "🔍 the peer review", "artikel": "die", "de": "Peer Review", "plural": "Peer Reviews"}, {"id": 4, "type": "n", "en": "💡 the hypothesis", "artikel": "die", "de": "Hypothese", "plural": "Hypothesen"}, {"id": 5, "type": "n", "en": "🔬 the method", "artikel": "die", "de": "Methode", "plural": "Methoden"}, {"id": 6, "type": "n", "en": "📚 the citation", "artikel": "die", "de": "Quellenangabe", "plural": "Quellenangaben"}, {"id": 7, "type": "n", "en": "🔁 the reproducibility", "artikel": "die", "de": "Reproduzierbarkeit", "plural": "–"}, {"id": 8, "type": "n", "en": "📊 the result", "artikel": "das", "de": "Ergebnis", "plural": "Ergebnisse"}, {"id": 9, "type": "n", "en": "🧠 the insight", "artikel": "die", "de": "Erkenntnis", "plural": "Erkenntnisse"}, {"id": 10, "type": "n", "en": "🎯 the overview", "artikel": "der", "de": "Überblick", "plural": "–"}, {"id": 11, "type": "adj", "en": "🎓 well-founded", "artikel": "", "de": "belegt", "plural": "–"}, {"id": 12, "type": "adj", "en": "📝 inevitable", "artikel": "", "de": "unumgänglich", "plural": "–"}, {"id": 13, "type": "v", "en": "📖 to discuss", "artikel": "", "de": "erörtern", "plural": "–"}, {"id": 14, "type": "v", "en": "🔖 to embed", "artikel": "", "de": "einbetten", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "📄 the abstract", "artikel": "das", "de": "Abstract", "plural": "Abstracts"}, {"id": 2, "type": "n", "en": "📐 the IMRaD scheme", "artikel": "das", "de": "IMRaD-Schema", "plural": "–"}, {"id": 3, "type": "n", "en": "🔍 the peer review", "artikel": "die", "de": "Peer Review", "plural": "Peer Reviews"}, {"id": 4, "type": "n", "en": "💡 the hypothesis", "artikel": "die", "de": "Hypothese", "plural": "Hypothesen"}, {"id": 5, "type": "n", "en": "🔬 the method", "artikel": "die", "de": "Methode", "plural": "Methoden"}, {"id": 6, "type": "n", "en": "📚 the citation", "artikel": "die", "de": "Quellenangabe", "plural": "Quellenangaben"}, {"id": 7, "type": "n", "en": "🔁 the reproducibility", "artikel": "die", "de": "Reproduzierbarkeit", "plural": "–"}, {"id": 8, "type": "n", "en": "📊 the result", "artikel": "das", "de": "Ergebnis", "plural": "Ergebnisse"}, {"id": 9, "type": "n", "en": "🧠 the insight", "artikel": "die", "de": "Erkenntnis", "plural": "Erkenntnisse"}, {"id": 10, "type": "n", "en": "🎯 the overview", "artikel": "der", "de": "Überblick", "plural": "–"}, {"id": 11, "type": "adj", "en": "🎓 well-founded", "artikel": "", "de": "belegt", "plural": "–"}, {"id": 12, "type": "adj", "en": "📝 inevitable", "artikel": "", "de": "unumgänglich", "plural": "–"}, {"id": 13, "type": "v", "en": "📖 to discuss", "artikel": "", "de": "erörtern", "plural": "–"}, {"id": 14, "type": "v", "en": "🔖 to embed", "artikel": "", "de": "einbetten", "plural": "–"}
+ ,{"id": "rw97", "type": "p", "en": "💬 to kill two birds with one stone", "de": "zwei Fliegen mit einer Klappe schlagen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3035RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1780,6 +1810,7 @@ var SP_DATA = [
   ],
   "loesung": "einbetten"
  }
+ ,{"cue": "💬 to kill two birds with one stone", "luecke": "", "ok": ["fliegen|klappe"], "loesung": "zwei Fliegen mit einer Klappe schlagen (mit einer Handlung zwei Ziele erreichen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1953,6 +1984,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 97, "grundform": "zwei Fliegen mit einer Klappe schlagen", "bedeutung": "mit einer Handlung zwei Ziele erreichen", "bild": "Mit einem Schlag der Fliegenklatsche trifft man zwei Fliegen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Mit dem Rad zur Arbeit schlage ich zwei Fliegen mit einer Klappe: Sport und kein Stau."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,7 +646,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Darwin-Buch zur Maxwell-Gleichung — Eine Wissenschaftsrevolution des 19. Jahrhunderts</div>
       <div class="section-sub">Eine wissenschaftshistorische Hintergrundanalyse zur Naturwissenschaft des 19. Jahrhunderts und ihren Kulturfolgen.</div>
-      <div class="lese-text"><p>Wer 2026 von <em>Wissenschaft</em> spricht, meint meist Quantenphysik, Genetik, Künstliche Intelligenz. Das Fundament dieser modernen Forschung wurde aber im 19. Jahrhundert gelegt — in einer dichten Welle von Durchbrüchen, die das Selbst- und Weltverständnis der Menschheit grundlegend veränderten. Charles Darwin, Gregor Mendel, James Clerk Maxwell, Dmitri Mendelejew, Louis Pasteur, Robert Koch, Sigmund Freud — sie alle wirkten innerhalb von 50 Jahren und legten die Grundlagen für das, was 2026 unsere wissenschaftliche Realität ist.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wer 2026 von <em>Wissenschaft</em> spricht, meint meist Quantenphysik, Genetik, Künstliche Intelligenz. Das Fundament dieser modernen Forschung wurde aber im 19. Jahrhundert gelegt — in einer dichten Welle von Durchbrüchen, die das Selbst- und Weltverständnis der Menschheit grundlegend veränderten. Charles Darwin, Gregor Mendel, James Clerk Maxwell, Dmitri Mendelejew, Louis Pasteur, Robert Koch, Sigmund Freud — sie alle wirkten innerhalb von 50 Jahren und legten die Grundlagen für das, was 2026 unsere wissenschaftliche Realität ist.</p>
 
 <h3>Darwin und die <em>Evolution</em> 1859</h3>
 <p>Am 24. November 1859 veröffentlichte ein englischer Privatgelehrter ein Buch, das die Welt veränderte. Charles Darwins <em>On the Origin of Species by Means of Natural Selection</em> erschien in 1 250 Exemplaren — sie waren am ersten Tag ausverkauft. Darwin (1809-1882) hatte 22 Jahre an der Theorie gearbeitet — von seiner Beagle-Reise 1831-1836 bis zur Publikation. Die zentrale Idee: Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Evolution</span> der Arten erfolgt durch natürliche Selektion — Variation, Vererbung, differenzieller Reproduktionserfolg. Darwins Theorie wurde sofort kontrovers diskutiert; das berühmte Oxford-Streitgespräch zwischen Bischof Wilberforce und Thomas Huxley 1860 ist eines der bekanntesten Wissenschaftsereignisse der Geschichte. Bis 1872, in der sechsten Auflage seines Werks, hatte sich die Theorie in der wissenschaftlichen Welt durchgesetzt.</p>
@@ -628,22 +656,22 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Sieben Jahre nach Darwin publizierte ein Augustinermönch im mährischen Brünn (heute Brno) Studien, die die Genetik begründeten — und niemand bemerkte es. Gregor Mendel (1822-1884) hatte zwischen 1856 und 1863 28 000 Erbsenpflanzen im Klostergarten gezogen, bestäubt, gekreuzt und ihre Merkmale gezählt. Sein Aufsatz <em>Versuche über Pflanzen-Hybriden</em> (1866) formulierte die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Vererbungslehre</span>: Merkmale werden in diskreten Einheiten (heute: Gene) weitergegeben; sie haben dominante und rezessive Allele; sie segregieren in Gameten unabhängig. Doch Mendels Arbeit wurde erst 1900 wiederentdeckt — gleichzeitig durch Hugo de Vries (Amsterdam), Carl Correns (Tübingen) und Erich von Tschermak (Wien). Damit begann das genetische 20. Jahrhundert.</p>
 
 <h3>Maxwells <em>Elektrodynamik</em> 1861-65</h3>
-<p>Während Darwin die Biologie revolutionierte, vereinheitlichte ein 30-jähriger schottischer Physiker die Physik. James Clerk Maxwell (1831-1879) formulierte zwischen 1861 und 1865 in Edinburgh und Cambridge vier Differentialgleichungen, die Elektrizität und Magnetismus als zwei Aspekte desselben Felds beschrieben. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Elektrodynamik</span> war die zweite große Vereinheitlichung der Physik nach Newtons Mechanik. Eine Konsequenz war erstaunlich: Aus Maxwells Gleichungen folgt, dass elektromagnetische Wellen sich mit Lichtgeschwindigkeit ausbreiten — Licht <em>ist</em> elektromagnetische Welle. Heinrich Hertz wies dies 1888 in Karlsruhe experimentell nach; Guglielmo Marconi nutzte es 1896 für die erste Funkübertragung; Telegrafie, Radio, Fernsehen, Mobilfunk, WLAN — alle bauen auf Maxwells Erkenntnis auf.</p>
+<p>Während Darwin die Biologie revolutionierte, vereinheitlichte ein 30-jähriger schottischer Physiker die Physik. James Clerk Maxwell (1831-1879) formulierte zwischen 1861 und 1865 in London vier Differentialgleichungen, die Elektrizität und Magnetismus als zwei Aspekte desselben Felds beschrieben. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Elektrodynamik</span> war die zweite große Vereinheitlichung der Physik nach Newtons Mechanik. Eine Konsequenz war erstaunlich: Aus Maxwells Gleichungen folgt, dass elektromagnetische Wellen sich mit Lichtgeschwindigkeit ausbreiten — Licht <em>ist</em> elektromagnetische Welle. Heinrich Hertz wies dies 1888 in Karlsruhe experimentell nach; Guglielmo Marconi nutzte es 1896 für die erste Funkübertragung; Telegrafie, Radio, Fernsehen, Mobilfunk, WLAN — alle bauen auf Maxwells Erkenntnis auf.</p>
 
 <h3>Mendelejews <em>Periodensystem</em> 1869</h3>
-<p>Acht Jahre später erschuf in St. Petersburg ein anderer Wissenschaftler ein Werk vergleichbarer Wirkung. Dmitri Mendelejew (1834-1907) ordnete am 6. März 1869 die damals 63 bekannten chemischen Elemente nach steigendem Atomgewicht und chemischer Ähnlichkeit. Das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Periodensystem</span> hatte Lücken — und Mendelejew sagte voraus: An dieser Stelle muss ein noch unbekanntes Element existieren, mit folgenden Eigenschaften. 1875 entdeckte Lecoq de Boisbaudran das Gallium, 1879 Nilson das Scandium, 1886 Winkler das Germanium — alle drei mit den Eigenschaften, die Mendelejew vorhergesagt hatte. Das Periodensystem ist 2026 noch das wichtigste Werkzeug jeder Chemie-Vorlesung — und Wissenschaftshistoriker rechnen Mendelejews Vorhersage zu den eindrucksvollsten Beispielen wissenschaftlicher Methodik.</p>
+<p>Wenige Jahre später erschuf in St. Petersburg ein anderer Wissenschaftler ein Werk vergleichbarer Wirkung. Dmitri Mendelejew (1834-1907) ordnete am 6. März 1869 die damals 63 bekannten chemischen Elemente nach steigendem Atomgewicht und chemischer Ähnlichkeit. Das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Periodensystem</span> hatte Lücken — und Mendelejew sagte voraus: An dieser Stelle muss ein noch unbekanntes Element existieren, mit folgenden Eigenschaften. 1875 entdeckte Lecoq de Boisbaudran das Gallium, 1879 Nilson das Scandium, 1886 Winkler das Germanium — in allen drei Fällen <span class="idiom" data-nr="31" tabindex="0" role="button">traf</span> Mendelejews Vorhersage der Eigenschaften <span class="idiom idiom-ende" data-nr="31" tabindex="0" role="button">ins Schwarze</span>. Das Periodensystem ist 2026 noch das wichtigste Werkzeug jeder Chemie-Vorlesung — und Wissenschaftshistoriker rechnen Mendelejews Vorhersage zu den eindrucksvollsten Beispielen wissenschaftlicher Methodik.</p>
 
 <h3>Pasteur, Koch und die <em>Bakteriologie</em></h3>
 <p>Auch die Medizin erlebte ihre Revolution. In Frankreich entwickelte Louis Pasteur (1822-1895) ab 1862 die Keimtheorie — Krankheiten werden durch Mikroorganismen verursacht, nicht durch <em>Miasmen</em> (faule Luft). 1864 erfand er die <em>Pasteurisierung</em> für Wein und Bier; 1885 impfte er einen 9-jährigen Jungen, Joseph Meister, gegen Tollwut — die erste erfolgreiche Therapie nach Biss eines tollwütigen Hundes. In Deutschland wies Robert Koch (1843-1910) systematisch Krankheitserreger nach: Milzbrand 1876, Tuberkulose 1882 (Vortrag <em>Die Ätiologie der Tuberkulose</em>, 24. März 1882, Berlin), Cholera 1883. Koch formulierte vier Postulate, die bis heute gelten — der Standard, um zu beweisen, dass ein Mikroorganismus eine Krankheit verursacht. Beide Forscher wurden zu Nationalhelden ihrer Länder; ihre Konkurrenz war Teil eines deutsch-französischen Kulturkampfs nach 1871.</p>
 
 <h3><em>Thermodynamik</em> und das Universum</h3>
-<p>Eine vierte Revolution betraf die Energie. Sadi Carnot (1796-1832) hatte 1824 in seinem Werk <em>Réflexions sur la puissance motrice du feu</em> die Grundlagen der Wärmelehre formuliert — Dampfmaschinen, ihre Effizienz, ihre Grenzen. Rudolf Clausius prägte 1850 in Berlin den Begriff <em>Entropie</em> — ein Maß für Unordnung in einem System; der zweite Hauptsatz der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Thermodynamik</span> sagt: Die Entropie eines abgeschlossenen Systems nimmt nie ab. Ludwig Boltzmann (Wien, München, Leipzig) gab 1872 eine statistische Begründung — Entropie ist ein Maß für die Anzahl möglicher Mikrozustände. Boltzmanns Gleichung <em>S = k log W</em> steht heute auf seinem Grabstein in Wien. Die Thermodynamik ist mehr als technische Theorie — sie sagt etwas über die Pfeile der Zeit und das Schicksal des Universums (<em>Wärmetod</em>) aus.</p>
+<p>Eine vierte Revolution betraf die Energie. Sadi Carnot (1796-1832) hatte 1824 in seinem Werk <em>Réflexions sur la puissance motrice du feu</em> die Grundlagen der Wärmelehre formuliert — Dampfmaschinen, ihre Effizienz, ihre Grenzen. Rudolf Clausius prägte 1865 in Zürich den Begriff <em>Entropie</em> — ein Maß für Unordnung in einem System; der zweite Hauptsatz der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Thermodynamik</span> sagt: Die Entropie eines abgeschlossenen Systems nimmt nie ab. Ludwig Boltzmann (Wien, München, Leipzig) gab 1872 eine statistische Begründung — Entropie ist ein Maß für die Anzahl möglicher Mikrozustände. Boltzmanns Gleichung <em>S = k log W</em> steht heute auf seinem Grabstein in Wien. Die Thermodynamik ist mehr als technische Theorie — sie sagt etwas über die Pfeile der Zeit und das Schicksal des Universums (<em>Wärmetod</em>) aus.</p>
 
 <h3>Freud und die <em>Psychoanalyse</em> 1899</h3>
 <p>Am Ende des Jahrhunderts begründete Sigmund Freud (1856-1939) in Wien eine neue Disziplin — die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Psychoanalyse</span>. Sein Hauptwerk <em>Die Traumdeutung</em> erschien im November 1899 — der Verleger Franz Deuticke datierte es auf 1900, weil das ein neues Jahrhundert markierte. Freud postulierte, dass das Bewusstsein nur die Spitze des Eisbergs ist; das Unbewusste — Triebe, Verdrängungen, Komplexe — bestimmt das menschliche Handeln. Die Methode: freie Assoziation, Traumdeutung, Couch. Die Psychoanalyse hat sich wissenschaftlich nicht durchgesetzt — viele Behauptungen sind nicht falsifizierbar (Karl Popper). Aber sie veränderte das Selbstverständnis des Menschen radikaler als jede vorherige Theorie. Begriffe wie <em>Verdrängung</em>, <em>Freudscher Versprecher</em>, <em>Ödipus-Komplex</em> sind in die Allgemeinsprache eingegangen.</p>
 
 <h3>Die <em>Industrielle Revolution</em> als Kontext</h3>
-<p>All diese Forscher lebten und wirkten im Schatten der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Industrielle Revolution</span>. Das 19. Jahrhundert sah die Eisenbahn (1825 Stockton-Darlington), das Telegrafennetz (1844 Baltimore-Washington), die Glühbirne (1879 Edison), das Auto (1886 Daimler/Benz), das Telefon (1876 Bell), das Funksignal (1896 Marconi). Diese technische Anwendung war die zweite Hälfte der Wissenschaftsrevolution — Theorie ohne Praxis blieb nicht. Maxwells Gleichungen wurden zur Funktechnik, Pasteurs Keimtheorie zur antiseptischen Chirurgie, Mendelejews Periodensystem zur synthetischen Chemie (Ammoniaksynthese 1909, Aspirin 1899, Kunststoffe).</p>
+<p>All diese Forscher lebten und wirkten im Schatten der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Industriellen Revolution</span>. Das 19. Jahrhundert sah die Eisenbahn (1825 Stockton-Darlington), das Telegrafennetz (1844 Baltimore-Washington), die Glühbirne (1879 Edison), das Auto (1886 Daimler/Benz), das Telefon (1876 Bell), das Funksignal (1896 Marconi). Diese technische Anwendung war die zweite Hälfte der Wissenschaftsrevolution — Theorie ohne Praxis blieb nicht. Maxwells Gleichungen wurden zur Funktechnik, Pasteurs Keimtheorie zur antiseptischen Chirurgie, Mendelejews Periodensystem zur synthetischen Chemie (Ammoniaksynthese 1909, Aspirin 1899, Kunststoffe).</p>
 
 <h3>Bilanz</h3>
 <p>Das 19. Jahrhundert war für die Wissenschaft, was die Renaissance für die Kunst war — eine kreative Epoche unvergleichlicher Dichte. Sechs der bedeutendsten Theorien der Moderne — Evolution, Genetik, Elektrodynamik, Periodensystem, Bakteriologie, Thermodynamik — entstanden zwischen 1830 und 1900. Was diese Wissenschaft auszeichnete, war nicht nur die theoretische Tiefe, sondern die <em>fruchtbare praktische Verwertung</em> — wie der deutsche Biologe Ernst Haeckel 1899 in seinen <em>Welträtseln</em> schrieb. Die Vorlesungen 2026 an deutschen Universitäten beziehen sich noch immer auf Maxwell, Mendel, Mendelejew. Wer ihre Werke liest, versteht, woher unsere wissenschaftliche Welt kommt — und mit welchen offenen Fragen sie 2026 vor uns liegt: Bewusstsein, Komplexität, Klimaforschung, KI. Die Aufgabe der nächsten Generation ist nicht trivialer als die der Generation Darwins.</p></div>
@@ -830,7 +858,9 @@ var satzbauData = [
     valid: [['Freud', 'prägte', 'das', 'Menschenbild', 'des', '20.', 'Jahrhunderts', ',', 'indem', 'er', 'mit', 'der', 'Psychoanalyse', 'das', 'Unbewusste', 'erforschte']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌳 the evolution", "artikel": "die", "de": "Evolution", "plural": "Evolutionen"}, {"id": 2, "type": "n", "en": "🧬 the heredity", "artikel": "die", "de": "Vererbungslehre", "plural": "–"}, {"id": 3, "type": "n", "en": "⚡ the electrodynamics", "artikel": "die", "de": "Elektrodynamik", "plural": "–"}, {"id": 4, "type": "n", "en": "⚗️ the periodic system", "artikel": "das", "de": "Periodensystem", "plural": "Periodensysteme"}, {"id": 5, "type": "n", "en": "🦠 the bacteriology", "artikel": "die", "de": "Bakteriologie", "plural": "–"}, {"id": 6, "type": "n", "en": "🌡️ the thermodynamics", "artikel": "die", "de": "Thermodynamik", "plural": "–"}, {"id": 7, "type": "n", "en": "🧠 the psychoanalysis", "artikel": "die", "de": "Psychoanalyse", "plural": "–"}, {"id": 8, "type": "n", "en": "🏭 the industrial revolution", "artikel": "die", "de": "Industrielle Revolution", "plural": "Industrielle Revolutionen"}, {"id": 9, "type": "n", "en": "🔬 the natural science", "artikel": "die", "de": "Naturwissenschaft", "plural": "Naturwissenschaften"}, {"id": 10, "type": "n", "en": "🚀 the progress", "artikel": "der", "de": "Fortschritt", "plural": "Fortschritte"}, {"id": 11, "type": "adj", "en": "🤔 unbiased", "artikel": "", "de": "unbefangen", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌟 fruitful", "artikel": "", "de": "fruchtbar", "plural": "–"}, {"id": 13, "type": "v", "en": "🚀 to surpass", "artikel": "", "de": "überflügeln", "plural": "–"}, {"id": 14, "type": "v", "en": "🎨 to shape", "artikel": "", "de": "prägen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌳 the evolution", "artikel": "die", "de": "Evolution", "plural": "Evolutionen"}, {"id": 2, "type": "n", "en": "🧬 the heredity", "artikel": "die", "de": "Vererbungslehre", "plural": "–"}, {"id": 3, "type": "n", "en": "⚡ the electrodynamics", "artikel": "die", "de": "Elektrodynamik", "plural": "–"}, {"id": 4, "type": "n", "en": "⚗️ the periodic system", "artikel": "das", "de": "Periodensystem", "plural": "Periodensysteme"}, {"id": 5, "type": "n", "en": "🦠 the bacteriology", "artikel": "die", "de": "Bakteriologie", "plural": "–"}, {"id": 6, "type": "n", "en": "🌡️ the thermodynamics", "artikel": "die", "de": "Thermodynamik", "plural": "–"}, {"id": 7, "type": "n", "en": "🧠 the psychoanalysis", "artikel": "die", "de": "Psychoanalyse", "plural": "–"}, {"id": 8, "type": "n", "en": "🏭 the industrial revolution", "artikel": "die", "de": "Industrielle Revolution", "plural": "Industrielle Revolutionen"}, {"id": 9, "type": "n", "en": "🔬 the natural science", "artikel": "die", "de": "Naturwissenschaft", "plural": "Naturwissenschaften"}, {"id": 10, "type": "n", "en": "🚀 the progress", "artikel": "der", "de": "Fortschritt", "plural": "Fortschritte"}, {"id": 11, "type": "adj", "en": "🤔 unbiased", "artikel": "", "de": "unbefangen", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌟 fruitful", "artikel": "", "de": "fruchtbar", "plural": "–"}, {"id": 13, "type": "v", "en": "🚀 to surpass", "artikel": "", "de": "überflügeln", "plural": "–"}, {"id": 14, "type": "v", "en": "🎨 to shape", "artikel": "", "de": "prägen", "plural": "–"}
+ ,{"id": "rw31", "type": "p", "en": "💬 to hit the bull's eye", "de": "ins Schwarze treffen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3027RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1780,6 +1810,7 @@ var SP_DATA = [
   ],
   "loesung": "prägen"
  }
+ ,{"cue": "💬 to hit the bull's eye", "luecke": "", "ok": ["schwarze|ins"], "loesung": "ins Schwarze treffen (genau das Richtige sagen oder tun)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1953,6 +1984,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 31, "grundform": "ins Schwarze treffen", "bedeutung": "genau das Richtige sagen oder tun", "bild": "Der Schuss trifft die schwarze Mitte der Zielscheibe.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Mit dieser Frage hat sie ins Schwarze getroffen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

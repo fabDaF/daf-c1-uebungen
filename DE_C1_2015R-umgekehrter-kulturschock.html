@@ -645,6 +645,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,11 +738,12 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Die zweite Rückkehr — Warum Heimkommen heute schwieriger ist als Aufbrechen</div>
       <div class="section-sub">Eine kulturpsychologische Hintergrundanalyse über den umgekehrten Kulturschock — und die Frage, warum die Heimkehr eine eigene Krise ist.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Die Szene wiederholt sich an jedem Frankfurter Montagmorgen: Eine Erasmus-Studentin steigt aus dem Flieger, fällt der Mutter um den Hals, fährt nach Hause, kocht sich einen Kaffee — und sitzt am Donnerstagabend allein im alten Kinderzimmer und versteht nicht, warum sie weint. Sie war ein Jahr in Lissabon, hat dort Freundschaften, Routinen und ein eigenes Leben aufgebaut. Jetzt ist sie zurück in der Heimat, in der sie aufgewachsen ist — und fühlt sich fremder als am ersten Tag in Portugal. Was ihr widerfährt, hat einen Namen: <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">umgekehrter Kulturschock</span>. Und er ist die unterschätzteste Phase jeder <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Auslandserfahrung</span>.</p>
 
         <h3>Warum niemand vorbereitet ist</h3>
-        <p>Auf den klassischen Kulturschock — die Krise des Aufbruchs — bereiten Universitäten, Reiseführer und Erfahrungsberichte heute relativ gut vor. Wer ins Ausland geht, weiß, dass er in der ersten Phase verzückt sein wird, in der zweiten verloren, in der dritten allmählich ankommt. Diese psychologische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">U-Kurve</span> haben Lysgaard 1955 und Oberg 1960 in den frühen Studien zur Migration beschrieben. Was lange ungenannt blieb, ist die Spiegelkurve am Ende der Reise. Die Heimkehr ist nicht der natürliche Endpunkt einer Geschichte, sondern der Beginn einer zweiten. Und auf diese zweite Geschichte stellt sich kaum jemand ein — weil die Heimat doch genau das ist, was man kennt.</p>
+        <p>Auf den klassischen Kulturschock — die Krise des Aufbruchs — bereiten Universitäten, Reiseführer und Erfahrungsberichte heute relativ gut vor. Wer ins Ausland geht, weiß, dass er in der ersten Phase verzückt sein wird, in der zweiten verloren, und in der dritten allmählich ankommen wird. Diese psychologische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">U-Kurve</span> haben Lysgaard 1955 und Oberg 1960 in den frühen Studien zur Migration beschrieben. Was lange ungenannt blieb, ist die Spiegelkurve am Ende der Reise. Die Heimkehr ist nicht der natürliche Endpunkt einer Geschichte, sondern der Beginn einer zweiten. Und auf diese zweite Geschichte stellt sich kaum jemand ein — weil die Heimat doch genau das ist, was man kennt.</p>
 
         <h3>Die Phasen — von der Euphorie ins Loch</h3>
         <p>Die ersten Tage zu Hause sind meist euphorisch. Man trifft alte Freunde, isst die Lieblingsgerichte, schläft im eigenen Bett, freut sich über das vertraute Brot, das es im Ausland nicht gab. Dann beginnen die ersten Reibungen. Eine Freundin reagiert nicht mehr so wie früher; das Lieblingscafé hat geschlossen; der vertraute Vorort ist anders bebaut. Vor allem aber: Niemand will mehr wirklich detailliert hören, wie es war. Die Heimkehrgeschichten interessieren nach drei Tagen niemanden mehr. Gleichzeitig erscheinen die Geschichten von zu Hause — wer wen kennt, wer mit wem Schluss gemacht hat, wer wo arbeitet — seltsam belanglos. Es ist genau diese gegenseitige Bedeutungslosigkeit, die zur eigentlichen Tiefphase führt: dem Gefühl, an beiden Orten gleichzeitig nicht mehr ganz zu Hause zu sein.</p>
@@ -724,7 +752,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Die Symptome der mittleren Phase sind erstaunlich konstant über Studienpopulationen hinweg. Die Heimkehrer entwickeln <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Stimmungsschwankungen</span>, kritisieren ihre Heimat plötzlich schärfer als zuvor, werden ungeduldig im Alltag, ermüden schneller. Das innere Gefühl der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Entfremdung</span> sucht sich oft Ventile in vergleichendem Reden — <em>im Ausland war das anders, da haben sie das besser gemacht</em>. Wer das ein paar Wochen ertragen muss, findet es zunehmend schwer, die Heimkehrer nicht für undankbar zu halten. Tatsächlich aber drückt sich in dieser Vergleicherei kein Snobismus aus, sondern ein Versuch der psychologischen Selbstverortung: Wer im Ausland war, hat zwei Vergleichsmaßstäbe — und der zweite ist nicht mehr abzuschalten.</p>
 
         <h3>Was die Forschung 2024 hinzufügt</h3>
-        <p>Eine umfangreiche Längsschnittstudie der Universität Leiden, deren Ergebnisse im November 2024 in der Fachzeitschrift <em>Cross-Cultural Research</em> erschienen sind, hat 4 800 Erasmus-Heimkehrer zwischen 2018 und 2023 begleitet. Der wichtigste Befund: Die digitale Vernetzung mit dem alten Auslandsleben verändert den umgekehrten Kulturschock substanziell. Wer per WhatsApp und Instagram täglich sieht, was die Freunde in Lissabon gerade machen, durchlebt die Tiefphase nicht weniger schmerzhaft, aber länger und auf einem mittleren Niveau — die Erfahrung des Ausgesperrtseins ersetzt das schnelle Vergessen. Die alten Studien aus den 1950er-Jahren beschrieben einen scharfen, kürzeren Schmerz; die heutige Generation berichtet von einer chronischen Sehnsucht, die ein bis zwei Jahre andauert. Die Forscherin Marielle van Eyck nennt das in der Studie eine <em>chronifizierte Heimwehkurve</em>.</p>
+        <p>Eine umfangreiche Längsschnittstudie der Universität Leiden, deren Ergebnisse im November 2024 in der Fachzeitschrift <em>Cross-Cultural Research</em> erschienen sind, hat 4 800 Erasmus-Heimkehrer zwischen 2018 und 2023 begleitet. Der wichtigste Befund: Die digitale Vernetzung mit dem alten Auslandsleben verändert den umgekehrten Kulturschock substanziell. Wer per WhatsApp und Instagram täglich darüber <span class="idiom idiom-ende" data-nr="20" tabindex="0" role="button">auf dem Laufenden ist</span>, was die Freunde in Lissabon gerade machen, durchlebt die Tiefphase weniger heftig, dafür aber länger und auf einem mittleren Niveau — die Erfahrung des Ausgesperrtseins ersetzt das schnelle Vergessen. Die alten Studien aus den 1950er-Jahren beschrieben einen scharfen, kürzeren Schmerz; die heutige Generation berichtet von einer chronischen Sehnsucht, die ein bis zwei Jahre andauert. Die Forscherin Marielle van Eyck nennt das in der Studie eine <em>chronifizierte Heimwehkurve</em>.</p>
 
         <h3>Was hilft — und was nicht</h3>
         <p>Aus den Befunden ergeben sich drei pragmatische Strategien. Erstens: den Druck mindern. Niemand soll erwarten, in zwei Wochen wieder die alte zu sein, die man vor der Reise war — denn man ist es nicht mehr und wird es auch nicht mehr werden. Zweitens: gezielt offen reden. Heimkehrer, die wenigstens eine Person finden, mit der sie ehrlich über die Mischung aus Glück und Trauer sprechen können, durchlaufen die Tiefphase signifikant kürzer als jene, die schweigen. Drittens: einen Teil des Auslandsalltags rituell aufrechterhalten. Wer in Lissabon jeden Sonntag einen Stadtteilmarkt besuchte, soll auch in Frankfurt sonntags einen Markt finden — nicht aus Sentimentalität, sondern weil <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Bräuche</span> die Identität strukturieren, die im Heimkommen instabil geworden ist. Was umgekehrt nicht hilft: vollständige Verdrängung, oder das andere Extrem, die fortwährende Kritik an der Heimat. Beides verlängert die Krise statt sie zu lösen.</p>
@@ -1114,6 +1142,7 @@ var WORTSCHATZ = [
   { id:12, type:"v", en:"⛓️ to overstrain, to wear out",                 artikel:"",    de:"überanstrengen",         plural:"–" },
   { id:13, type:"v", en:"➡️ to incline (towards), to tend to",           artikel:"",    de:"neigen zu",              plural:"–" },
   { id:14, type:"v", en:"🛟 to maintain (a connection, contact)",       artikel:"",    de:"aufrechterhalten",       plural:"–" }
+ ,{"id": "rw20", "type": "p", "en": "💬 to be up to date", "de": "auf dem Laufenden sein", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2424,6 +2453,7 @@ var SP_DATA = [
   ],
   "loesung": "aufrechterhalten"
  }
+ ,{"cue": "💬 to be up to date", "luecke": "", "ok": ["laufend|auf"], "loesung": "auf dem Laufenden sein (über das Neueste informiert sein)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2597,6 +2627,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 20, "grundform": "auf dem Laufenden sein", "bedeutung": "über das Neueste informiert sein", "bild": "Man hält mit allem Schritt, was gerade läuft.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Halten Sie mich bitte auf dem Laufenden."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

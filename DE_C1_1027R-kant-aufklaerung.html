@@ -645,6 +645,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,8 +739,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 ‚Sapere aude!‘ — Kants kürzeste und folgenreichste Antwort</div>
       <div class="section-sub">Eine philosophiehistorische Hintergrundanalyse zu Immanuel Kants Essay von 1784 — und seiner ungebrochenen Aktualität im Zeitalter der KI.</div>
-      <div class="lese-text">
-        <p>Im Dezemberheft 1784 der <em>Berlinischen Monatsschrift</em> erschien ein achtseitiger Aufsatz, der bis heute als die berühmteste deutsche Antwort auf eine philosophische Frage gilt. Verfasst hatte ihn der damals sechzigjährige Königsberger Professor <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Immanuel Kant</span>, gestellt hatte sie ein Jahr zuvor der Berliner Pfarrer Johann Friedrich Zöllner: <em>Was ist Aufklärung?</em> Kants Antwort, knapp und programmatisch, lautete: <em>Aufklärung ist der Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit.</em> Der Satz wurde zur Definition einer ganzen Epoche.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
+        <p>Im Dezemberheft 1784 der <em>Berlinischen Monatsschrift</em> erschien ein achtseitiger Aufsatz, der bis heute als die berühmteste deutsche Antwort auf eine philosophische Frage gilt. Verfasst hatte ihn der damals sechzigjährige Königsberger Professor <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Immanuel Kant</span>, gestellt hatte sie ein Jahr zuvor der Berliner Pfarrer Johann Friedrich Zöllner: <em>Was ist Aufklärung?</em> Kant <span class="idiom" data-nr="12" tabindex="0" role="button">brachte</span> seine Antwort programmatisch <span class="idiom idiom-ende" data-nr="12" tabindex="0" role="button">auf den Punkt</span>: <em>Aufklärung ist der Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit.</em> Der Satz wurde zur Definition einer ganzen Epoche.</p>
 
         <h3>Was Kant unter Unmündigkeit versteht</h3>
         <p><span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Unmündigkeit</span> ist für Kant die Unfähigkeit, sich des eigenen Verstandes ohne Anleitung anderer zu bedienen. Selbstverschuldet ist sie dann, wenn dieser Mangel nicht aus dem Verstand selbst herrührt — also nicht aus Dummheit, Krankheit oder mangelnder Bildung —, sondern aus der Bequemlichkeit und Feigheit des Einzelnen, der lieber ein Buch, einen Pfarrer, einen Arzt oder einen Vorgesetzten für sich denken lässt, als selbst nachzudenken. Kants berühmtes Bild: Es ist so bequem, unmündig zu sein. Wer einen Vormund hat, der ihm das Gewissen, das Lehrbuch und das Diätetikum vorschreibt, der hat sich selbst nicht zu bemühen.</p>
@@ -724,7 +753,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Was den Text bis heute spannungsreich macht, ist Kants Unterscheidung zwischen dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">öffentlichen</span> und dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">privaten Vernunftgebrauch</span>. Privater Vernunftgebrauch — und das ist, was uns heute fast paradox vorkommt — ist für Kant das Denken im Amt: Der Soldat muss seinen Befehl ausführen, der Beamte seine Vorschrift, der Pfarrer die Lehre seiner Kirche. In dieser Funktion darf er nicht räsonieren, sonst zerfällt das Gemeinwesen. Öffentlicher Vernunftgebrauch ist dagegen das Denken in der Rolle des Gelehrten: Wenn derselbe Beamte abends einen Aufsatz schreibt, in dem er die Vorschrift kritisch prüft, ist das die ‚öffentliche‘ Sphäre. Sie muss frei bleiben — sonst gibt es keine Aufklärung. Heute würden wir das Verhältnis umgekehrt nennen; aber Kants Kerngedanke trägt: In manchen Rollen muss der Mensch funktional handeln, in anderen muss ihm das Denken erlaubt sein, gerade auch das kritische.</p>
 
         <h3>Friedrich der Große — der aufgeklärte Monarch</h3>
-        <p>Dass Kant 1784 so frei schreiben konnte, hatte einen konkreten Adressaten: König Friedrich II. von Preußen, gestorben 1786 — also kurz nach Erscheinen des Aufsatzes. Kant nennt ihn explizit den ‚philosophischen König‘ und schreibt seinem Zeitalter den ehrenden Titel zu: ‚Wir leben in einem Zeitalter der Aufklärung — aber noch nicht in einem aufgeklärten Zeitalter.‘ Die Differenzierung ist subtil und folgenreich. Aufklärung ist ein Prozess, kein Zustand. Sie ist nie abgeschlossen. Wer denkt, er sei jetzt aufgeklärt, hat den Vorgang schon wieder verlassen.</p>
+        <p>Dass Kant 1784 so frei schreiben konnte, hatte einen konkreten Adressaten: König Friedrich II. von Preußen, gestorben 1786 — also kurz nach Erscheinen des Aufsatzes. Kant nennt ihn explizit den ‚philosophischen König‘ und schreibt seinem Zeitalter den ehrenden Titel zu: ‚Wir leben in einem Zeitalter der Aufklärung — aber noch nicht in einem aufgeklärten Zeitalter.‘ Die Differenzierung ist subtil und folgenreich. Aufklärung ist ein Prozess, kein Zustand. Sie ist nie abgeschlossen. Wer glaubt, er sei jetzt aufgeklärt, und sich <span class="idiom idiom-ende" data-nr="76" tabindex="0" role="button">auf seinen Lorbeeren ausruht</span>, hat den Vorgang schon wieder verlassen.</p>
 
         <h3>2024 — das Kant-Jubiläum</h3>
         <p>Am 22. April 2024 hätte Kant seinen 300. Geburtstag gefeiert. In Deutschland, in Königsberg — heute Kaliningrad —, in den USA und in Japan fanden große Tagungen, Ausstellungen und Lesungen statt. Die Wahl war kein Zufall. Kants Imperativ trifft eine Zeit, in der wir uns wieder fragen müssen, was Mündigkeit heißt. Wenn ein KI-Modell uns in Sekunden eine Antwort auf jede Frage liefert, kann ich dann noch ‚meinen eigenen Verstand‘ benutzen — oder lasse ich mich von einem System leiten, das mich beruhigt, ohne mich zu fordern? Wenn Algorithmen meine Nachrichten kuratieren, lebe ich dann noch in der ‚Öffentlichkeit‘, von der Kant sprach? Die Antworten sind offen. Aber die Fragen sind in seinem Sinne — und das ist mehr, als die meisten 240 Jahre alten Aufsätze von sich sagen können.</p>
@@ -1109,6 +1138,8 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to abolish (a state)",                  artikel:"",    de:"aufheben",              plural:"" },
   { id:13, type:"adj", en:"enlightened",                            artikel:"",    de:"aufgeklärt",            plural:"" },
   { id:14, type:"adj", en:"self-incurred / self-imposed",            artikel:"",    de:"selbstverschuldet",     plural:"" }
+ ,{"id": "rw12", "type": "p", "en": "💬 to get to the point", "de": "auf den Punkt bringen", "plural": ""} /*RW*/
+ ,{"id": "rw76", "type": "p", "en": "💬 to rest on one's laurels", "de": "sich auf den Lorbeeren ausruhen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2410,6 +2441,8 @@ var SP_DATA = [
   ],
   "loesung": "aufgeklärt"
  }
+ ,{"cue": "💬 to get to the point", "luecke": "", "ok": ["bring|punkt", "brach|punkt", "gebracht|punkt"], "loesung": "auf den Punkt bringen (das Wichtigste kurz und klar sagen)"} /*RW*/
+ ,{"cue": "💬 to rest on one's laurels", "luecke": "", "ok": ["lorbeer"], "loesung": "sich auf den Lorbeeren ausruhen (nach einem Erfolg nichts mehr tun)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2583,6 +2616,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 12, "grundform": "etw. auf den Punkt bringen", "bedeutung": "das Wichtigste kurz und klar sagen", "bild": "Alles wird auf einen einzigen Punkt zusammengeführt.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Können Sie Ihr Anliegen in zwei Sätzen auf den Punkt bringen?"}, {"nr": 76, "grundform": "sich auf den Lorbeeren ausruhen", "bedeutung": "nach einem Erfolg nichts mehr tun", "bild": "Den Lorbeerkranz bekamen früher die Sieger.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Wir dürfen uns auf unseren Lorbeeren nicht ausruhen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

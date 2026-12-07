@@ -645,6 +645,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,7 +738,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Wer waren meine Großeltern? — Genealogie zwischen Spuckröhrchen und Stadtarchiv</div>
       <div class="section-sub">Eine medienkritische Hintergrundanalyse zu einem Hobby, das sich seit 2010 zur Industrie entwickelt hat — und ihren ethischen Stolperfallen.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>‚Wer waren eigentlich meine Urgroßeltern?‘ — Eine Frage, die sich Menschen schon vor zweihundert Jahren gestellt haben, aber selten beantworten konnten. Die Antwort lag in handschriftlichen Kirchenbüchern, in Verwaltungs­archiven, in Dachboden-Kisten — Zugänge, die nur einer winzigen, meist adligen oder akademischen Minderheit offenstanden. Heute, 2026, ist <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Genealogie</span> ein Massenhobby. Ein Spuckröhrchen, sieben Wochen Wartezeit, ein paar Stunden im Online-Archiv — und eine ganze Familienlinie wird sichtbar. Was bedeutet das für unser Verständnis von Identität? Und welche neuen Probleme entstehen mit dieser bisher unbekannten Sichtbarkeit?</p>
 
         <h3>Die alte Tradition — Kirchenbuch und Stammbaum</h3>
@@ -721,7 +749,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Die heutige Genealogie-Industrie geht überraschend stark auf eine religiöse Bewegung zurück: die Mormonen, offiziell die ‚Kirche Jesu Christi der Heiligen der Letzten Tage‘. Aufgrund einer eigenwilligen Lehre — verstorbene Vorfahren können posthum getauft werden — sammelt die Kirche seit 1894 systematisch Genealogie-Daten weltweit. Heute betreibt sie unter <em>familysearch.org</em> die größte kostenlose Genealogie-Datenbank der Welt: über drei Milliarden Personenakten, gepflegt durch tausende ehrenamtliche Indexierer. Daneben entstanden ab 1995 kommerzielle Anbieter: Ancestry (1996), MyHeritage (2003), GeneaLogie.de und in Deutschland der Verein für Computergenealogie. Was vor 30 Jahren ein wochenlanger Archivbesuch war, ist heute eine Online-Recherche von Stunden.</p>
 
         <h3>Die DNA-Wende ab 2007</h3>
-        <p>Den eigentlichen Boom hat aber eine zweite Technologie ausgelöst. Seit dem Sommer 2007 bietet die kalifornische Firma 23andMe ihre <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">DNA-Tests</span> für den Privatkundenmarkt an — heute kosten sie unter 100 Euro. Der Kunde schickt ein Spuckröhrchen ein, sechs bis acht Wochen später erhält er eine ‚ethnische Schätzung‘ (‚23 % Irisch, 18 % Skandinavisch, 12 % Mitteleuropäisch‘) und vor allem eine Liste von genetischen Verwandten, die ebenfalls bei der Firma getestet sind. Allein bei AncestryDNA hatten 2024 weltweit über 22 Millionen Menschen ihren Test abgelegt; bei 23andMe waren es etwa 14 Millionen. Was sich daraus ergibt: Familienzusammenführungen, die ohne diese Datenbanken nie zustande gekommen wären — adoptierte Erwachsene, die ihre leibliche Mutter finden, halbe Geschwister, die voneinander nichts wussten, sogar gelöste Kriminalfälle (etwa der Golden-State-Killer 2018, identifiziert über die DNA-Datenbank GEDmatch).</p>
+        <p>Den eigentlichen Boom hat aber eine zweite Technologie ausgelöst. Seit dem Sommer 2007 bietet die kalifornische Firma 23andMe ihre <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">DNA-Tests</span> für den Privatkundenmarkt an — heute kosten sie unter 100 Euro. Der Kunde schickt ein Spuckröhrchen ein, sechs bis acht Wochen später erhält er eine ‚ethnische Schätzung‘ (‚23 % Irisch, 18 % Skandinavisch, 12 % Mitteleuropäisch‘) und vor allem eine Liste von genetischen Verwandten, die ebenfalls bei der Firma getestet sind. Allein bei AncestryDNA hatten 2024 weltweit über 22 Millionen Menschen ihren Test abgelegt; bei 23andMe waren es etwa 14 Millionen. Was sich daraus ergibt: Familienzusammenführungen, die ohne diese Datenbanken nie zustande gekommen wären — adoptierte Erwachsene, die ihre leibliche Mutter finden, halbe Geschwister, die voneinander nichts wussten, sogar Verbrecher, denen die Ermittler so <span class="idiom idiom-ende" data-nr="83" tabindex="0" role="button">auf die Schliche kamen</span> (etwa der Golden-State-Killer 2018, identifiziert über die DNA-Datenbank GEDmatch).</p>
 
         <h3>Die ethischen Stolperfallen</h3>
         <p>Die Erfolgsgeschichte hat eine andere Seite. Erstens das Datenschutz-Problem: Wer einen DNA-Test macht, gibt nicht nur eigene Daten preis, sondern auch indirekt die seiner Verwandten. Der eigene Test enthält Informationen über Eltern, Geschwister, Cousinen, Kinder — auch wenn diese gar nicht zugestimmt haben. Zweitens das Identitäts-Problem: Eine ‚ethnische Schätzung‘ wird oft so gelesen, als wäre sie eine objektive Identitätsaussage; tatsächlich ist sie ein statistischer Vergleich mit Referenzpopulationen, der je nach Datenbank ganz unterschiedlich ausfallen kann. Drittens das Familien-Problem: Tests fördern regelmäßig <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">non-paternity events</span> zutage — also den Befund, dass der vermeintliche Vater nicht der biologische ist. In den USA wurde 2022 geschätzt, dass etwa zwei Prozent aller Tests solche Überraschungen enthalten. Der Schock kann Familien zerreißen.</p>
@@ -1110,6 +1138,7 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to take a DNA test",                     artikel:"",    de:"testen lassen",         plural:"" },
   { id:13, type:"adj", en:"genetic",                                artikel:"",    de:"genetisch",             plural:"" },
   { id:14, type:"adj", en:"sensitive (data)",                       artikel:"",    de:"sensibel",              plural:"" }
+ ,{"id": "rw83", "type": "p", "en": "💬 to find sb. out", "de": "auf die Schliche kommen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2421,6 +2450,7 @@ var SP_DATA = [
   ],
   "loesung": "sensibel"
  }
+ ,{"cue": "💬 to find sb. out", "luecke": "", "ok": ["schliche"], "loesung": "auf die Schliche kommen (jemandes Tricks entdecken)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2594,6 +2624,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 83, "grundform": "jm. auf die Schliche kommen", "bedeutung": "jemandes Tricks entdecken", "bild": "„Schliche“ sind heimliche Wege und Tricks.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Steuerfahndung ist dem Betrüger auf die Schliche gekommen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

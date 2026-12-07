@@ -650,6 +650,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -716,7 +743,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Hippie-Mythos zu BlaBlaCar — Eine kleine Geschichte des Trampens</div>
       <div class="section-sub">Eine kultur- und reisehistorische Hintergrundanalyse zum Trampen als Lebensgefühl, Reisemodus und Mythos.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Wer im April 2026 an einer deutschen Bundesstraße steht, den rechten Daumen gestreckt und ein selbstgebasteltes Pappschild mit dem Reiseziel in der linken Hand, gehört zu einer rasch schmelzenden, aber zähen Subkultur: den <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Trampern</span>. Vor fünfzig Jahren stand jeder zehnte Reisende zwischen 18 und 25 zumindest zeitweise am Straßenrand; im April 2026 sind es laut einer Umfrage des Deutschen Jugendinstituts noch unter ein Prozent — und doch gibt es sie weiter, und ihre Geschichte ist einer der erstaunlichsten Streifzüge durch das 20. Jahrhundert.</p>
 
         <h3>Die Worterklärung — vom englischen <em>tramp</em></h3>
@@ -727,7 +755,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Den Mythos des Trampens hat die amerikanische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Beat Generation</span> begründet. Jack Kerouac schrieb 1957 <em>On the Road</em> — auf Deutsch <em>Unterwegs</em> — und erzählte darin die ungestümen Quer-durch-Amerika-Fahrten von Sal Paradise und Dean Moriarty per Anhalter, Bus und altem Auto. Der Roman wurde Generationen-Bibel: Trampen war kein billiges Reisen mehr, sondern eine existentielle Geste, eine Form der Selbstfindung. Die 1968er-Bewegung griff das Motiv auf; in Westdeutschland trampten Studenten ab Mitte der 1960er nach Kreta, Marokko, Indien — die <em>Hippie-Trail</em>-Strecke führte durch die Türkei, den Iran und Afghanistan nach Goa.</p>
 
         <h3>Die Hochphase — 1968 bis 1989</h3>
-        <p>Zwischen 1968 und 1989 erlebte das Trampen in West- und Ostdeutschland seine Hochphase. In der Bundesrepublik war Trampen die Standard-Reise-Methode der studentischen Jugend; die <em>Mitnahme-Quote</em> — also wie schnell ein Tramper mitgenommen wurde — lag laut der ADAC-Studie 1976 bei durchschnittlich 25 Minuten. In der DDR war Trampen ebenfalls verbreitet, eingebettet in die staatliche Jugend-Tourismus-Struktur (FDJ-Ferienlager, Tramperherberge in Görlitz, Wittenberg, Stralsund). Der Mauerfall 1989 öffnete die Routen nach Osten — Krakau, Prag, Budapest, später Bukarest, Sofia, Istanbul.</p>
+        <p>Zwischen 1968 und 1989 erlebte das Trampen in West- und Ostdeutschland seine Hochphase. In der Bundesrepublik war Trampen als Reisemethode unter der studentischen Jugend <span class="idiom idiom-ende" data-nr="24" tabindex="0" role="button">gang und gäbe</span>; die <em>Mitnahme-Quote</em> — also wie schnell ein Tramper mitgenommen wurde — lag laut der ADAC-Studie 1976 bei durchschnittlich 25 Minuten. In der DDR war Trampen ebenfalls verbreitet, eingebettet in die staatliche Jugend-Tourismus-Struktur (FDJ-Ferienlager, Tramperherberge in Görlitz, Wittenberg, Stralsund). Der Mauerfall 1989 öffnete die Routen nach Osten — Krakau, Prag, Budapest, später Bukarest, Sofia, Istanbul.</p>
 
         <h3>Der Rückgang — Risikobewusstsein und Mitfahrzentrale</h3>
         <p>Drei Faktoren schickten das Trampen ab den 1990ern auf den Rückzug. Erstens die wachsende <em>Sicherheitsdebatte</em>: Spektakuläre Kriminalfälle — der Mordfall Tina Stoll 1997, der Fall Maria Bögerl 2010 — verstärkten die Angst, vor allem bei Frauen und ihren Eltern. Das Bundeskriminalamt rät seit 1976 offiziell vom Trampen ab; statistisch ist das Risiko laut einer Mainzer Universitätsstudie 2019 zwar nicht höher als beim Auto-Selbstfahren, aber das gefühlte Risiko schon. Zweitens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mitfahrgelegenheit</span>: Ab 1992 organisierte die <em>Mitfahrzentrale Berlin</em> bezahlte Fahrgemeinschaften; ab 2006 übernahm das französische <em>BlaBlaCar</em> diesen Markt europaweit. Drittens die billigen Fernbusse: Seit der Liberalisierung 2013 dominieren FlixBus und Co. die Studentenmobilität.</p>
@@ -1109,6 +1137,7 @@ var WORTSCHATZ = [
   { id:12, type:"adj", en:"🌅 spontaneous",                            artikel:"",    de:"spontan",              plural:"–" },
   { id:13, type:"v", en:"🚗 to hitch / to thumb a ride",                artikel:"",    de:"trampen",              plural:"–" },
   { id:14, type:"v", en:"🛑 to pick up (a hitchhiker)",                  artikel:"",    de:"mitnehmen",            plural:"–" }
+ ,{"id": "rw24", "type": "p", "en": "💬 common practice", "de": "gang und gäbe", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2410,6 +2439,7 @@ var SP_DATA = [
   ],
   "loesung": "mitnehmen"
  }
+ ,{"cue": "💬 common practice", "luecke": "", "ok": ["gang|gäbe"], "loesung": "gang und gäbe (üblich, normal sein)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2583,6 +2613,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 24, "grundform": "gang und gäbe sein", "bedeutung": "üblich, normal sein", "bild": "Alte Formel: „gang“ = gängig, „gäbe“ = gern angenommen, ursprünglich von Münzen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Homeoffice ist heute in vielen Firmen gang und gäbe."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

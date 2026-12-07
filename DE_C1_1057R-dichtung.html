@@ -688,6 +688,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -758,20 +785,21 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Drei Stimmen aus drei Jahrhunderten — Heine, Rilke, Lasker-Schüler</div>
       <div class="section-sub">Eine literarhistorische Hintergrundanalyse zu drei deutschsprachigen Dichtern, die sich nicht ähnlicher sehen — und doch eines verbindet.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Wer sich der deutschsprachigen Dichtung des 19. und frühen 20. Jahrhunderts nähern will, hat es leicht und schwer zugleich. Leicht, weil die deutsche Lyrik in dieser Phase eine Dichte und Vielfalt erreicht hat, die im internationalen Vergleich kaum zu überbieten ist. Schwer, weil sie zugleich von einem so reichen biografischen, politischen und stilistischen Kontext geprägt ist, dass ihre Texte ohne diesen Kontext schnell flach erscheinen. Drei Schlüsselgestalten, drei Schlüsseltexte: Heinrich <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Heine</span>, Rainer Maria <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Rilke</span> und Else <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Lasker-Schüler</span>. Drei Dichter, drei Generationen, drei sehr unterschiedliche Stilformen — und ein gemeinsames Schicksal, das ihre Texte stärker verbindet, als es zunächst scheint.</p>
 
         <h3>Heinrich Heine — der Spötter mit Heimweh</h3>
         <p>Heinrich Heine (1797–1856) gehört in die Generation nach Goethe und Schiller. Geboren in Düsseldorf in eine jüdische Familie, studierte er Jura in Bonn und Göttingen, ließ sich 1825 protestantisch taufen (eine pragmatische Geste, die er ‚Eintrittsbillett zur europäischen Kultur‘ nannte), und übersiedelte 1831 ins Pariser Exil — aus dem er nie zurückkehrte. Sein berühmtestes Gedicht, ‚<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Die Lorelei</span>‘ (1824 im ‚Buch der Lieder‘), beginnt mit einer der bekanntesten Zeilen der deutschen Lyrik: ‚Ich weiß nicht, was soll es bedeuten, dass ich so traurig bin.‘ Es erzählt die Sage einer schönen Frau auf einem Felsen am Rhein, deren Gesang die Schiffer ins Verderben zieht. Heines Witz bestand darin, einen mittelalterlich-romantischen Stoff in eine moderne, fast schon ironische Bildsprache zu übersetzen. Die Nationalsozialisten, die Heine wegen seiner jüdischen Herkunft hassen mussten, konnten das Gedicht nicht streichen, weil es zu populär war — und druckten es deshalb in ihren Schulbüchern als ‚Volkslied, Verfasser unbekannt‘.</p>
 
         <h3>Rainer Maria Rilke — der Sänger der Dinge</h3>
-        <p>Rainer Maria Rilke (1875–1926), geboren in Prag, ist die zentrale Stimme der deutschen Moderne. Anders als Heine ist er kein politischer Dichter, sondern ein bedingungsloser Sucher nach poetischer Sprache. 1902 zog er nach Paris, wo er als Sekretär des Bildhauers Auguste Rodin arbeitete und durch ihn lernte, ‚Dinge zu sehen‘. Aus dieser Lehre entstanden seine berühmten ‚Dinggedichte‘: <em>‚Der Panther‘</em> (1902/03) — geschrieben nach Beobachtungen im Pariser Jardin des Plantes — beschreibt einen eingesperrten Großkatzen aus seinem eigenen Empfinden heraus: ‚Sein Blick ist vom Vorübergehn der Stäbe / so müd geworden, dass er nichts mehr hält.‘ Sein vielleicht meistzitiertes Gedicht ‚Archaischer Torso Apollos‘ (1908) endet mit dem berühmten Satz: <em>‚Du musst dein Leben ändern.‘</em> Ein Imperativ, der über hundert Jahre nichts an Wucht verloren hat.</p>
+        <p>Rainer Maria Rilke (1875–1926), geboren in Prag, ist die zentrale Stimme der deutschen Moderne. Anders als Heine ist er kein politischer Dichter, sondern ein bedingungsloser Sucher nach poetischer Sprache. 1902 zog er nach Paris, wo er als Sekretär des Bildhauers Auguste Rodin arbeitete und durch ihn lernte, ‚Dinge zu sehen‘. Aus dieser Lehre entstanden seine berühmten ‚Dinggedichte‘: <em>‚Der Panther‘</em> (1902/03) — geschrieben nach Beobachtungen im Pariser Jardin des Plantes — beschreibt eine eingesperrte Großkatze aus seinem eigenen Empfinden heraus: ‚Sein Blick ist vom Vorübergehn der Stäbe / so müd geworden, dass er nichts mehr hält.‘ Sein vielleicht meistzitiertes Gedicht ‚Archaischer Torso Apollos‘ (1908) endet mit dem berühmten Satz: <em>‚Du musst dein Leben ändern.‘</em> Ein Imperativ, der über hundert Jahre nichts an Wucht verloren hat.</p>
 
         <h3>Else Lasker-Schüler — die expressionistische Außenseiterin</h3>
         <p>Else Lasker-Schüler (1869–1945) gehört zu den großen Ausnahmen der deutschen Dichtungsgeschichte: jüdisch, weiblich, expressionistisch, ärmlich lebend, in den 1920er Jahren eine zentrale Figur der Berliner Avantgarde-Cafés. Geboren in Wuppertal-Elberfeld, lebte sie ab 1894 in Berlin, war befreundet mit Karl Kraus, Gottfried Benn, Franz Marc; nach 1933 verfolgt, ging sie 1939 nach Jerusalem, wo sie 1945 in völliger Einsamkeit und Armut starb. Ihr berühmtestes Spätwerk, das Gedicht ‚<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mein blaues Klavier</span>‘ (1937), beginnt mit der Zeile: ‚Ich habe zu Hause ein blaues Klavier / Und kenne doch keine Note.‘ Es ist ein Sinnbild für eine vollständig verlorene Welt: das blaue Klavier ist die Heimat, die Sprache, die Erinnerung — alles, was sie als ältere, im Exil lebende Frau hinter sich gelassen hat. Der letzte Vers ‚Ach liebe Engel öffnet mir / — Ich aß vom bitteren Brote — / mir lebend schon die Himmelstür / — Auch wider dem Verbote.‘ ist eine der erschütterndsten Lebens-Bilanzen der deutschen Lyrik.</p>
 
         <h3>Was die drei verbindet</h3>
-        <p>Auf den ersten Blick sind die drei Dichter denkbar unterschiedlich: Heine der Ironiker, Rilke der Mystiker, Lasker-Schüler die Expressionistin. Aber bei genauerem Hinsehen verbindet sie ein <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Exil</span>: Heine 25 Jahre in Paris, Rilke fast sein gesamtes Erwachsenenleben zwischen Paris, München, Schweiz, Lasker-Schüler nach 1933 in Jerusalem. Alle drei haben außerhalb Deutschlands gelebt, gedichtet, gelitten. Und alle drei, obwohl sie deutsche Sprache und Literatur entscheidend geprägt haben, hat das Land seine Schwierigkeiten gemacht — Heine wegen seines jüdischen Hintergrunds, Rilke wegen seiner kosmopolitischen Lebensweise, Lasker-Schüler wegen Geschlecht, Glauben und stilistischer Unkonformität. Das Land der Dichter und Denker, könnte man sagen, war für seine Dichter nicht immer ein freundliches Land.</p>
+        <p>Die Unterschiede zwischen den drei Dichtern <span class="idiom" data-nr="15" tabindex="0" role="button">liegen</span> <span class="idiom idiom-ende" data-nr="15" tabindex="0" role="button">auf der Hand</span>: Heine der Ironiker, Rilke der Mystiker, Lasker-Schüler die Expressionistin. Aber bei genauerem Hinsehen verbindet sie ein <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Exil</span>: Heine 25 Jahre in Paris, Rilke fast sein gesamtes Erwachsenenleben zwischen Paris, München, Schweiz, Lasker-Schüler nach 1933 in Jerusalem. Alle drei haben außerhalb Deutschlands gelebt, gedichtet, gelitten. Und allen dreien, obwohl sie deutsche Sprache und Literatur entscheidend geprägt haben, hat das Land Schwierigkeiten gemacht — Heine wegen seines jüdischen Hintergrunds, Rilke wegen seiner kosmopolitischen Lebensweise, Lasker-Schüler wegen Geschlecht, Glauben und stilistischer Unkonformität. Das Land der Dichter und Denker, könnte man sagen, war für seine Dichter nicht immer ein freundliches Land.</p>
 
         <h3>Was bleibt — und warum 2026 wieder gelesen wird</h3>
         <p>Im April 2026 stehen alle drei Autoren wieder im Schullehrplan, in Anthologien, in Gedichtbänden. Eine besondere Aktualität bekommen sie zudem durch die zunehmende Aufmerksamkeit für die deutschsprachige jüdische Literatur — von Heine über Lasker-Schüler bis Paul Celan. Lyrik liest sich heute scheinbar im Widerspruch zu kurzen TikTok-Videos und Sora-generierten Visuals — und doch zeigt die Praxis: Gerade in einem Zeitalter der maximalen Bilder-Flut suchen Menschen wieder nach kurzen, konzentrierten Sprach-Momenten. Eine Heine-Strophe, ein Rilke-Vers, ein Lasker-Schüler-Bild halten dem Sora-Generator etwas entgegen, das er nicht hat: eine biografisch verbürgte, persönlich durchgelittene Stimme. Wer das einmal merkt, hört Lyrik nicht wieder weg.</p>
@@ -1252,6 +1280,7 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to interpret (a poem)",                 artikel:"",    de:"deuten",                plural:"" },
   { id:13, type:"adj", en:"lyrical",                                artikel:"",    de:"lyrisch",               plural:"" },
   { id:14, type:"adj", en:"in exile",                              artikel:"",    de:"im Exil",               plural:"" }
+ ,{"id": "rw15", "type": "p", "en": "💬 to be obvious", "de": "auf der Hand liegen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2672,6 +2701,7 @@ var SP_DATA = [
   ],
   "loesung": "im Exil"
  }
+ ,{"cue": "💬 to be obvious", "luecke": "", "ok": ["lieg|hand", "lag|hand"], "loesung": "auf der Hand liegen (ganz offensichtlich sein)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2845,6 +2875,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 15, "grundform": "auf der Hand liegen", "bedeutung": "ganz offensichtlich sein", "bild": "Es liegt offen auf der Hand, jeder kann es sehen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Vorteile liegen auf der Hand."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

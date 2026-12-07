@@ -650,6 +650,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -716,8 +743,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Buttonwood-Vertrag zum Algorithmus — 234 Jahre Wall Street</div>
       <div class="section-sub">Eine finanzgeschichtliche Hintergrundanalyse über die NYSE, NASDAQ, deutsche Börsen und das Verhältnis zwischen Wall Street und Hauptstraße.</div>
-      <div class="lese-text">
-        <p>Am 17. Mai 1792 unterzeichneten 24 Händler unter einer Platane in der Wall Street, im südlichen Zipfel der Insel Manhattan, den sogenannten <em>Buttonwood Agreement</em>. Vier Seiten Text, ein paar Mindestkurse, ein gegenseitiger Vorrang im Handel — das war die Geburtsurkunde der New York Stock Exchange. Heute, 234 Jahre später, ist die NYSE die größte Aktienbörse der Welt, mit einer Marktkapitalisierung von über 28 Billionen US-Dollar. Wer Wall Street sagt, sagt die Hälfte des globalen Finanzsystems.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
+        <p>Am 17. Mai 1792 unterzeichneten 24 Händler unter einer Platane in der Wall Street, im südlichen Zipfel der Insel Manhattan, das sogenannte <em>Buttonwood Agreement</em>. Vier Seiten Text, ein paar Mindestkurse, ein gegenseitiger Vorrang im Handel — das war die Geburtsurkunde der New York Stock Exchange. Heute, 234 Jahre später, ist die NYSE die größte Aktienbörse der Welt, mit einer Marktkapitalisierung von über 28 Billionen US-Dollar. Wer Wall Street sagt, sagt die Hälfte des globalen Finanzsystems.</p>
 
         <h3>Wie die Wall Street zur Wall Street wurde</h3>
         <p>Den Namen verdankt die Straße einer Holzpalisade aus dem 17. Jahrhundert, die die niederländische Kolonie Nieuw Amsterdam vor englischen und indianischen Angriffen schützen sollte. Die Mauer fiel 1699, der Name blieb. Im 18. Jahrhundert wurde die Straße zum Treffpunkt von Händlern, die Schuldverschreibungen, Versicherungspolicen und Schiffsanteile handelten. Mit dem Buttonwood Agreement wurde aus dem informellen Treffen ein organisierter Markt. 1817 entstand das New York Stock and Exchange Board, 1863 wurde es in <em>New York Stock Exchange</em> umbenannt. Bis heute ist die NYSE eine der wenigen Börsen, die noch einen physischen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Börsensaal</span> betreibt — auch wenn dort heute mehr für die Kameras gehandelt wird als für den Markt.</p>
@@ -734,7 +762,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Was Wall Street gibt, kann Wall Street auch nehmen. Am 15. September 2008 meldete die Investmentbank Lehman Brothers Insolvenz an — die größte Pleite der amerikanischen Wirtschaftsgeschichte. Auslöser war die Subprime-Krise, in deren Verlauf zweifelhafte Hypothekenderivate die Bankenbilanzen über Monate ausgehöhlt hatten. Der Zusammenbruch löste eine globale <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Finanzkrise</span> aus, deren Folgen bis heute nachwirken: höhere Eigenkapitalanforderungen für Banken, eine schärfere internationale Regulierung (Basel III seit 2013), eine generelle Skepsis gegenüber dem amerikanischen Finanzsystem. Die Niedrigzinsphase von 2008 bis 2022 — eine direkte Folge der Krise — prägte die Wirtschaft eines ganzen Jahrzehnts.</p>
 
         <h3>Hochfrequenzhandel und KI</h3>
-        <p>Heute werden über 70 Prozent aller US-Aktientransaktionen vom <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Hochfrequenzhandel</span> abgewickelt — Algorithmen, die in Mikrosekunden reagieren, sind die eigentlichen Marktteilnehmer. Der Mensch entscheidet die Strategie, das System exekutiert. Seit 2023 hat die generative KI eine neue Dimension dazugebracht: Modelle, die Nachrichtentexte, Earnings Calls und Social-Media-Stimmungen in Echtzeit auswerten und Handelsentscheidungen ableiten. Eine Studie der Universität Mannheim aus dem November 2024 zeigt, dass solche KI-Strategien im Mittelwert um 1,7 Prozentpunkte besser abschneiden als klassische quantitative Modelle — bei gleichzeitig höherer Volatilität. Die Marktstruktur ändert sich gerade fundamental.</p>
+        <p>Heute werden über 70 Prozent aller US-Aktientransaktionen vom <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Hochfrequenzhandel</span> abgewickelt — Algorithmen, die in Mikrosekunden reagieren, sind die eigentlichen Marktteilnehmer. Bei der Strategie <span class="idiom" data-nr="54" tabindex="0" role="button">hat</span> der Mensch <span class="idiom idiom-ende" data-nr="54" tabindex="0" role="button">das letzte Wort</span>, das System exekutiert. Seit 2023 hat die generative KI eine neue Dimension hinzugefügt: Modelle, die Nachrichtentexte, Earnings Calls und Social-Media-Stimmungen in Echtzeit auswerten und Handelsentscheidungen ableiten. Eine Studie der Universität Mannheim aus dem November 2024 zeigt, dass solche KI-Strategien im Mittelwert um 1,7 Prozentpunkte besser abschneiden als klassische quantitative Modelle — bei gleichzeitig höherer Volatilität. Die Marktstruktur ändert sich gerade fundamental.</p>
 
         <h3>Wall Street und Hauptstraße</h3>
         <p>Eine alte amerikanische Sprachformel unterscheidet zwischen <em>Wall Street</em> und <em>Main Street</em>: Wall Street ist die Welt der Finanzmärkte, Main Street die Welt der Realwirtschaft, der Familienbetriebe, der gewöhnlichen Berufstätigen. Eine zentrale Frage moderner Wirtschaftspolitik ist, wie sich beide zueinander verhalten. Geht es Wall Street gut, geht es Main Street auch gut? Im langfristigen Mittel ja — aber kurzfristig oft entkoppelt. Während die US-Aktienmärkte 2024 neue Höchststände erreichten, sank die Reallohnentwicklung in den USA real um 2,3 Prozent. Diese Diskrepanz ist eine der politisch heikelsten Größen der Gegenwart und einer der Gründe für den Aufstieg populistischer Bewegungen seit 2016.</p>
@@ -1106,6 +1134,7 @@ var WORTSCHATZ = [
   { id:12, type:"adj", en:"🌪️ volatile, fluctuating",                    artikel:"",    de:"volatil",              plural:"–" },
   { id:13, type:"v", en:"📊 to invest, to put capital in",              artikel:"",    de:"investieren",           plural:"–" },
   { id:14, type:"v", en:"⚖️ to speculate (financial)",                   artikel:"",    de:"spekulieren",           plural:"–" }
+ ,{"id": "rw54", "type": "p", "en": "💬 to have the last word", "de": "das letzte Wort haben", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2424,6 +2453,7 @@ var SP_DATA = [
   ],
   "loesung": "spekulieren"
  }
+ ,{"cue": "💬 to have the last word", "luecke": "", "ok": ["letzt|wort"], "loesung": "das letzte Wort haben (die endgültige Entscheidung treffen; im Streit zuletzt sprechen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2597,6 +2627,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 54, "grundform": "das letzte Wort haben", "bedeutung": "die endgültige Entscheidung treffen; im Streit zuletzt sprechen", "bild": "", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "In dieser Frage hat der Vorstand das letzte Wort."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

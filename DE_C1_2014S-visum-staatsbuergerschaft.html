@@ -645,6 +645,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,7 +738,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Der neue deutsche Pass — Wie die Reform vom Juni 2024 die Einbürgerung verändert hat</div>
       <div class="section-sub">Eine sachliche Hintergrundanalyse zu Visumtypen, Aufenthaltsrechten und der reformierten Einbürgerung — mit den entscheidenden Daten und Zahlen für die Beratung.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Es ist eine der größten Veränderungen im deutschen Migrationsrecht seit der Schaffung des Aufenthaltsgesetzes 2005: Am 27. Juni 2024 trat in Deutschland ein neues Staatsangehörigkeitsrecht in Kraft. Der Bundestag hatte es bereits am 19. Januar 2024 mit 382 zu 234 Stimmen bei 23 Enthaltungen beschlossen. Wer im Frühjahr 2026 in Deutschland lebt und über die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Einbürgerung</span> nachdenkt, sollte die zentralen Eckpunkte der Reform kennen — sie betreffen Millionen Menschen.</p>
 
         <h3>Vom Tourismus bis zur Arbeit — die Visumtypen</h3>
@@ -721,13 +749,13 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Wer als Nicht-EU-Bürger einen gültigen Aufenthaltstitel besitzt, hat das Recht auf <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Familiennachzug</span>. Das Familienmitglied beantragt zunächst ein Einreisevisum und erhält dann eine eigene Aufenthaltserlaubnis. Die Regel gilt für Ehepartner und minderjährige Kinder; weiter entfernte Verwandte werden nur in Ausnahmefällen — etwa bei pflegebedürftigen Eltern — akzeptiert. Voraussetzung ist in der Regel, dass der bereits in Deutschland Lebende Wohnraum, Krankenversicherung und Lebensunterhalt für die nachziehende Familie sichern kann. Auch sprachliche Anforderungen werden gestellt: Ehepartner müssen meist einfache Deutschkenntnisse auf A1-Niveau nachweisen, bevor sie einreisen.</p>
 
         <h3>Die Reform vom 27. Juni 2024 — drei Eckpunkte</h3>
-        <p>Drei Veränderungen prägen das neue Recht. Erstens die Frist: Wer rechtmäßig in Deutschland lebt, kann die Einbürgerung in der Regel nach fünf Jahren beantragen — bisher waren acht Jahre üblich. Zweitens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mehrstaatigkeit</span>: Sie wird seit Juni 2024 generell hingenommen. Niemand muss zur Einbürgerung seine alte Staatsangehörigkeit aufgeben. Ob sie tatsächlich behalten werden kann, hängt allein vom Recht des Herkunftsstaates ab — das deutsche Recht steht der Doppelstaatlichkeit nicht mehr entgegen. Drittens die beschleunigte Einbürgerung: Wer besondere Integrationsleistungen vorweist — etwa Sprachkenntnisse auf C1-Niveau, hervorragende schulische oder berufliche Leistungen oder dauerhaftes ehrenamtliches Engagement — kann den Antrag schon nach drei Jahren stellen.</p>
+        <p>Drei Veränderungen prägen das neue Recht. Erstens die Frist: Wer rechtmäßig in Deutschland lebt, kann die Einbürgerung in der Regel nach fünf Jahren beantragen — bisher waren acht Jahre üblich. Zweitens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mehrstaatigkeit</span>: Sie wird seit Juni 2024 generell hingenommen. Niemand muss zur Einbürgerung seine alte Staatsangehörigkeit aufgeben. Ob sie tatsächlich behalten werden kann, hängt allein vom Recht des Herkunftsstaates ab — das deutsche Recht <span class="idiom" data-nr="48" tabindex="0" role="button">gibt</span> der Doppelstaatlichkeit inzwischen <span class="idiom idiom-ende" data-nr="48" tabindex="0" role="button">grünes Licht</span>. Drittens die beschleunigte Einbürgerung: Wer besondere Integrationsleistungen vorwies — etwa Sprachkenntnisse auf C1-Niveau, hervorragende schulische oder berufliche Leistungen oder dauerhaftes ehrenamtliches Engagement —, konnte den Antrag schon nach drei Jahren stellen; diese Möglichkeit hat der Bundestag im Oktober 2025 allerdings wieder abgeschafft.</p>
 
         <h3>Die Voraussetzungen — was sich nicht geändert hat</h3>
         <p>Die Hürden sind nach wie vor klar definiert. Erforderlich sind Sprachkenntnisse auf mindestens B1-Niveau, das Bestehen des standardisierten <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Einbürgerungstests</span> mit 33 Fragen, ein Bekenntnis zum Grundgesetz und zur Werteordnung der Bundesrepublik, der Verzicht auf Sozialleistungen für den Lebensunterhalt sowie eine im Wesentlichen straffreie Vergangenheit. Verschärft hat die Reform den Punkt der wirtschaftlichen Selbstständigkeit: Wer für seinen Lebensunterhalt dauerhaft auf Bürgergeld oder Sozialhilfe angewiesen ist, kann nur noch in eng definierten Ausnahmefällen eingebürgert werden — etwa wenn die Bedürftigkeit unverschuldet ist.</p>
 
         <h3>Geburtsortsprinzip und Abstammungsprinzip</h3>
-        <p>Für die nächste Generation gilt eine doppelte Logik. Nach dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Geburtsortsprinzip</span> erhalten in Deutschland geborene Kinder ausländischer Eltern automatisch die deutsche Staatsangehörigkeit, sofern ein Elternteil seit mindestens fünf Jahren — vor der Reform waren es acht — rechtmäßig in Deutschland lebt. Nach dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Abstammungsprinzip</span> wiederum erhält jedes Kind deutscher Eltern unabhängig vom Geburtsort die deutsche Staatsangehörigkeit. Die früher umstrittene Optionspflicht — die zwang junge Doppelstaater, sich bis zum 21. Lebensjahr für eine ihrer Staatsangehörigkeiten zu entscheiden — ist mit der Reform entfallen. Wer in zwei Welten aufwächst, darf rechtlich in beiden bleiben.</p>
+        <p>Für die nächste Generation gilt eine doppelte Logik. Nach dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Geburtsortsprinzip</span> erhalten in Deutschland geborene Kinder ausländischer Eltern automatisch die deutsche Staatsangehörigkeit, sofern ein Elternteil seit mindestens fünf Jahren — vor der Reform waren es acht — rechtmäßig in Deutschland lebt. Nach dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Abstammungsprinzip</span> wiederum erhält jedes Kind deutscher Eltern unabhängig vom Geburtsort die deutsche Staatsangehörigkeit. Die früher umstrittene Optionspflicht — die junge Doppelstaater zwang, sich bis zum 23. Geburtstag für eine ihrer Staatsangehörigkeiten zu entscheiden — ist mit der Reform entfallen. Wer in zwei Welten aufwächst, darf rechtlich in beiden bleiben.</p>
 
         <h3>Der Einbürgerungstest — eine kleine Bürgerkunde</h3>
         <p>Bestandteil des Verfahrens ist der Einbürgerungstest. Er besteht aus 33 Fragen, von denen 30 bundesweit identisch sind und drei aus dem jeweiligen Bundesland stammen. Mindestens 17 müssen richtig beantwortet werden — also etwas mehr als die Hälfte. Die Fragen reichen vom Grundgesetz (welche Rechte schützt es?) über die Geschichte der Bundesrepublik (wann wurde die DDR gegründet — 1949) bis zur Funktionsweise der Demokratie (was macht ein Bundesrichter?). Der Fragenkatalog ist öffentlich, jeder kann sich vorbereiten. Nach Daten des Bundesinnenministeriums hat sich die Zahl der Einbürgerungen seit der Reform deutlich erhöht: 2024 waren es laut Statistischem Bundesamt rund 290 000 Fälle — ein Rekord seit Wiedereinführung der Erhebung 2000. Für 2025 zeichnet sich ein nochmals höherer Wert ab.</p>
@@ -1118,6 +1146,7 @@ var WORTSCHATZ = [
   { id:12, type:"v", en:"🚫 to refuse / deny (a permit)",              artikel:"",    de:"verweigern",            plural:"–" },
   { id:13, type:"v", en:"📤 to issue (a document)",                    artikel:"",    de:"ausstellen",            plural:"–" },
   { id:14, type:"v", en:"📚 to acknowledge / recognise officially",     artikel:"",    de:"anerkennen",            plural:"–" }
+ ,{"id": "rw48", "type": "p", "en": "💬 to give the green light", "de": "grünes Licht geben", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2428,6 +2457,7 @@ var SP_DATA = [
   ],
   "loesung": "anerkennen"
  }
+ ,{"cue": "💬 to give the green light", "luecke": "", "ok": ["grün|licht"], "loesung": "grünes Licht geben (etwas erlauben)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2601,6 +2631,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 48, "grundform": "grünes Licht geben", "bedeutung": "etwas erlauben", "bild": "Bei Grün darf man fahren.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Geschäftsführung hat grünes Licht für das Projekt gegeben."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

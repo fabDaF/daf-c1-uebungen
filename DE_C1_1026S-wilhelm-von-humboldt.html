@@ -645,6 +645,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,14 +739,15 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Acht Sprachen, eine Universität, ein Lebenswerk — Wilhelm von Humboldt</div>
       <div class="section-sub">Eine kulturhistorische Hintergrundanalyse zu einem Mann, der vor zweihundert Jahren das prägte, was wir heute Universität nennen.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Friedrich Wilhelm Christian Karl Ferdinand Freiherr von Humboldt — der vollständige Name liest sich heute fast wie ein Witz. Geläufig ist der Mann unter dem kürzesten Teil davon: <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Wilhelm von Humboldt</span>, geboren 1767, gestorben 1835. In den 72 Jahren dazwischen lernte er acht Sprachen — Französisch, Englisch, Italienisch, Latein, Griechisch, Spanisch, Hebräisch und das in Europa singuläre Baskisch —, gründete eine Universität, reformierte das preußische Bildungswesen und legte die Grundlagen einer Sprachphilosophie, die bis heute studiert wird. Er ist einer jener Männer, an deren Werk man mit Erstaunen feststellt, wie viel ein einzelnes Leben enthalten kann, wenn man es einer einzigen Idee unterordnet — und welche das war, lohnt sich zu erzählen.</p>
 
         <h3>Zwei Brüder, zwei Wege</h3>
         <p>Wilhelm wuchs in Tegel bei Berlin in einer aufgeklärten Adelsfamilie auf. Sein zwei Jahre jüngerer Bruder hieß Alexander von Humboldt — der spätere Naturforscher und Südamerika-Reisende. Während Alexander zur Welt aufbrach, blieb Wilhelm bei den Texten. Schon als junger Mann saß er beinahe abendfüllend mit Goethe und Schiller in Weimar und Jena, korrespondierte mit Schiller intensiv über Ästhetik und entwickelte ein Lebensprojekt, das er später so formulierte: zu verstehen, wie sich der menschliche Geist in seinen Sprachen, seinen Künsten und seinen Institutionen entfaltet — und wie er sich in jeder einzelnen Person dabei selbst formt.</p>
 
         <h3>Die Berliner Universitätsgründung 1810</h3>
-        <p>Sein politisches Schlüsselwerk vollzog sich in nur sechzehn Monaten. Von Februar 1809 bis Juni 1810 leitete Humboldt die preußische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sektion für Kultus und Unterricht</span>. In diesem knappen Zeitraum entwarf er das Konzept einer neuen Universität, die im Oktober 1810 in Berlin eröffnet wurde — heute die Humboldt-Universität, die 2025 ihr 215-jähriges Bestehen feierte. Sein Modell wurde unter dem Stichwort <em>Humboldtsches Bildungsideal</em> weltberühmt: Forschung und Lehre als untrennbare Einheit; Studienfreiheit für die Studenten; Lehrfreiheit für die Professoren; Bildung als Selbstzweck — nicht als Mittel zu Karriere, Beruf oder gesellschaftlicher Brauchbarkeit. <em>Bildung durch Wissenschaft</em> war seine Formel; <em>Einsamkeit und Freiheit</em> der berühmte Doppelbegriff für die akademische Lebensform.</p>
+        <p>Sein politisches Schlüsselwerk vollzog sich in nur sechzehn Monaten. Von Februar 1809 bis Juni 1810 leitete Humboldt die preußische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sektion für Kultus und Unterricht</span>. In diesem knappen Zeitraum <span class="idiom" data-nr="33" tabindex="0" role="button">stellte</span> er eine neue Universität <span class="idiom idiom-ende" data-nr="33" tabindex="0" role="button">auf die Beine</span>, die im Oktober 1810 in Berlin eröffnet wurde — heute die Humboldt-Universität, die 2025 ihr 215-jähriges Bestehen feierte. Sein Modell wurde unter dem Stichwort <em>Humboldtsches Bildungsideal</em> weltberühmt: Forschung und Lehre als untrennbare Einheit; Studienfreiheit für die Studenten; Lehrfreiheit für die Professoren; Bildung als Selbstzweck — nicht als Mittel zu Karriere, Beruf oder gesellschaftlicher Brauchbarkeit. <em>Bildung durch Wissenschaft</em> war seine Formel; <em>Einsamkeit und Freiheit</em> der berühmte Doppelbegriff für die akademische Lebensform.</p>
 
         <h3>Sprache als Tätigkeit, nicht als Werk</h3>
         <p>Doch Humboldts intellektuell weitreichendster Beitrag liegt nicht im Universitäts-, sondern im Sprachbereich. Sein posthum 1836 erschienener Hauptaufsatz <em>Über die Verschiedenheit des menschlichen Sprachbaues</em> formulierte eine These, die in der modernen Linguistik bis heute nachhallt: Sprache, schreibt Humboldt, sei nicht <em>ergon</em> (ein Werk, das fertig vor uns liegt), sondern <em>energeia</em> (eine Tätigkeit, die sich beim Sprechen immer neu vollzieht). Eine Sprache spricht durch uns; sie ist nicht nur ein Werkzeug, sondern eine spezifische Art, Welt überhaupt zu erfassen. Daraus leitete Humboldt seinen berühmten Begriff der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">inneren Sprachform</span> ab — die ganz eigene innere Strukturierung, mit der jede Sprache die Wirklichkeit ordnet.</p>
@@ -727,7 +756,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Es ist kein Zufall, dass Humboldt sich neben den großen europäischen Sprachen ausgerechnet das Baskische erschloss. Diese isolierte Sprache, die mit keiner indogermanischen Verwandtschaft hat, war für ihn das Beispiel dafür, dass Menschen die Welt auf vollkommen unterschiedliche Weise sprachlich konstituieren können. 1801 reiste er ins Baskenland, lernte die Sprache und veröffentlichte mehrere Studien. Die Idee, die er aus dieser Erfahrung mitnahm — dass jede Sprachgemeinschaft eine Welt eigener Art bewohne —, ist der Vorläufer dessen, was heute in der Linguistik <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sapir-Whorf-Hypothese</span> heißt: die These, dass Sprache unser Denken nicht nur ausdrückt, sondern formt.</p>
 
         <h3>Der Politiker und Diplomat</h3>
-        <p>Neben Sprachforscher und Bildungsreformer war Humboldt auch Diplomat. Als preußischer Gesandter in Rom, später Wien und London, war er an den Verhandlungen des Wiener Kongresses 1815 beteiligt, an dem nach Napoleons Niederlage die europäische Ordnung neu sortiert wurde. Er trat 1819 aus dem Staatsdienst aus, weil er den restaurativen Kurs des preußischen Königshauses nicht mittragen wollte, und zog sich für den Rest seines Lebens auf das Gut Tegel zurück, wo er bis zu seinem Tod 1835 fast ausschließlich an Sprachstudien arbeitete.</p>
+        <p>Neben Sprachforscher und Bildungsreformer war Humboldt auch Diplomat. Als preußischer Gesandter in Rom, später Wien und London, war er an den Verhandlungen des Wiener Kongresses 1815 beteiligt, an dem nach Napoleons Niederlage die europäische Ordnung neu sortiert wurde. Er <span class="idiom" data-nr="82" tabindex="0" role="button">kehrte</span> 1819 dem Staatsdienst <span class="idiom idiom-ende" data-nr="82" tabindex="0" role="button">den Rücken</span>, weil er den restaurativen Kurs des preußischen Königshauses nicht mittragen wollte, und zog sich für den Rest seines Lebens auf das Gut Tegel zurück, wo er bis zu seinem Tod 1835 fast ausschließlich an Sprachstudien arbeitete.</p>
 
         <h3>Bilanz: Was Humboldt heute bedeuten kann</h3>
         <p>Selten verbindet ein Lebenswerk Sprachforschung, Universitätsgründung und Diplomatie so dicht. Was alle drei Bereiche eint, ist eine zentrale Annahme: Bildung sei keine Spezialleistung, sondern eine ganzheitliche Selbstformung des Menschen. Wer in unserer Zeit die deutsche Universität als Forschungseinrichtung schätzt, wer die Idee verteidigt, dass nicht alles Lernen Berufsvorbereitung sein soll, oder wer beobachtet, dass eine Sprache mehr ist als ein Werkzeug — der bezieht sich, ob er es weiß oder nicht, auf eine Tradition, die maßgeblich von Wilhelm von Humboldt formuliert wurde. Im Zeitalter algorithmisierter Lehre, einer KI, die in jeder Sprache zugleich antworten kann, und einer Bildungspolitik, die zunehmend auf Wirtschaftsnützlichkeit zielt, könnte sich erstaunlich zeigen, wie aktuell ein Mann von 1810 noch sein kann.</p>
@@ -1109,6 +1138,8 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to investigate / explore",               artikel:"",    de:"erforschen",            plural:"" },
   { id:13, type:"adj", en:"educational (related to Bildung)",       artikel:"",    de:"bildend",               plural:"" },
   { id:14, type:"adj", en:"linguistic / language-related",          artikel:"",    de:"sprachlich",            plural:"" }
+ ,{"id": "rw33", "type": "p", "en": "💬 to get sth. off the ground", "de": "auf die Beine stellen", "plural": ""} /*RW*/
+ ,{"id": "rw82", "type": "p", "en": "💬 to turn one's back on", "de": "den Rücken kehren", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2418,6 +2449,8 @@ var SP_DATA = [
   ],
   "loesung": "sprachlich"
  }
+ ,{"cue": "💬 to get sth. off the ground", "luecke": "", "ok": ["stell|beine", "gestellt|beine"], "loesung": "auf die Beine stellen (etwas organisieren, aufbauen)"} /*RW*/
+ ,{"cue": "💬 to turn one's back on", "luecke": "", "ok": ["kehr|rücken", "gekehrt|rücken"], "loesung": "den Rücken kehren (sich von jemandem oder etwas abwenden, weggehen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2591,6 +2624,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 33, "grundform": "etw. auf die Beine stellen", "bedeutung": "etwas organisieren, aufbauen", "bild": "Man stellt etwas auf, sodass es allein stehen kann.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Schüler haben ein großes Sommerfest auf die Beine gestellt."}, {"nr": 82, "grundform": "jm./etw. den Rücken kehren", "bedeutung": "sich von jemandem oder etwas abwenden, weggehen", "bild": "Man dreht sich um und zeigt nur noch den Rücken.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Viele junge Leute kehren dem Dorf den Rücken."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

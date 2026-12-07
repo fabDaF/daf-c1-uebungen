@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -620,10 +648,11 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Von Hippokrates bis Hühnersuppe — die Erkältung zwischen Mythos und Evidenz</div>
       <div class="section-sub">Eine medizinhistorische und pharmakologische Hintergrundanalyse zur häufigsten Krankheit der Welt.</div>
-      <div class="lese-text"><p>Statistisch gesehen ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Erkältung</span> die häufigste Infektionskrankheit der Welt. Ein Erwachsener erkrankt zwei- bis viermal jährlich, ein Kindergarten­kind sechs- bis zehnmal — über die gesamte Lebenszeit summiert das auf 200 bis 250 Erkältungen. Trotz dieser allgegenwärtigen Erfahrung weiß die Wissenschaft erstaunlich wenig sicher über die Krankheit, und der Volksmund umso mehr Falsches. Die Geschichte der Erkältung ist daher auch eine Geschichte hartnäckiger Mythen — von Hippokrates bis zum heutigen Apothekenregal.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Statistisch gesehen ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Erkältung</span> die häufigste Infektionskrankheit der Welt. Ein Erwachsener erkrankt zwei- bis viermal jährlich, ein Kindergarten­kind sechs- bis zehnmal — über die gesamte Lebenszeit summiert das auf 200 bis 250 Erkältungen. Trotz dieser allgegenwärtigen Erfahrung weiß die Wissenschaft erstaunlich wenig sicher über die Krankheit, und der Volksmund umso mehr Falsches. Die Geschichte der Erkältung ist daher auch eine Geschichte hartnäckiger Mythen — von Hippokrates bis zum heutigen Apothekenregal.</p>
 
 <h3>Was ist eine Erkältung medizinisch?</h3>
-<p>Eine Erkältung ist eine virale Infektion der oberen Atemwege — Nase, Rachen, Bronchien — mit den klassischen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Symptomen</span> Schnupfen, Husten, Halsschmerzen, manchmal leichtem Fieber, Müdigkeit, Glieder­schmerzen. Der Körper bekämpft die Eindringlinge mit dem Immunsystem; nach drei bis sieben Tagen klingen die Symptome ab, nach zwei Wochen ist meist alles vorbei. Eine durchschnittliche Erkältung kostet die deutsche Volkswirtschaft pro Fall etwa 250 Euro durch Krankschreibungen — bei rund 80 Millionen Fällen pro Jahr macht das ungefähr 20 Milliarden Euro. Doch die meisten Patienten behandeln sich selbst, mit fragwürdigem Erfolg.</p>
+<p>Eine Erkältung ist eine virale Infektion der oberen Atemwege — Nase, Nasennebenhöhlen, Rachen — mit den klassischen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Symptomen</span> Schnupfen, Husten, Halsschmerzen, manchmal leichtem Fieber, Müdigkeit, Glieder­schmerzen. Der Körper bekämpft die Eindringlinge mit dem Immunsystem; nach drei bis sieben Tagen klingen die Symptome ab, nach zwei Wochen ist meist alles vorbei. Eine durchschnittliche Erkältung kostet die deutsche Volkswirtschaft pro Fall etwa 250 Euro durch Krankschreibungen — bei rund 80 Millionen Fällen pro Jahr macht das ungefähr 20 Milliarden Euro. Doch die meisten Patienten behandeln sich <span class="idiom idiom-ende" data-nr="10" tabindex="0" role="button">auf eigene Faust</span>, mit fragwürdigem Erfolg.</p>
 
 <h3>Über 200 Viren — der ewige Wettlauf</h3>
 <p>Anders als oft angenommen wird die Erkältung nicht durch ein einziges Virus verursacht, sondern durch über 200 unterschiedliche Virentypen. Die häufigsten sind <em>Rhinoviren</em> (etwa 50 Prozent aller Fälle), gefolgt von <em>Coronaviren</em> (15 Prozent — nicht zu verwechseln mit SARS-CoV-2!), <em>Adenoviren</em>, <em>Respiratorischen Synzytialviren</em> (RSV) und <em>Parainfluenza­viren</em>. Jedes hat eigene Stämme, jedes mutiert ständig, und die durch eine Infektion erworbene Immunität schützt nur gegen exakt diesen Stamm. Das ist der Grund, warum es keinen Erkältungs­impfstoff gibt — man müsste 200 Impfstoffe simultan entwickeln. Pharmakonzerne wie Merck und Pfizer haben in den 1970ern intensive Versuche unternommen; bisher ohne Durchbruch.</p>
@@ -632,16 +661,16 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Von 1946 bis 1990 betrieb der britische Medical Research Council in Salisbury eine einzigartige Einrichtung: die <em>Common Cold Unit</em>. Freiwillige verbrachten zehn Tage in alten Militärbaracken, wurden mit Erkältungsviren infiziert und wissenschaftlich beobachtet. Über 18.000 Probanden nahmen an Studien teil. Die Unit identifizierte das erste Coronavirus (1965) und zeigte, dass viele Volksglaubens-Mythen falsch sind: Kalte Nässe an den Füßen erhöht das Erkältungsrisiko nicht messbar, Zugluft bei geschlossenem Fenster auch nicht. Die Anstalt wurde 1990 geschlossen, ihre Methodik aber von den US-amerikanischen <em>Centers for Disease Control</em> und vom Common Cold Centre der Cardiff University übernommen.</p>
 
 <h3>Hippokrates, Hahnemann und die Mythen-Tradition</h3>
-<p>Schon Hippokrates (4. Jahrhundert v. Chr.) glaubte, Erkältungen entstünden durch ein Ungleichgewicht der Körpersäfte — eine Theorie, die bis ins 19. Jahrhundert hielt. Samuel Hahnemann begründete um 1810 die Homöopathie und schrieb hochverdünnte Wirkstoffe gegen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Erkältungssymptome</span> auf. Sebastian Kneipp, der Bayerische Pfarrer (1821–1897), empfahl kalte Güsse zur Stärkung der Abwehr. Maria Treben (1907–1991) schrieb ein millionenfach verkauftes Kräuterbuch mit Erkältungsrezepten. Trotz aller Forschung sind diese alten Methoden in der deutschen Apotheke 2026 immer noch präsent — der Markt für homöopathische und phytotherapeutische Erkältungsmittel beträgt rund 600 Millionen Euro jährlich, obwohl seriöse Studien (Cochrane-Reviews 2014 und 2024) keinerlei klinische Wirksamkeit belegen.</p>
+<p>Schon Hippokrates (4. Jahrhundert v. Chr.) glaubte, Erkältungen entstünden durch ein Ungleichgewicht der Körpersäfte — eine Theorie, die bis ins 19. Jahrhundert hielt. Samuel Hahnemann begründete um 1810 die Homöopathie und schrieb hochverdünnte Wirkstoffe gegen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Erkältungssymptome</span> auf. Sebastian Kneipp, der bayerische Pfarrer (1821–1897), empfahl kalte Güsse zur Stärkung der Abwehr. Maria Treben (1907–1991) schrieb ein millionenfach verkauftes Kräuterbuch mit Erkältungsrezepten. Trotz aller Forschung sind diese alten Methoden in der deutschen Apotheke 2026 immer noch präsent — der Markt für homöopathische und phytotherapeutische Erkältungsmittel beträgt rund 600 Millionen Euro jährlich, obwohl seriöse Studien (Cochrane-Reviews 2014 und 2024) keinerlei klinische Wirksamkeit belegen.</p>
 
 <h3>Vitamin C, Echinacea, Zink — was hilft wirklich?</h3>
-<p>Linus Pauling, zweifacher Nobelpreisträger, propagierte ab 1970 hochdosiertes Vitamin C als Erkältungsmittel. Spätere Studien (Cochrane 2013, mit 30 randomisierten Versuchen) zeigten: Vitamin C verkürzt die Krankheitsdauer im Schnitt um etwa 10 Prozent — also um einen halben Tag. Die Vorbeugung wirkt nur bei Extremsportlern und Soldaten in arktischer Kälte. <em>Echinacea</em> (Sonnenhut) zeigt in Metaanalysen widersprüchliche Befunde — manche Studien finden eine 10-prozentige Reduktion, andere keinerlei Effekt. Zink-Lutschtabletten könnten die Krankheitsdauer um einen Tag verkürzen, wenn sie in den ersten 24 Stunden eingenommen werden — aber Nebenwirkungen wie Übelkeit und Geschmacksstörungen sind häufig. Die ehrliche Bilanz: keine dieser Mittel ist ein Wundermittel, alle profitieren vom Placeboeffekt.</p>
+<p>Linus Pauling, zweifacher Nobelpreisträger, propagierte ab 1970 hochdosiertes Vitamin C als Erkältungsmittel. Spätere Studien (Cochrane 2013, mit 30 randomisierten Versuchen) zeigten: Vitamin C verkürzt die Krankheitsdauer im Schnitt um etwa 10 Prozent — also um einen halben Tag. Die Vorbeugung wirkt nur bei Extremsportlern und Soldaten in arktischer Kälte. <em>Echinacea</em> (Sonnenhut) zeigt in Metaanalysen widersprüchliche Befunde — manche Studien finden eine 10-prozentige Reduktion, andere keinerlei Effekt. Zink-Lutschtabletten könnten die Krankheitsdauer um einen Tag verkürzen, wenn sie in den ersten 24 Stunden eingenommen werden — aber Nebenwirkungen wie Übelkeit und Geschmacksstörungen sind häufig. Die ehrliche Bilanz: keines dieser Mittel ist ein Wundermittel, alle profitieren vom Placeboeffekt.</p>
 
 <h3>Die Hühnersuppe — Trost oder Wirkstoff?</h3>
 <p>Eine Studie an der University of Nebraska (Stephen Rennard, 2000) zeigte tatsächlich: Hühnersuppe enthält Stoffe, die <em>in vitro</em> die Migration neutrophiler Leukozyten hemmen — ein milder entzündungshemmender Effekt. Die warme Flüssigkeit befeuchtet die Schleimhäute und löst Sekret. Doch der wesentliche Effekt ist psychologisch — Hühnersuppe vermittelt Wärme, Versorgung, Geborgenheit. Maimonides, der jüdische Arzt und Philosoph, empfahl sie schon im 12. Jahrhundert in Kairo. Wer immer schon weiß, dass Hühnersuppe hilft, verspürt diesen Effekt — selbst wenn der pharmakologische Beitrag minimal ist.</p>
 
 <h3>Antibiotika — der schlimmste Mythos</h3>
-<p>Der gefährlichste <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Krankheitserreger</span>-Mythos ist der vom Antibiotikum gegen Erkältung. Antibiotika wirken ausschließlich gegen Bakterien, niemals gegen Viren — und Erkältungen sind virale Infektionen. Trotzdem werden in Deutschland jährlich über 30 Millionen Antibiotika-Verordnungen gegen Erkältungen ausgestellt — meist auf Druck der Patienten, die <em>etwas</em> verschrieben bekommen wollen. Die Folge: Antibiotika-Resistenzen. Multiresistente Keime wie MRSA, Klebsiella und VRE töten jährlich 700.000 Menschen weltweit, schätzt die WHO 2022; bis 2050 könnten es 10 Millionen werden. Der einzig sinnvolle Antibiotika-Einsatz bei Erkältung ist nach bestätigter bakterieller Sekundärinfektion — etwa eitriger Sinusitis nach virusbedingtem Schnupfen.</p>
+<p>Der gefährlichste <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Krankheitserreger</span>-Mythos ist der vom Antibiotikum gegen Erkältung. Antibiotika wirken ausschließlich gegen Bakterien, niemals gegen Viren — und Erkältungen sind virale Infektionen. Trotzdem werden in Deutschland jährlich über 30 Millionen Antibiotika-Verordnungen gegen Erkältungen ausgestellt — meist auf Druck von Patienten, die <span class="idiom idiom-ende" data-nr="59" tabindex="0" role="button">sich in den Kopf gesetzt haben</span>, <em>etwas</em> verschrieben zu bekommen. Die Folge: Antibiotika-Resistenzen. Multiresistente Keime wie MRSA, Klebsiella und VRE töten jährlich über eine Million Menschen weltweit, schätzt eine Lancet-Studie von 2022; bis 2050 könnten es 10 Millionen werden. Der einzig sinnvolle Antibiotika-Einsatz bei Erkältung ist nach bestätigter bakterieller Sekundärinfektion — etwa eitriger Sinusitis nach virusbedingtem Schnupfen.</p>
 
 <h3>Was tatsächlich hilft</h3>
 <p>Die ehrliche, evidenzbasierte Empfehlung lautet — und das ist wenig spektakulär: Ruhe, Schlaf, viel trinken, leichte Kost, frische Luft (nicht Zugluft!). Paracetamol oder Ibuprofen helfen gegen Schmerzen und Fieber, sind aber keine Heilung. Inhalationen mit warmem Wasserdampf (mit oder ohne Salz oder Kamille) lindern verstopfte Nasen. Bei einer Sekundärinfektion oder bei Risikopatienten (Asthma, COPD, geschwächtes Immunsystem) ist der Arztbesuch sinnvoll. Im Übrigen: Hände waschen, Maskentragen in vollen Räumen, Lüften — die einfachen Maßnahmen aus der Coronazeit reduzieren auch das Erkältungsrisiko um ein Drittel, wie eine Studie der Charité 2024 zeigte.</p>
@@ -834,7 +863,10 @@ var satzbauData = [
     valid: [['Hühnersuppe', 'wirkt', 'vor', 'allem', 'als', 'psychologischer', 'Trost', ',', 'obwohl', 'ihr', 'keine', 'echte', 'heilende', 'Kraft', 'zukommt']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🤧 the cold", "artikel": "die", "de": "Erkältung", "plural": "Erkältungen"}, {"id": 2, "type": "n", "en": "🛡️ the immune system", "artikel": "das", "de": "Immunsystem", "plural": "Immunsysteme"}, {"id": 3, "type": "n", "en": "🦠 the pathogen", "artikel": "der", "de": "Krankheitserreger", "plural": "Krankheitserreger"}, {"id": 4, "type": "n", "en": "💧 the droplet infection", "artikel": "die", "de": "Tröpfcheninfektion", "plural": "Tröpfcheninfektionen"}, {"id": 5, "type": "n", "en": "🌡️ the symptom", "artikel": "das", "de": "Symptom", "plural": "Symptome"}, {"id": 6, "type": "n", "en": "🤝 the contagion", "artikel": "die", "de": "Ansteckung", "plural": "Ansteckungen"}, {"id": 7, "type": "n", "en": "💊 the antibiotic", "artikel": "das", "de": "Antibiotikum", "plural": "Antibiotika"}, {"id": 8, "type": "n", "en": "👃 the mucous membrane", "artikel": "die", "de": "Schleimhaut", "plural": "Schleimhäute"}, {"id": 9, "type": "n", "en": "🦠 the virus", "artikel": "das", "de": "Virus", "plural": "Viren"}, {"id": 10, "type": "n", "en": "💉 the vaccine", "artikel": "der", "de": "Impfstoff", "plural": "Impfstoffe"}, {"id": 11, "type": "adj", "en": "🤧 contagious", "artikel": "", "de": "ansteckend", "plural": "–"}, {"id": 12, "type": "adj", "en": "🚨 deceptive", "artikel": "", "de": "trügerisch", "plural": "–"}, {"id": 13, "type": "v", "en": "🤧 to catch (a cold)", "artikel": "", "de": "sich einfangen", "plural": "–"}, {"id": 14, "type": "v", "en": "🛡️ to immunize", "artikel": "", "de": "immunisieren", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🤧 the cold", "artikel": "die", "de": "Erkältung", "plural": "Erkältungen"}, {"id": 2, "type": "n", "en": "🛡️ the immune system", "artikel": "das", "de": "Immunsystem", "plural": "Immunsysteme"}, {"id": 3, "type": "n", "en": "🦠 the pathogen", "artikel": "der", "de": "Krankheitserreger", "plural": "Krankheitserreger"}, {"id": 4, "type": "n", "en": "💧 the droplet infection", "artikel": "die", "de": "Tröpfcheninfektion", "plural": "Tröpfcheninfektionen"}, {"id": 5, "type": "n", "en": "🌡️ the symptom", "artikel": "das", "de": "Symptom", "plural": "Symptome"}, {"id": 6, "type": "n", "en": "🤝 the contagion", "artikel": "die", "de": "Ansteckung", "plural": "Ansteckungen"}, {"id": 7, "type": "n", "en": "💊 the antibiotic", "artikel": "das", "de": "Antibiotikum", "plural": "Antibiotika"}, {"id": 8, "type": "n", "en": "👃 the mucous membrane", "artikel": "die", "de": "Schleimhaut", "plural": "Schleimhäute"}, {"id": 9, "type": "n", "en": "🦠 the virus", "artikel": "das", "de": "Virus", "plural": "Viren"}, {"id": 10, "type": "n", "en": "💉 the vaccine", "artikel": "der", "de": "Impfstoff", "plural": "Impfstoffe"}, {"id": 11, "type": "adj", "en": "🤧 contagious", "artikel": "", "de": "ansteckend", "plural": "–"}, {"id": 12, "type": "adj", "en": "🚨 deceptive", "artikel": "", "de": "trügerisch", "plural": "–"}, {"id": 13, "type": "v", "en": "🤧 to catch (a cold)", "artikel": "", "de": "sich einfangen", "plural": "–"}, {"id": 14, "type": "v", "en": "🛡️ to immunize", "artikel": "", "de": "immunisieren", "plural": "–"}
+ ,{"id": "rw10", "type": "p", "en": "💬 on one's own initiative", "de": "auf eigene Faust", "plural": ""} /*RW*/
+ ,{"id": "rw59", "type": "p", "en": "💬 to set one's heart on sth.", "de": "sich in den Kopf setzen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3056SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1784,6 +1816,8 @@ var SP_DATA = [
   ],
   "loesung": "immunisieren"
  }
+ ,{"cue": "💬 on one's own initiative", "luecke": "", "ok": ["eigen|faust"], "loesung": "auf eigene Faust (etwas allein, ohne Hilfe oder Erlaubnis tun)"} /*RW*/
+ ,{"cue": "💬 to set one's heart on sth.", "luecke": "", "ok": ["setz|kopf", "gesetzt|kopf"], "loesung": "sich in den Kopf setzen (etwas unbedingt wollen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1957,6 +1991,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 10, "grundform": "etw. auf eigene Faust tun", "bedeutung": "etwas allein, ohne Hilfe oder Erlaubnis tun", "bild": "Man handelt nur mit der eigenen Hand.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Wir haben Portugal auf eigene Faust bereist."}, {"nr": 59, "grundform": "sich etw. in den Kopf setzen", "bedeutung": "etwas unbedingt wollen", "bild": "Ein Ziel sitzt fest im Kopf und geht nicht mehr heraus.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Sie hat sich in den Kopf gesetzt, mit 50 noch Chinesisch zu lernen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

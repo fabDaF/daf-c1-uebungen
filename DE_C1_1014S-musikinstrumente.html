@@ -645,6 +645,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,7 +739,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Wie der Mensch zu musizieren begann — Knochenflöten, Hohle Fels, ein Welterbe im Achtal</div>
       <div class="section-sub">Eine archäologische Hintergrundanalyse über die ältesten Musikinstrumente der Menschheit und die deutschen Höhlen, in denen sie gefunden wurden.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Wer im Sommer 2017 die Sitzung der UNESCO im polnischen Krakau verfolgte, dürfte überrascht gewesen sein, wo Welterbe entstehen kann: nicht in einer Kathedrale, nicht in einer Hauptstadt, sondern in sechs unscheinbaren Höhlen der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Schwäbischen Alb</span>. Das Komitee verlieh den Höhlen und der Eiszeitkunst im Lonetal und im Achtal — Geißenklösterle, Hohle Fels, Sirgenstein, Vogelherd, Hohlenstein-Stadel und Bockstein — den Status des Weltkulturerbes. Auf den ersten Blick eine fachhistorische Randnotiz, auf den zweiten ein kulturpolitisches Großereignis, denn diese Höhlen enthalten die ältesten Musikinstrumente, die je auf der Welt gefunden wurden.</p>
 
         <h3>Die Schwäbische Alb — der unerwartete Schauplatz</h3>
@@ -721,13 +750,13 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Die Geschichte der ältesten Instrumente kennt allerdings auch ihren spektakulären Irrtum. 1995 entdeckte der slowenische Archäologe Ivan Turk in einer Höhle bei Divje Babe einen Oberschenkelknochen eines jungen Höhlenbären mit vier auffallenden Löchern. Bis 2015 galt das Objekt als die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Neandertaler-Flöte</span> — sensationelle 43 000 bis 82 000 Jahre alt und damit Beleg dafür, dass schon Neandertaler musizierten. 2015 wiesen aktuelle Studien jedoch nach, dass die Löcher nicht von menschlichen Werkzeugen, sondern von Tüpfelhyänen-Zähnen herrührten — die Bissspuren passten exakt. Was über Jahrzehnte als Sensation galt, war ein <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Tafonomie</span>-Phänomen: ein Zufallsmuster der Verwitterung. Damit rückte der Hohle Fels endgültig auf Platz eins.</p>
 
         <h3>Vom Geier zum Mammut — wie wurden diese Instrumente hergestellt?</h3>
-        <p>Die Vogelknochen-Flöten waren vergleichsweise einfach zu fertigen, weil der Knochen bereits hohl ist: Man musste die Enden absägen, die Fingerlöcher bohren und das Mundstück zuspitzen. Aufwendiger waren die Mammut-Elfenbein-Flöten. Ein Stoßzahn ist im Inneren massiv; um daraus ein Blasinstrument zu machen, mussten die Steinzeitmenschen den Zahn der Länge nach aufspalten, beide Hälften vorsichtig <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">aushöhlen</span> und sie anschließend luftdicht zusammenfügen — ein Aufwand, der archäologisch auf bis zu vierzig Arbeitsstunden geschätzt wird. Wer derartig viel Energie in ein Instrument investiert, dem ist Musik kein Zeitvertreib, sondern eine ernsthafte kulturelle Praxis.</p>
+        <p>Die Vogelknochen-Flöten waren vergleichsweise einfach zu fertigen, weil der Knochen bereits hohl ist: Man musste die Enden absägen, die Fingerlöcher bohren und das Mundstück zuspitzen. Aufwendiger waren die Mammut-Elfenbein-Flöten. Ein Stoßzahn ist im Inneren massiv; um daraus ein Blasinstrument zu machen, mussten die Steinzeitmenschen den Zahn der Länge nach aufspalten, beide Hälften vorsichtig <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">aushöhlen</span> und sie anschließend luftdicht zusammenfügen — ein Aufwand, der archäologisch auf bis zu vierzig Arbeitsstunden geschätzt wird. Wer sich für ein einziges Instrument derart <span class="idiom idiom-ende" data-nr="46" tabindex="0" role="button">ins Zeug legt</span>, dem ist Musik kein Zeitvertreib, sondern eine ernsthafte kulturelle Praxis.</p>
 
         <h3>Mehr als ein Knochen — was diese Funde bedeuten</h3>
         <p>Begleitet wurden die Flöten von figurativer Kleinkunst — der berühmten Venus vom Hohle Fels, der ältesten figürlichen Frauendarstellung der Welt, sowie zahlreichen Tierfiguren. Die Kombination aus Musikinstrumenten, persönlichen Schmuckstücken und mythischen Bildern verweist auf eine Gemeinschaft, in der Symbol, Klang und Erzählung bereits eine zentrale Rolle spielten — und das in einer Phase der Menschheitsgeschichte, in der man bislang von einem überwiegend pragmatischen Alltag ausging. Die ältesten Musikinstrumente sind also nicht nur akustische Artefakte, sondern <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Belege</span> für ein verblüffend reichhaltiges geistiges Leben unserer eiszeitlichen Vorfahren.</p>
 
         <h3>Bilanz: Ein Erbe in einem Tal</h3>
-        <p>Vor dem Hohle Fels und seinen Schwesterhöhlen stand die Wissenschaft jahrzehntelang ratlos: Wie konnten gerade in dieser entlegenen Region Süddeutschlands die ältesten künstlerischen und musikalischen Belege Europas gemacht werden? Die heutige Antwort: Im günstigen Klima der letzten Eiszeit boten die kalkhaltigen Höhlen Schutz; an den Hängen weideten Mammutherden, deren Stoßzähne wertvoller Rohstoff waren; und die Donau bildete eine Wanderlinie, an der sich kulturelle Innovationen wie an einer Schnur entlangzogen. Die UNESCO-Aufnahme von 2017 war damit nicht nur Auszeichnung einer Region, sondern Anerkennung der Tatsache, dass Musik so alt ist wie der moderne Mensch in Europa selbst — älter als Schrift, älter als Ackerbau, älter als die meisten Vorstellungen, die wir uns von unseren eigenen Anfängen machen.</p>
+        <p>Was den Hohlen Fels und seine Schwesterhöhlen betraf, <span class="idiom" data-nr="35" tabindex="0" role="button">tappte</span> die Wissenschaft jahrzehntelang <span class="idiom idiom-ende" data-nr="35" tabindex="0" role="button">im Dunkeln</span>: Wie konnten gerade in dieser entlegenen Region Süddeutschlands die ältesten künstlerischen und musikalischen Belege Europas gemacht werden? Die heutige Antwort: Im günstigen Klima der letzten Eiszeit boten die kalkhaltigen Höhlen Schutz; an den Hängen weideten Mammutherden, deren Stoßzähne wertvoller Rohstoff waren; und die Donau bildete eine Wanderlinie, an der sich kulturelle Innovationen wie an einer Schnur entlangzogen. Die UNESCO-Aufnahme von 2017 war damit nicht nur Auszeichnung einer Region, sondern Anerkennung der Tatsache, dass Musik so alt ist wie der moderne Mensch in Europa selbst — älter als Schrift, älter als Ackerbau, älter als die meisten Vorstellungen, die wir uns von unseren eigenen Anfängen machen.</p>
       </div>
     </div>
   </div>
@@ -1106,6 +1135,8 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to expose / unmask",                   artikel:"",    de:"entlarven",          plural:"" },
   { id:13, type:"adj", en:"prehistoric",                          artikel:"",    de:"prähistorisch",      plural:"" },
   { id:14, type:"adj", en:"hollow (inside)",                      artikel:"",    de:"hohl",               plural:"" }
+ ,{"id": "rw35", "type": "p", "en": "💬 to be in the dark", "de": "im Dunkeln tappen", "plural": ""} /*RW*/
+ ,{"id": "rw46", "type": "p", "en": "💬 to go all out", "de": "sich ins Zeug legen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2415,6 +2446,8 @@ var SP_DATA = [
   ],
   "loesung": "hohl"
  }
+ ,{"cue": "💬 to be in the dark", "luecke": "", "ok": ["tapp|dunkeln", "getappt|dunkeln"], "loesung": "im Dunkeln tappen (etwas nicht wissen, keine Spur haben)"} /*RW*/
+ ,{"cue": "💬 to go all out", "luecke": "", "ok": ["zeug|ins"], "loesung": "sich ins Zeug legen (sich sehr anstrengen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2588,6 +2621,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 35, "grundform": "im Dunkeln tappen", "bedeutung": "etwas nicht wissen, keine Spur haben", "bild": "Man tastet sich im Dunkeln vorwärts, ohne etwas zu sehen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Polizei tappt noch im Dunkeln."}, {"nr": 46, "grundform": "sich ins Zeug legen", "bedeutung": "sich sehr anstrengen", "bild": "Wie ein Zugpferd, das sich in sein Geschirr (das „Zeug“) legt.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Das Team hat sich für die Präsentation richtig ins Zeug gelegt."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

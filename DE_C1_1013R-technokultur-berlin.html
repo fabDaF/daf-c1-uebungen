@@ -645,6 +645,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,8 +739,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Sonntag, 8 Uhr morgens — Berlins Technokultur als Welterbe und Krisenfall</div>
       <div class="section-sub">Eine journalistische Hintergrundanalyse über die Geschichte, den Mythos und die ökonomische Gegenwart der Berliner Clubszene.</div>
-      <div class="lese-text">
-        <p>Es gibt in Berlin einen Slogan, der seit den frühen Neunzigern in immer neuen Variationen wiederkehrt: <em>Die beste Zeit zu feiern ist sonntags um acht Uhr morgens.</em> Wer im April 2026 vor dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Berghain</span> in der Schlange steht, weiß, dass dieser Satz weniger ein Witz als eine Anweisung ist. Die Berliner Technokultur ist seit dem 14. März 2024 offiziell ein Teil des nationalen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">immateriellen Kulturerbes</span> der UNESCO. Und dennoch — oder vielleicht gerade deswegen — verhandelt sie heute, anders als noch vor zehn Jahren, ihre eigene Existenz.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
+        <p>Es gibt in Berlin einen Slogan, der seit den frühen Neunzigern in immer neuen Variationen wiederkehrt: <em>Die beste Zeit zu feiern ist sonntags um acht Uhr morgens.</em> Wer im April 2026 vor dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Berghain</span> in der Schlange steht, weiß, dass dieser Satz weniger ein Witz als eine Anweisung ist. Die Berliner Technokultur ist seit dem 14. März 2024 offiziell ein Teil des nationalen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">immateriellen Kulturerbes</span> der UNESCO. Und dennoch <span class="idiom" data-nr="29" tabindex="0" role="button">steht</span> heute, anders als noch vor zehn Jahren, ihre eigene Existenz <span class="idiom idiom-ende" data-nr="29" tabindex="0" role="button">auf dem Spiel</span>.</p>
 
         <h3>Die Geburt aus der Lücke: Mauerfall, Leerstand, Sound</h3>
         <p>Die Geschichte beginnt nicht in Berlin, sondern in Detroit. Die Musikrichtung, die in den späten Achtzigern in den postindustriellen Ruinen Michigans entstanden war, schwappte 1988/89 nach Westdeutschland über. Den richtigen Resonanzraum aber fand sie erst nach dem Fall der Mauer am 9. November 1989. Mit der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Wiedervereinigung</span> ergab sich in Ost-Berlin eine in Europa einzigartige Konstellation: leerstehende Fabriken, verlassene Heizkraftwerke, ungenutzte Tresorräume — und gleichzeitig ein verwaltungsrechtliches Vakuum, in dem niemand zuständig war. Auf diese Lücke traf eine Generation junger, kreativer Westberliner, die nie zur Bundeswehr eingezogen worden waren, weil West-Berlin formal nicht zur BRD gehörte. Es entstand das, was Stadtsoziologen heute als klassische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Zwischennutzung</span> beschreiben: brachliegende Räume wurden für ein paar Monate, manchmal für ein paar Jahre, in eine völlig neue Funktion überführt — bis der eigentliche Eigentümer auftauchte oder das Haus abgerissen wurde.</p>
@@ -727,7 +756,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Dass aus dieser Bewegung eine institutionell anerkannte Kulturform werden würde, hätte sich Anfang der Neunziger niemand vorgestellt. Eingereicht wurde der Antrag von der gemeinnützigen Organisation Rave The Planet, die 2019 unter Federführung von Dr. Motte — dem Begründer der Loveparade — ins Leben gerufen worden war. Am 13. März 2024 entschied die Deutsche UNESCO-Kommission, die <em>Technokultur in Berlin</em> in das nationale Verzeichnis des immateriellen Kulturerbes aufzunehmen. Begründet wurde das mit der historischen Rolle der Szene für die ostwestdeutsche Annäherung, mit ihrer kulturellen Strahlkraft und mit dem dichten Geflecht aus Clubs, Labels, Plattenläden und Festivals, das in keiner anderen Stadt der Welt in dieser Konzentration existiert. Begleitet wird die Würdigung jedes Jahr im Juli durch die Rave-The-Planet-Parade auf der Straße des 17. Juni — 2025 zogen unter dem Motto <em>Our Future Is Now</em> mehrere Hunderttausend Tanzende durch den Tiergarten.</p>
 
         <h3>Das Clubsterben — die Krise hinter dem Glanz</h3>
-        <p>Die Anerkennung als Welterbe traf eine Szene, die sich gleichzeitig in einer ihrer härtesten Phasen befand. Ende Dezember 2024 schloss das Watergate an der Oberbaumbrücke nach 22 Jahren — ein Verlust, der über die Stadtgrenzen hinaus Schlagzeilen machte. Die Wilde Renate folgte 2025. Aktuelle Branchenumfragen kommen zu dem Befund, dass rund 46 Prozent der befragten Clubs eine Schließung innerhalb der nächsten zwölf Monate erwägen. Die Gründe sind ökonomisch nüchtern: Mieten und Energiekosten sind explodiert, das Publikum ist nach der Pandemie ausgaben- und ausgehmüde, internationale Touristen bleiben aus oder verteilen sich auf zu viele Adressen. Das Berliner Clubsterben — so der Branchenbegriff — ist also nicht das Ende einer Mode, sondern das Ergebnis einer strukturellen Verdrängung von kulturellem Raum durch verwertbaren Raum. Was die Szene Anfang der Neunziger groß gemacht hat — der Leerstand, die Lücke, die billige Miete —, gibt es in der heutigen Stadt fast nicht mehr.</p>
+        <p>Die Anerkennung als Welterbe traf eine Szene, die sich gleichzeitig in einer ihrer härtesten Phasen befand. Ende Dezember 2024 schloss das Watergate an der Oberbaumbrücke nach 22 Jahren — ein Verlust, der über die Stadtgrenzen hinaus Schlagzeilen machte. Die Wilde Renate folgte 2025. Aktuelle Branchenumfragen kommen zu dem Befund, dass rund 46 Prozent der befragten Clubs erwägen, innerhalb der nächsten zwölf Monate <span class="idiom idiom-ende" data-nr="50" tabindex="0" role="button">das Handtuch zu werfen</span>. Die Gründe sind ökonomisch nüchtern: Mieten und Energiekosten sind explodiert, das Publikum ist nach der Pandemie ausgaben- und ausgehmüde, internationale Touristen bleiben aus oder verteilen sich auf zu viele Adressen. Das Berliner Clubsterben — so der Branchenbegriff — ist also nicht das Ende einer Mode, sondern das Ergebnis einer strukturellen Verdrängung von kulturellem Raum durch verwertbaren Raum. Was die Szene Anfang der Neunziger groß gemacht hat — der Leerstand, die Lücke, die billige Miete —, gibt es in der heutigen Stadt fast nicht mehr.</p>
 
         <h3>Bilanz: Erbe und Auftrag</h3>
         <p>Die Berliner Technokultur ist damit ein Lehrstück über das Verhältnis von Subkultur, Stadt und Anerkennung. Ihr Aufstieg verdankte sich einer historisch einmaligen Konstellation aus Mauerfall, Leerstand und Aufbruchstimmung. Ihre internationale Strahlkraft macht sie heute zu einem identitätspolitisch und touristisch bedeutsamen Faktor — die UNESCO-Aufnahme von 2024 ist insofern weniger ein Schlusspunkt als ein offizielles Eingeständnis dessen, was lange schon gewusst, aber selten gewürdigt wurde. Ob die Szene aber den nächsten Bauzyklus überlebt, hängt nicht mehr von ihr selbst ab, sondern von kulturpolitischen Entscheidungen über Liegenschaften, Lärmschutz und Mieten. Eine Subkultur, die zum Welterbe geworden ist, kann immerhin nicht mehr behaupten, sie existiere im Verborgenen. Sie muss jetzt verteidigt werden — und das ist nicht dieselbe Aufgabe wie tanzen.</p>
@@ -1109,6 +1138,8 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to displace / push out",                 artikel:"",    de:"verdrängen",           plural:"" },
   { id:13, type:"adj", en:"vacant / standing empty",                 artikel:"",    de:"leerstehend",          plural:"" },
   { id:14, type:"adj", en:"intangible (cultural)",                   artikel:"",    de:"immateriell",          plural:"" }
+ ,{"id": "rw29", "type": "p", "en": "💬 to be at stake", "de": "auf dem Spiel stehen", "plural": ""} /*RW*/
+ ,{"id": "rw50", "type": "p", "en": "💬 to throw in the towel", "de": "das Handtuch werfen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2410,6 +2441,8 @@ var SP_DATA = [
   ],
   "loesung": "immateriell"
  }
+ ,{"cue": "💬 to be at stake", "luecke": "", "ok": ["steh|spiel", "stand|spiel"], "loesung": "auf dem Spiel stehen (in Gefahr sein, verloren gehen zu können)"} /*RW*/
+ ,{"cue": "💬 to throw in the towel", "luecke": "", "ok": ["handtuch"], "loesung": "das Handtuch werfen (aufgeben)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2583,6 +2616,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 29, "grundform": "auf dem Spiel stehen", "bedeutung": "in Gefahr sein, verloren gehen zu können", "bild": "Was im Spiel eingesetzt ist, kann man verlieren.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Bei dieser Entscheidung steht viel auf dem Spiel."}, {"nr": 50, "grundform": "das Handtuch werfen", "bedeutung": "aufgeben", "bild": "Im Boxen wirft der Trainer das Handtuch in den Ring, um den Kampf zu beenden.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Nach drei Jahren ohne Gewinn hat der Gründer das Handtuch geworfen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

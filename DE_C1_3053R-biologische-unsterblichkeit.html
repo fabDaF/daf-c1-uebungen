@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -620,34 +648,35 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Mythos des Tithonus zu Senolytika — eine Reise durch die biologische Unsterblichkeit</div>
       <div class="section-sub">Eine biowissenschaftliche Hintergrundanalyse zu Pflanzen, Tieren und Forschungsfeldern, die der Sterblichkeit trotzen.</div>
-      <div class="lese-text"><p>Wer heute morgen in den Spiegel sieht und dort die ersten grauen Haare oder die ersten Falten entdeckt, wird sich vielleicht fragen: Muss das so sein? In der Tat folgt die menschliche Biologie einem Programm, das mit dem 25. Lebensjahr in die Reparaturphase und ab dem 50. in die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Vergreisung</span> übergeht. Doch ist Altern eine Naturkonstante? Die Antwort der modernen Biologie ist überraschend: Nein. Es gibt Lebewesen, die quasi nicht altern — sie heißen <em>biologisch unsterblich</em>. Die Forschung an ihnen ist eines der spannendsten Felder der Lebenswissenschaften des 21. Jahrhunderts.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wer heute Morgen in den Spiegel sieht und dort die ersten grauen Haare oder die ersten Falten entdeckt, wird sich vielleicht fragen: Muss das so sein? In der Tat folgt die menschliche Biologie einem Programm, das mit dem 25. Lebensjahr in die Reparaturphase und ab dem 50. in die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Vergreisung</span> übergeht. Doch ist Altern eine Naturkonstante? Die Antwort der modernen Biologie ist überraschend: Nein. Es gibt Lebewesen, die quasi nicht altern — sie heißen <em>biologisch unsterblich</em>. Die Forschung an ihnen ist eines der spannendsten Felder der Lebenswissenschaften des 21. Jahrhunderts.</p>
 
 <h3>Der Mythos von Tithonus — wenn Unsterblichkeit zur Strafe wird</h3>
-<p>Die Griechen kannten das Problem der Unsterblichkeit lange vor der modernen Biologie. Tithonus, ein trojanischer Prinz von außerordentlicher Schönheit, verzauberte Eos, die Göttin der Morgenröte. Eos bat Zeus, ihren Geliebten unsterblich zu machen — vergaß aber, auch ewige Jugend zu erbitten. Zeus nahm die Bitte wörtlich. Tithonus starb nicht mehr; er alterte aber unaufhaltsam. Schließlich verlor er Schönheit, Stimme, Verstand. Eos sperrte ihn in eine Kammer, in der er bis zum Ende der Welt vor sich hin brabbeln sollte. Spätere Versionen verwandeln ihn in eine Zikade — ein Insekt, das ewig zirpt, aber nichts mehr versteht. Der Mythos enthält eine biologische Pointe: Unsterblichkeit ohne Jugendlichkeit ist eine Strafe, kein Geschenk.</p>
+<p>Die Griechen kannten das Problem der Unsterblichkeit lange vor der modernen Biologie. Tithonus, ein trojanischer Prinz von außerordentlicher Schönheit, verzauberte Eos, die Göttin der Morgenröte. Eos bat Zeus, ihren Geliebten unsterblich zu machen — vergaß aber, auch ewige Jugend zu erbitten. Zeus <span class="idiom" data-nr="64" tabindex="0" role="button">nahm</span> sie <span class="idiom idiom-ende" data-nr="64" tabindex="0" role="button">beim Wort</span>. Tithonus starb nicht mehr; er alterte aber unaufhaltsam. Schließlich verlor er Schönheit, Stimme, Verstand. Eos sperrte ihn in eine Kammer, in der er bis zum Ende der Welt vor sich hin brabbeln sollte. Spätere Versionen verwandeln ihn in eine Zikade — ein Insekt, das ewig zirpt, aber nichts mehr versteht. Der Mythos enthält eine biologische Pointe: Unsterblichkeit ohne Jugendlichkeit ist eine Strafe, kein Geschenk.</p>
 
 <h3>Was bedeutet biologische Unsterblichkeit?</h3>
 <p>Die moderne Biologie spricht von biologischer <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Unsterblichkeit</span>, wenn ein Organismus keine altersbedingte Sterblichkeit aufweist — das heißt, die Wahrscheinlichkeit zu sterben steigt nicht mit dem Alter. Solche Lebewesen können durch Raubtiere, Krankheiten oder Naturkatastrophen sterben, doch sie altern nicht. Im Gegensatz zu Tithonus bleiben sie auf zellulärer Ebene jugendlich. Drei Mechanismen sind dafür entscheidend: ein verlangsamter <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Stoffwechsel</span>, ein robustes Stammzellsystem und stabile DNA-Schutzkappen, die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Telomere</span>. Wo diese drei Faktoren zusammenkommen, kann Altern weitgehend ausgesetzt werden.</p>
 
 <h3>Pinus longaeva — die Langlebige Kiefer</h3>
-<p>Ein Paradebeispiel ist die Langlebige Kiefer (<em>Pinus longaeva</em>) der White Mountains in Kalifornien. Der älteste lebende Baum der Erde, <em>Methuselah</em>, ist 4855 Jahre alt; sein Standort wird vom US Forest Service geheimgehalten. Ein noch älteres Exemplar, <em>Prometheus</em>, wurde 1964 versehentlich von einem Forschungsstudenten gefällt — beim Zählen der Jahresringe fand man heraus, dass er 4862 Jahre alt war. Die Bäume begannen ihr Wachstum, als in der heutigen Türkei die historische Stadt Troja gegründet wurde. Auf zellulärer Ebene zeigen sich kaum Alterungsspuren: die Mutationsrate steigt nicht, das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Gefäßsystem</span> funktioniert wie in jungen Bäumen, die Stammzellen teilen sich extrem langsam. Die Langlebige Kiefer scheint einen evolutionären Trick gefunden zu haben — das langsame Leben.</p>
+<p>Ein Paradebeispiel ist die Langlebige Kiefer (<em>Pinus longaeva</em>) der White Mountains in Kalifornien. Der älteste lebende Baum der Erde, <em>Methuselah</em>, ist 4855 Jahre alt; sein Standort wird vom US Forest Service geheim gehalten. Ein noch älteres Exemplar, <em>Prometheus</em>, wurde 1964 versehentlich von einem Forschungsstudenten gefällt — beim Zählen der Jahresringe fand man heraus, dass er 4862 Jahre alt war. Die Bäume begannen ihr Wachstum, als in der heutigen Türkei die historische Stadt Troja gegründet wurde. Auf zellulärer Ebene zeigen sich kaum Alterungsspuren: die Mutationsrate steigt nicht, das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Gefäßsystem</span> funktioniert wie in jungen Bäumen, die Stammzellen teilen sich extrem langsam. Die Langlebige Kiefer scheint einen evolutionären Trick gefunden zu haben — das langsame Leben.</p>
 
 <h3>Das älteste Tier — eine Venusmuschel namens Ming</h3>
-<p>2006 fingen Forscher der Bangor University an der Küste Islands eine Venusmuschel der Art <em>Arctica islandica</em>. Beim Versuch, das Alter zu bestimmen, töteten sie das Tier — ein Schock, als sich herausstellte, dass die Muschel 507 Jahre alt war. Ming, wie sie nach der chinesischen Ming-Dynastie benannt wurde, hatte 1499 mit ihrem Wachstum begonnen — Kolumbus war schon in der Karibik gelandet, Leonardo da Vinci malte gerade die Mona Lisa, Martin Luther war ein Kind. Auch <em>Arctica islandica</em> altert auf zellulärer Ebene praktisch nicht. Sie könnte theoretisch noch viel älter werden — wenn sie nicht von Forschern, Krabben oder Sturmfluten getötet wird.</p>
+<p>2006 fingen Forscher der Bangor University an der Küste Islands eine Islandmuschel (<em>Arctica islandica</em>). Beim Versuch, das Alter zu bestimmen, töteten sie das Tier — ein Schock, als sich herausstellte, dass die Muschel 507 Jahre alt war. Ming, wie sie nach der chinesischen Ming-Dynastie benannt wurde, hatte 1499 mit ihrem Wachstum begonnen — Kolumbus war schon in der Karibik gelandet, Leonardo da Vinci hatte gerade das Abendmahl vollendet, Martin Luther war ein Jugendlicher. Auch <em>Arctica islandica</em> altert auf zellulärer Ebene praktisch nicht. Sie könnte theoretisch noch viel älter werden — wenn sie nicht von Forschern, Krabben oder Sturmfluten getötet wird.</p>
 
 <h3>Hydra — der unsterbliche Süßwasserpolyp</h3>
 <p>Im Tierreich ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Hydra</span> das spektakulärste Beispiel. Sie ist ein winziger, etwa 15 Millimeter großer Süßwasserpolyp, mit Quallen verwandt. Der Biologe Daniel Martínez beobachtete 1998 eine Hydra über vier Jahre — sie sah am Ende des Experiments so jung aus wie am Anfang. Eine Studie aus Kiel von 2012 (Tomislav Domazet-Lošo) zeigte, dass Hydrae über extrem aktive <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Stammzellen</span> verfügen — etwa 30 Prozent ihrer Körperzellen sind teilungsfähig, gegenüber etwa 0,01 Prozent beim Menschen. Verliert eine Hydra ihren Kopf, wächst er nach. Daher der Name — die mythische Hydra ließ ihre enthaupteten Köpfe wieder wachsen. Theoretisch könnte eine Hydra unter idealen Bedingungen unbegrenzt leben.</p>
 
 <h3>Turritopsis dohrnii — die unsterbliche Qualle</h3>
-<p>Die spektakulärste Form von Unsterblichkeit zeigt die Qualle <em>Turritopsis dohrnii</em>, eine 5 Millimeter kleine Art, die im Mittelmeer und in der Karibik lebt. Sie wurde 1988 vom italienischen Biologen Christian Sommer im Hafen von Rapallo entdeckt und ihre Besonderheit erst 1996 erkannt: Wenn die ausgewachsene Qualle (Meduse) bedroht ist oder altert, kann sie ihren Lebenszyklus zurücksetzen. Sie sinkt zu Boden und verwandelt sich in einen Polypen — sozusagen ein Embryonalstadium. Aus diesem Polypen wachsen dann neue Medusen, die genetisch identisch mit der Ursprungsqualle sind. Theoretisch kann <em>Turritopsis</em> diesen Prozess unendlich oft wiederholen. Stichwortgeber Shin Kubota an der Universität Kyoto hat einzelne Tiere über zehn Verjüngungszyklen beobachtet; in der freien Natur ist die Methode aber riskant — die meisten Tiere werden vorher gefressen.</p>
+<p>Die spektakulärste Form von Unsterblichkeit zeigt die Qualle <em>Turritopsis dohrnii</em>, eine 5 Millimeter kleine Art, die im Mittelmeer und in der Karibik lebt. Sie wurde 1988 vom italienischen Biologen Christian Sommer im Hafen von Rapallo entdeckt und ihre Besonderheit erst 1996 erkannt: Wenn die ausgewachsene Qualle (Meduse) bedroht ist oder altert, kann sie ihren Lebenszyklus zurücksetzen. Sie sinkt zu Boden und verwandelt sich in einen Polypen — sozusagen ein Embryonalstadium. Aus diesem Polypen wachsen dann neue Medusen, die genetisch identisch mit der Ursprungsqualle sind. Theoretisch kann <em>Turritopsis</em> diesen Prozess unendlich oft wiederholen. Der Meeresbiologe Shin Kubota an der Universität Kyoto hat einzelne Tiere über zehn Verjüngungszyklen beobachtet; in der freien Natur ist die Methode aber riskant — die meisten Tiere werden vorher gefressen.</p>
 
 <h3>Hayflick-Limit, Telomere und das menschliche Altern</h3>
 <p>Warum altert der Mensch dann? Der amerikanische Anatom Leonard Hayflick beobachtete 1961 in Philadelphia, dass menschliche Zellen sich in Kultur nur etwa 50-mal teilen, dann gehen sie in Seneszenz — sie altern. Diese Grenze, das Hayflick-Limit, wird durch die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Telomere</span> verursacht — Schutzkappen am Ende der Chromosomen, die sich bei jeder Teilung etwas verkürzen. Sind sie aufgebraucht, kann sich die Zelle nicht mehr teilen. Die Australierin Elizabeth Blackburn entdeckte 1984 das Enzym Telomerase, das Telomere wieder verlängert — sie erhielt 2009 den Nobelpreis dafür. Krebszellen aktivieren Telomerase und werden dadurch unsterblich; gesunde Zellen haben sie weitgehend abgeschaltet. Das ist ein evolutionärer Schutz vor Krebs — aber zugleich der biologische Mechanismus des Alterns.</p>
 
 <h3>Senolytika und die Anti-Aging-Forschung der 2020er</h3>
-<p>Seit den 2010ern erforschen Pharmakologen sogenannte Senolytika — Medikamente, die alte (seneszente) Zellen gezielt töten, ohne junge zu schaden. James Kirkland an der Mayo Clinic veröffentlichte 2015 die ersten Erfolge mit der Kombination Dasatinib plus Quercetin. Mäuse, die das Mittel erhielten, lebten 36 Prozent länger und zeigten weniger altersbedingte Krankheiten. Erste klinische Studien beim Menschen laufen seit 2018; 2025 stellte Unity Biotechnology das erste senolytische Medikament gegen altersbedingte Augenkrankheiten zur Marktzulassung in den USA. David Sinclair an der Harvard Medical School arbeitet parallel an Yamanaka-Faktoren — Genen, die Zellen in einen jüngeren Zustand zurückversetzen. 2026 sind erste klinische Tests gegen Glaukom angelaufen. Die Vision: nicht Unsterblichkeit, sondern <em>Healthspan</em>, das gesunde Lebensalter.</p>
+<p>Seit den 2010ern erforschen Pharmakologen sogenannte Senolytika — Medikamente, die alte (seneszente) Zellen gezielt töten, ohne jungen zu schaden. James Kirkland an der Mayo Clinic veröffentlichte 2015 die ersten Erfolge mit der Kombination Dasatinib plus Quercetin. Mäuse, die das Mittel erhielten, lebten 36 Prozent länger und zeigten weniger altersbedingte Krankheiten. Erste klinische Studien beim Menschen laufen seit 2018; Unity Biotechnology testete ein senolytisches Mittel gegen altersbedingte Augenkrankheiten bis in Phase-2-Studien. David Sinclair an der Harvard Medical School arbeitet parallel an Yamanaka-Faktoren — Genen, die Zellen in einen jüngeren Zustand zurückversetzen. 2026 sind erste klinische Tests gegen Glaukom angelaufen. Die Vision: nicht Unsterblichkeit, sondern <em>Healthspan</em>, das gesunde Lebensalter.</p>
 
 <h3>Bilanz</h3>
-<p>Biologische Unsterblichkeit existiert im Tier- und Pflanzenreich, doch sie folgt strengen Regeln. Sie verlangt verlangsamten Stoffwechsel, robuste Stammzellen und stabile Telomere. Der Mensch hat diese Eigenschaften evolutionär verloren — der Schutz vor Krebs war wichtiger. Die Forschung der 2020er versucht, einzelne Mechanismen wiederherzustellen: Telomerase-Aktivierung, Senolytika, Yamanaka-Faktoren. Eines aber bleibt: Tithonus' Tragödie warnt vor einer naiven Wunschvorstellung. Was wir wollen, ist nicht ewiges Leben mit ewiger Vergreisung, sondern lange Gesundheit. Die Wissenschaft kommt diesem Ziel langsam näher — keiner ahnt heute, wie lange der Mensch in 100 Jahren leben wird. Vielleicht 100, vielleicht 150, vielleicht 200 Jahre. Doch die Pinus longaeva, die seit Trojas Gründung lebt, dürfte uns noch lange überleben.</p></div>
+<p>Biologische Unsterblichkeit existiert im Tier- und Pflanzenreich, doch sie folgt strengen Regeln. Sie verlangt verlangsamten Stoffwechsel, robuste Stammzellen und stabile Telomere. Der Mensch hat diese Eigenschaften evolutionär verloren — der Schutz vor Krebs war wichtiger. Die Forschung der 2020er versucht, einzelne Mechanismen wiederherzustellen: Telomerase-Aktivierung, Senolytika, Yamanaka-Faktoren. Eines aber bleibt: Tithonus' Tragödie warnt vor einer naiven Wunschvorstellung. Was wir wollen, ist nicht ewiges Leben mit ewiger Vergreisung, sondern lange Gesundheit. Die Wissenschaft kommt diesem Ziel langsam näher — wie lange der Mensch in 100 Jahren leben wird, <span class="idiom" data-nr="61" tabindex="0" role="button">steht</span> heute noch <span class="idiom idiom-ende" data-nr="61" tabindex="0" role="button">in den Sternen</span>. Vielleicht 100, vielleicht 150, vielleicht 200 Jahre. Doch die Pinus longaeva, die seit Trojas Gründung lebt, dürfte uns noch lange überleben.</p></div>
     </div>
   </div>
 
@@ -829,7 +858,10 @@ var satzbauData = [
     valid: [['Senolytika', 'töten', 'gezielt', 'alte', 'seneszente', 'Zellen', ',', 'ohne', 'dabei', 'die', 'jungen', 'und', 'gesunden', 'zu', 'schädigen']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "♾️ the immortality", "artikel": "die", "de": "Unsterblichkeit", "plural": "–"}, {"id": 2, "type": "n", "en": "🧬 the stem cell", "artikel": "die", "de": "Stammzelle", "plural": "Stammzellen"}, {"id": 3, "type": "n", "en": "⚗️ the metabolism", "artikel": "der", "de": "Stoffwechsel", "plural": "–"}, {"id": 4, "type": "n", "en": "🔬 the mutation rate", "artikel": "die", "de": "Mutationsrate", "plural": "–"}, {"id": 5, "type": "n", "en": "👴 the senescence", "artikel": "die", "de": "Vergreisung", "plural": "–"}, {"id": 6, "type": "n", "en": "🦠 the polyp (Hydra)", "artikel": "die", "de": "Hydra", "plural": "Hydren"}, {"id": 7, "type": "n", "en": "📏 the telomere", "artikel": "das", "de": "Telomer", "plural": "Telomere"}, {"id": 8, "type": "n", "en": "🧫 the cell division", "artikel": "die", "de": "Zellteilung", "plural": "Zellteilungen"}, {"id": 9, "type": "n", "en": "🌲 the Bristlecone Pine", "artikel": "die", "de": "Langlebige Kiefer", "plural": "Kiefern"}, {"id": 10, "type": "n", "en": "🦑 the jellyfish", "artikel": "die", "de": "Qualle", "plural": "Quallen"}, {"id": 11, "type": "adj", "en": "🤕 battered, weary", "artikel": "", "de": "angeschlagen", "plural": "–"}, {"id": 12, "type": "adj", "en": "♾️ immortal", "artikel": "", "de": "unsterblich", "plural": "–"}, {"id": 13, "type": "v", "en": "👴 to age", "artikel": "", "de": "altern", "plural": "–"}, {"id": 14, "type": "v", "en": "🌱 to regenerate", "artikel": "", "de": "regenerieren", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "♾️ the immortality", "artikel": "die", "de": "Unsterblichkeit", "plural": "–"}, {"id": 2, "type": "n", "en": "🧬 the stem cell", "artikel": "die", "de": "Stammzelle", "plural": "Stammzellen"}, {"id": 3, "type": "n", "en": "⚗️ the metabolism", "artikel": "der", "de": "Stoffwechsel", "plural": "–"}, {"id": 4, "type": "n", "en": "🔬 the mutation rate", "artikel": "die", "de": "Mutationsrate", "plural": "–"}, {"id": 5, "type": "n", "en": "👴 the senescence", "artikel": "die", "de": "Vergreisung", "plural": "–"}, {"id": 6, "type": "n", "en": "🦠 the polyp (Hydra)", "artikel": "die", "de": "Hydra", "plural": "Hydren"}, {"id": 7, "type": "n", "en": "📏 the telomere", "artikel": "das", "de": "Telomer", "plural": "Telomere"}, {"id": 8, "type": "n", "en": "🧫 the cell division", "artikel": "die", "de": "Zellteilung", "plural": "Zellteilungen"}, {"id": 9, "type": "n", "en": "🌲 the Bristlecone Pine", "artikel": "die", "de": "Langlebige Kiefer", "plural": "Kiefern"}, {"id": 10, "type": "n", "en": "🦑 the jellyfish", "artikel": "die", "de": "Qualle", "plural": "Quallen"}, {"id": 11, "type": "adj", "en": "🤕 battered, weary", "artikel": "", "de": "angeschlagen", "plural": "–"}, {"id": 12, "type": "adj", "en": "♾️ immortal", "artikel": "", "de": "unsterblich", "plural": "–"}, {"id": 13, "type": "v", "en": "👴 to age", "artikel": "", "de": "altern", "plural": "–"}, {"id": 14, "type": "v", "en": "🌱 to regenerate", "artikel": "", "de": "regenerieren", "plural": "–"}
+ ,{"id": "rw61", "type": "p", "en": "💬 to be anyone's guess", "de": "in den Sternen stehen", "plural": ""} /*RW*/
+ ,{"id": "rw64", "type": "p", "en": "💬 to take sb. at their word", "de": "beim Wort nehmen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3053RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1779,6 +1811,8 @@ var SP_DATA = [
   ],
   "loesung": "regenerieren"
  }
+ ,{"cue": "💬 to be anyone's guess", "luecke": "", "ok": ["sternen"], "loesung": "in den Sternen stehen (noch völlig unsicher sein (Zukunft))"} /*RW*/
+ ,{"cue": "💬 to take sb. at their word", "luecke": "", "ok": ["nehm|wort", "nimm|wort", "nahm|wort", "genommen|wort"], "loesung": "beim Wort nehmen (verlangen, dass jemand tut, was er gesagt hat)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1952,6 +1986,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 61, "grundform": "in den Sternen stehen", "bedeutung": "noch völlig unsicher sein (Zukunft)", "bild": "Nur ein Sterndeuter könnte es vorhersagen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Ob das Projekt weitergeht, steht noch in den Sternen."}, {"nr": 64, "grundform": "jn. beim Wort nehmen", "bedeutung": "verlangen, dass jemand tut, was er gesagt hat", "bild": "", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Sie haben Hilfe angeboten – ich nehme Sie beim Wort."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

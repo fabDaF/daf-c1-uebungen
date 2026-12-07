@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,7 +647,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Wegener-Manuskript 1912 zur Plattentektonik 1968 — Eine Geschichte der bewegten Erde</div>
       <div class="section-sub">Eine geowissenschaftliche und biographische Hintergrundanalyse zu Alfred Wegener und seiner revolutionären Theorie.</div>
-      <div class="lese-text"><p>Wer auf einen Globus blickt und Afrika und Südamerika nebeneinander sieht, dem fällt etwas auf: Sie passen zusammen wie zwei Puzzle-Teile. Diese Beobachtung machten viele Menschen seit dem 16. Jahrhundert — der niederländische Kartograph Abraham Ortelius bemerkte sie 1596, der deutsche Philosoph Wilhelm von Humboldt 1801. Aber niemand zog daraus systematische Konsequenzen — bis ein deutscher Polarforscher und Meteorologe es im Januar 1912 tat: <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Alfred Wegener</span>.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wer auf einen Globus blickt und Afrika und Südamerika nebeneinander sieht, dem fällt etwas auf: Sie passen zusammen wie zwei Puzzle-Teile. Diese Beobachtung machten viele Menschen seit dem 16. Jahrhundert — der niederländische Kartograph Abraham Ortelius bemerkte sie 1596, der deutsche Naturforscher Alexander von Humboldt 1801. Aber niemand zog daraus systematische Konsequenzen — bis ein deutscher Polarforscher und Meteorologe es im Januar 1912 tat: <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Alfred Wegener</span>.</p>
 
 <h3>Wegener — Polarforscher, Meteorologe, Outsider</h3>
 <p>Alfred Lothar Wegener wurde am 1. November 1880 in Berlin als Sohn eines Theologen geboren. Er studierte Astronomie, promovierte 1905 mit einer astronomischen Arbeit, wechselte dann zur Meteorologie und Polarforschung. Zwischen 1906 und 1908 nahm er an der dänischen Danmark-Expedition in Nordost-Grönland teil. 1909 wurde er Privatdozent an der Universität Marburg. Am 6. Januar 1912 hielt er in der Geologischen Vereinigung Frankfurt einen Vortrag mit dem schlichten Titel <em>Die Heraushebung der Großformen der Erdrinde auf geophysikalischer Grundlage</em>. Darin formulierte er erstmals die Theorie der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Kontinentaldrift</span>: Die Kontinente sind nicht statisch, sondern bewegen sich auf der Erdoberfläche.</p>
@@ -628,7 +657,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>1915 publizierte Wegener sein Hauptwerk <em>Die Entstehung der Kontinente und Ozeane</em>. Die zentrale These: Vor etwa 200 Millionen Jahren existierte ein Superkontinent, den Wegener <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Pangaea</span> nannte (griechisch: <em>pan-gaia</em> = ganze Erde). Im Laufe der Erdgeschichte zerbrach er; die heutigen Kontinente wanderten in ihre aktuellen Positionen. Wegener stützte sich auf vier Argumentlinien. Erstens die geographische Passung — Afrika und Südamerika passen zusammen, wenn man die Kontinentalsockel berücksichtigt. Zweitens die Geologie — Gesteinsformationen in Brasilien und Westafrika sind identisch. Drittens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Paläontologie</span> — Fossilien wie Mesosaurus (kleines Süßwasser-Reptil) sind in Brasilien und Südafrika gefunden, das Reptil hätte den Atlantik nicht überqueren können. Viertens das Klima — ehemalige Tropen-Kohlefelder in Polargebieten, ehemalige Vergletscherung in Indien und Afrika.</p>
 
 <h3>Der lange Widerstand 1915-1968</h3>
-<p>Wegeners Theorie wurde von der Geowissenschaft 50 Jahre lang ablehnt. Der Hauptkritikpunkt: Welcher physikalische Mechanismus könnte Kontinente bewegen? Wegener hatte keine überzeugende Antwort — er spekulierte über Polfluchtkräfte und Gezeitenkräfte, beides unzureichend. Der amerikanische Geologe Bailey Willis spottete 1932: <em>Wegeners Theorie ist eine schöne Utopie, aber kein wissenschaftlicher Beleg.</em> Die deutsche Geowissenschaft blieb skeptisch; die anglo-amerikanische ablehnend. Wegener wurde an deutsche Universitäten nicht berufen — erst 1924 erhielt er eine Professur in Graz, weit weg von den geowissenschaftlichen Zentren. 1930 starb er auf seiner vierten Grönland-Expedition; auf dem Eis verlor sich seine Spur am 1. November — seinem 50. Geburtstag.</p>
+<p>Wegeners Theorie wurde von der Geowissenschaft 50 Jahre lang abgelehnt. Der Hauptkritikpunkt: Welcher physikalische Mechanismus könnte Kontinente bewegen? Wegener <span class="idiom" data-nr="35" tabindex="0" role="button">tappte</span> hier <span class="idiom idiom-ende" data-nr="35" tabindex="0" role="button">im Dunkeln</span> — er spekulierte über Polfluchtkräfte und Gezeitenkräfte, beides unzureichend. Der amerikanische Geologe Bailey Willis spottete 1932: <em>Wegeners Theorie ist eine schöne Utopie, aber kein wissenschaftlicher Beleg.</em> Die deutsche Geowissenschaft blieb skeptisch; die anglo-amerikanische ablehnend. Wegener wurde an deutsche Universitäten nicht berufen — erst 1924 erhielt er eine Professur in Graz, weit weg von den geowissenschaftlichen Zentren. 1930 starb er auf seiner vierten Grönland-Expedition; auf dem Eis verlor sich seine Spur am 1. November — seinem 50. Geburtstag.</p>
 
 <h3>Heezen und Tharp 1953 — die Wende</h3>
 <p>Die Wende kam in den 1950ern, ironischerweise durch militärische Forschung. Im Kalten Krieg interessierte sich die US-Marine für die Topografie der Tiefseeböden — wegen U-Boot-Operationen. Bruce Heezen und die Wissenschaftlerin Marie Tharp am Lamont Geological Observatory der Columbia University werteten ab 1948 Echolot-Daten aus. 1953 entdeckte Tharp eine zentrale Erkenntnis: ein langer Mittelozeanischer Rücken durchzieht den Atlantik von Norwegen bis zur Antarktis. Detaillierte Vermessung zeigte: Es ist ein globales Gebirgssystem, 65 000 km lang, mit zentralem <em>Rift Valley</em> aus aufsteigender Lava. Heezens 1957er Aufsatz war Sensation: An den Mittelozeanischen Rücken entsteht <em>neuer Meeresboden</em>; alte Meeresböden müssen also irgendwo abtauchen. Das löste Wegeners Mechanismus-Problem.</p>
@@ -637,7 +666,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Zwischen 1960 und 1968 entwickelte sich aus einer Reihe von Forschungen — Harry Hess (1962, <em>seafloor spreading</em>), Vine und Matthews (1963, magnetische Streifen), Wilson (1965, Transformstörungen), McKenzie und Parker (1967, Plattenkonzept), Le Pichon (1968, sechs Hauptplatten), Morgan (1968, Pole der Plattenrotation) — die Theorie der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Plattentektonik</span>. Sie integrierte und überflügelte Wegener: Die Erdoberfläche besteht aus etwa einem Dutzend tektonischer Platten, die auf der Asthenosphäre schwimmen und durch Konvektionsströmungen im Erdmantel angetrieben werden. An den Rücken entsteht neue Kruste; an den <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Subduktionszone</span>n taucht alte Kruste ab. Erdbeben, Vulkane, Gebirge — alle erklären sich aus Plattenbewegungen.</p>
 
 <h3>Wegeners späte Anerkennung</h3>
-<p>Erst nach 1970 wurde Wegener als geowissenschaftlicher Pionier anerkannt. Sein Konzept der Kontinentaldrift hatte der Plattentektonik den Weg gewiesen, auch wenn der Mechanismus erst 50 Jahre später gefunden wurde. Das Alfred-Wegener-Institut für Polar- und Meeresforschung in Bremerhaven, gegründet 1980 zum 100. Geburtstag, ist heute Deutschlands führende Polar- und Klimaforschungsinstitution mit 1 200 Mitarbeitern, drei Forschungsschiffen (Polarstern, Sonne, Heincke) und Forschungsstationen auf Spitzbergen, Helgoland, Antarktis. Es trägt seinen Namen — nachträgliche Wiedergutmachung für einen Wissenschaftler, der zu seiner Lebenszeit ignoriert oder verspottet wurde.</p>
+<p>Erst nach 1970 wurde Wegener als geowissenschaftlicher Pionier anerkannt. Sein Konzept der Kontinentaldrift hatte der Plattentektonik den Weg gewiesen, auch wenn der Mechanismus erst 50 Jahre später gefunden wurde. Das Alfred-Wegener-Institut für Polar- und Meeresforschung in Bremerhaven, gegründet 1980 zum 100. Geburtstag, ist heute Deutschlands führende Polar- und Klimaforschungsinstitution mit 1 200 Mitarbeitern, drei Forschungsschiffen (Polarstern, Heincke, Uthörn) und Forschungsstationen auf Spitzbergen, Helgoland, Antarktis. Es trägt seinen Namen — nachträgliche Wiedergutmachung für einen Wissenschaftler, der zu seiner Lebenszeit ignoriert oder verspottet wurde.</p>
 
 <h3>Pangaea und die Tiefenzeit</h3>
 <p>Was war eigentlich Pangaea? Sie umfasste alle heutigen Kontinente, gruppiert um den Äquator: das nördliche <em>Laurasia</em> (Nordamerika, Europa, Asien) und das südliche <em>Gondwana</em> (Südamerika, Afrika, Indien, Antarktika, Australien). Sie entstand vor etwa 335 Millionen Jahren aus der Kollision aller damaligen Kontinente; sie zerbrach vor etwa 175 Millionen Jahren in Laurasia und Gondwana, dann weiter in die heutigen Kontinente. Indien spaltete sich vor 130 Millionen Jahren ab und wanderte nordwärts; vor 50 Millionen Jahren kollidierte es mit Asien — der Himalaya entstand und wächst noch heute jährlich um 5 mm. Australien wanderte vor 95 Millionen Jahren ab und ist heute noch unterwegs nach Norden — mit etwa 7 cm pro Jahr.</p>
@@ -646,7 +675,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Eine Pointe der Plattentektonik: Sie liefert den Rahmen für unser Verständnis des Klimawandels. Wenn Indien Asien rammte und den Himalaya hob, veränderte sich das globale Klima — frischer Stein verbraucht beim Verwittern CO2; die Erde kühlte ab. Diese tiefenzeitliche Perspektive auf Klima ist 2026 wichtig zu kennen: Sie zeigt, dass Klimaveränderung normal ist (über Jahrmillionen), aber die heutige menschengemachte Erwärmung mit 100-mal höherer Geschwindigkeit als jeder bekannte natürliche Wandel verläuft. Das ist eine direkte Folge dessen, was Wegener begonnen hat — die Erde als dynamisches, gekoppeltes System zu verstehen.</p>
 
 <h3>Bilanz</h3>
-<p>Wegeners Geschichte ist eine Geschichte über die Wissenschaft selbst. Eine Theorie kann richtig sein und 50 Jahre lang abgelehnt werden — bis Beweise und Werkzeuge sie bestätigen. Sie kann verspottet werden — bis sie Standard wird. Wegener starb, ohne seine Anerkennung erlebt zu haben. Heute ist er auf jedem deutschen Schulbuch zur Geologie als Vater einer der wichtigsten Theorien der Erdwissenschaft präsent. Wer 2026 eine Karte der Welt sieht, sieht eine Momentaufnahme — die Kontinente bewegen sich noch immer, mit wenigen Zentimetern pro Jahr. In 250 Millionen Jahren wird ein neuer Superkontinent — den Wissenschaftler vorläufig Pangaea Ultima nennen — entstanden sein. Niemand wird ihn sehen. Aber Wegeners Geist wird in seinen Zeichnungen noch da sein.</p></div>
+<p>Wegeners Geschichte ist eine Geschichte über die Wissenschaft selbst. Eine Theorie kann richtig sein und 50 Jahre lang abgelehnt werden — bis Beweise und Werkzeuge sie bestätigen. Sie kann verspottet werden — bis sie <span class="idiom idiom-ende" data-nr="24" tabindex="0" role="button">gang und gäbe</span> ist. Wegener starb, ohne seine Anerkennung erlebt zu haben. Heute ist er in jedem deutschen Schulbuch zur Geologie als Vater einer der wichtigsten Theorien der Erdwissenschaft präsent. Wer 2026 eine Karte der Welt sieht, sieht eine Momentaufnahme — die Kontinente bewegen sich noch immer, mit wenigen Zentimetern pro Jahr. In 250 Millionen Jahren wird ein neuer Superkontinent — den Wissenschaftler vorläufig Pangaea Ultima nennen — entstanden sein. Niemand wird ihn sehen. Aber Wegeners Geist wird in seinen Zeichnungen noch da sein.</p></div>
     </div>
   </div>
 
@@ -826,7 +855,10 @@ var satzbauData = [
     valid: [['die', 'Plattentektonik', 'löste', '1968', 'Wegeners', 'alte', 'Theorie', 'ein', ',', 'die', 'ein', 'halbes', 'Jahrhundert', 'umstritten', 'geblieben', 'war']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌍 Pangaea", "artikel": "–", "de": "Pangaea", "plural": "–"}, {"id": 2, "type": "n", "en": "🌎 the continental drift", "artikel": "die", "de": "Kontinentaldrift", "plural": "–"}, {"id": 3, "type": "n", "en": "🌋 the plate tectonics", "artikel": "die", "de": "Plattentektonik", "plural": "–"}, {"id": 4, "type": "n", "en": "🪨 the lithosphere", "artikel": "die", "de": "Lithosphäre", "plural": "–"}, {"id": 5, "type": "n", "en": "🌊 the mid-ocean ridge", "artikel": "der", "de": "Mittelozeanische Rücken", "plural": "Mittelozeanische Rücken"}, {"id": 6, "type": "n", "en": "⬇️ the subduction zone", "artikel": "die", "de": "Subduktionszone", "plural": "Subduktionszonen"}, {"id": 7, "type": "n", "en": "🦴 the paleontology", "artikel": "die", "de": "Paläontologie", "plural": "–"}, {"id": 8, "type": "n", "en": "🌍 the supercontinent", "artikel": "der", "de": "Superkontinent", "plural": "Superkontinente"}, {"id": 9, "type": "n", "en": "📜 the theory", "artikel": "die", "de": "Theorie", "plural": "Theorien"}, {"id": 10, "type": "n", "en": "🌋 the Earth's crust", "artikel": "die", "de": "Erdkruste", "plural": "–"}, {"id": 11, "type": "adj", "en": "🦴 fossil", "artikel": "", "de": "fossil", "plural": "–"}, {"id": 12, "type": "adj", "en": "⚖️ undisturbed", "artikel": "", "de": "ungestört", "plural": "–"}, {"id": 13, "type": "v", "en": "🔍 to detect", "artikel": "", "de": "nachweisen", "plural": "–"}, {"id": 14, "type": "v", "en": "🌊 to drift", "artikel": "", "de": "driften", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌍 Pangaea", "artikel": "–", "de": "Pangaea", "plural": "–"}, {"id": 2, "type": "n", "en": "🌎 the continental drift", "artikel": "die", "de": "Kontinentaldrift", "plural": "–"}, {"id": 3, "type": "n", "en": "🌋 the plate tectonics", "artikel": "die", "de": "Plattentektonik", "plural": "–"}, {"id": 4, "type": "n", "en": "🪨 the lithosphere", "artikel": "die", "de": "Lithosphäre", "plural": "–"}, {"id": 5, "type": "n", "en": "🌊 the mid-ocean ridge", "artikel": "der", "de": "Mittelozeanische Rücken", "plural": "Mittelozeanische Rücken"}, {"id": 6, "type": "n", "en": "⬇️ the subduction zone", "artikel": "die", "de": "Subduktionszone", "plural": "Subduktionszonen"}, {"id": 7, "type": "n", "en": "🦴 the paleontology", "artikel": "die", "de": "Paläontologie", "plural": "–"}, {"id": 8, "type": "n", "en": "🌍 the supercontinent", "artikel": "der", "de": "Superkontinent", "plural": "Superkontinente"}, {"id": 9, "type": "n", "en": "📜 the theory", "artikel": "die", "de": "Theorie", "plural": "Theorien"}, {"id": 10, "type": "n", "en": "🌋 the Earth's crust", "artikel": "die", "de": "Erdkruste", "plural": "–"}, {"id": 11, "type": "adj", "en": "🦴 fossil", "artikel": "", "de": "fossil", "plural": "–"}, {"id": 12, "type": "adj", "en": "⚖️ undisturbed", "artikel": "", "de": "ungestört", "plural": "–"}, {"id": 13, "type": "v", "en": "🔍 to detect", "artikel": "", "de": "nachweisen", "plural": "–"}, {"id": 14, "type": "v", "en": "🌊 to drift", "artikel": "", "de": "driften", "plural": "–"}
+ ,{"id": "rw24", "type": "p", "en": "💬 common practice", "de": "gang und gäbe", "plural": ""} /*RW*/
+ ,{"id": "rw35", "type": "p", "en": "💬 to be in the dark", "de": "im Dunkeln tappen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3047RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1777,6 +1809,8 @@ var SP_DATA = [
   ],
   "loesung": "driften"
  }
+ ,{"cue": "💬 common practice", "luecke": "", "ok": ["gang|gäbe"], "loesung": "gang und gäbe (üblich, normal sein)"} /*RW*/
+ ,{"cue": "💬 to be in the dark", "luecke": "", "ok": ["tapp|dunkeln", "getappt|dunkeln"], "loesung": "im Dunkeln tappen (etwas nicht wissen, keine Spur haben)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1950,6 +1984,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 24, "grundform": "gang und gäbe sein", "bedeutung": "üblich, normal sein", "bild": "Alte Formel: „gang“ = gängig, „gäbe“ = gern angenommen, ursprünglich von Münzen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Homeoffice ist heute in vielen Firmen gang und gäbe."}, {"nr": 35, "grundform": "im Dunkeln tappen", "bedeutung": "etwas nicht wissen, keine Spur haben", "bild": "Man tastet sich im Dunkeln vorwärts, ohne etwas zu sehen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Polizei tappt noch im Dunkeln."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

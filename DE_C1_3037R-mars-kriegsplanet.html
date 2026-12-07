@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,7 +646,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Carus-Sterne-Essay 1900 zum Perseverance-Rover — Eine Geschichte unserer Mars-Faszination</div>
       <div class="section-sub">Eine astronomie- und kulturhistorische Hintergrundanalyse zu Mars als Mythos, Wissenschaftsgegenstand und Sehnsuchtsort.</div>
-      <div class="lese-text"><p>Wenn man am Abendhimmel den rötlich-gefärbten Lichtpunkt sieht, der sich Tag für Tag durch die Sternbilder bewegt, schaut man auf den Planeten, der die menschliche Vorstellungskraft seit Jahrtausenden dauerhafter bewegt hat als jeder andere — den Mars. Heute, 2026, kreisen sechs aktive Sonden um Mars; zwei Rover (Curiosity und Perseverance) sammeln Daten auf seiner Oberfläche; Elon Musks SpaceX plant die erste menschliche Landung für 2027 (oder, realistisch, später). Doch lange bevor Raketen und Teleskope existierten, war Mars in der menschlichen Kultur mythologische Figur, astrologisches Zeichen, philosophisches Rätsel.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wenn man am Abendhimmel den rötlich gefärbten Lichtpunkt sieht, der sich Tag für Tag durch die Sternbilder bewegt, schaut man auf den Planeten, der die menschliche Vorstellungskraft seit Jahrtausenden dauerhafter bewegt hat als jeder andere — den Mars. Heute, 2026, kreisen sechs aktive Sonden um Mars; zwei Rover (Curiosity und Perseverance) sammeln Daten auf seiner Oberfläche; Elon Musks SpaceX plant zwar eine bemannte Marslandung, hat aber Anfang 2026 angekündigt, sich zunächst auf eine Stadt auf dem Mond zu konzentrieren. Doch lange bevor Raketen und Teleskope existierten, war Mars in der menschlichen Kultur mythologische Figur, astrologisches Zeichen, philosophisches Rätsel.</p>
 
 <h3>Carus Sterne und der C1-Lesetext</h3>
 <p>Der für diese Lektion ausgewählte historische Lesetext stammt von <em>Carus Sterne</em> — dem Pseudonym des deutschen Naturwissenschaftlers Ernst Krause (1839-1903). Krause war Botaniker, Schriftsteller und Volksbildner; sein Hauptwerk <em>Werden und Vergehen</em> (1876) war eine populäre Naturgeschichte aus darwinistischer Sicht. Sein Mars-Aufsatz, geschrieben um 1900, illustriert die Faszination, die der rote Planet im 19. Jahrhundert ausübte. Krauses Sprache ist aus heutiger Sicht hochliterarisch — er nennt Planeten <em>Wandelgestirne</em>, schreibt von <em>Schein</em> und <em>Anziehungskräften</em>, beschreibt die Phantasie der Völker und den Scharfsinn der Astronomen. Diese Sprache hat sich seither verändert, aber die emotionale Anziehung des Mars ist geblieben.</p>
@@ -631,19 +659,19 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Mit der Erfindung des Teleskops 1608 in Holland öffnete sich für Mars eine neue Phase. Galileo Galilei beobachtete den Planeten ab 1610 in Padua mit seinem selbst gebauten Fernrohr; er erkannte die Phasen des Mars (zu- und abnehmender beleuchteter Anteil), die nach kopernikanischem Modell zu erwarten waren. Christiaan Huygens fertigte 1659 die erste Marszeichnung — er erkannte das dunkle Dreieck Syrtis Major, das er für ein <em>Meer</em> hielt. 1666 berechnete Giovanni Cassini die Marsrotation präzise: 24 Stunden 40 Minuten — fast identisch mit dem irdischen Tag. Diese Ähnlichkeit weckte Spekulationen: Wenn Mars einen ähnlichen Tag hat — hat er auch ähnliche Bedingungen, ähnliche Wesen?</p>
 
 <h3>Schiaparelli, Lowell und die Marskanäle</h3>
-<p>1877 publizierte der italienische Astronom Giovanni Schiaparelli von der Sternwarte Brera in Mailand eine detaillierte Karte des Mars mit Linien, die er <em>canali</em> nannte — italienisch für <em>Kanäle</em> oder <em>Rinnen</em>. Im Englischen wurde das mit <em>canals</em> übersetzt — und damit als künstliche Bauten missverstanden. Der amerikanische Astronom Percival Lowell (Bostoner Mäzen, Sternwarte in Flagstaff Arizona seit 1894) baute auf dieser Übersetzung eine berühmte Theorie: Mars sei von einer hochentwickelten Zivilisation bewohnt, die Wasser von den Polen zu trockenen Äquatorzonen leite. Lowells drei Bücher (<em>Mars</em> 1895, <em>Mars and Its Canals</em> 1906, <em>Mars as the Abode of Life</em> 1908) lösten ein Mars-Fieber aus, das im H.G. Wells&apos; <em>Krieg der Welten</em> (1898) und Edgar Rice Burroughs&apos; <em>John Carter</em>-Reihe (ab 1912) literarisch nachklingt. Erst die Spektroskopie der 1920er und Mariner 4 1965 widerlegten Lowells Vision endgültig.</p>
+<p>1877 publizierte der italienische Astronom Giovanni Schiaparelli von der Sternwarte Brera in Mailand eine detaillierte Karte des Mars mit Linien, die er <em>canali</em> nannte — italienisch für <em>Kanäle</em> oder <em>Rinnen</em>. Im Englischen wurde das mit <em>canals</em> übersetzt — und damit als künstliche Bauten missverstanden. Der amerikanische Astronom Percival Lowell (Bostoner Mäzen, Sternwarte in Flagstaff Arizona seit 1894) baute auf dieser Übersetzung eine berühmte Theorie: Mars sei von einer hochentwickelten Zivilisation bewohnt, die Wasser von den Polen zu trockenen Äquatorzonen leite. Lowells drei Bücher (<em>Mars</em> 1895, <em>Mars and Its Canals</em> 1906, <em>Mars as the Abode of Life</em> 1908) lösten ein Mars-Fieber aus, das in H. G. Wells'apos; <em>Krieg der Welten</em> (1898) und Edgar Rice Burroughs&apos; <em>John Carter</em>-Reihe (ab 1912) literarisch nachklingt. Erst die Spektroskopie der 1920er und Mariner 4 1965 widerlegten Lowells Vision endgültig.</p>
 
 <h3>Die <em>Marssonde</em>n-Ära seit 1965</h3>
-<p>Am 14. Juli 1965 erreichte die NASA-Sonde Mariner 4 den Mars und sendete 22 körnige Schwarz-Weiß-Bilder zur Erde. Die Bilder zeigten kraterübersäte, mondähnliche Oberfläche — keine Kanäle, keine Vegetation, keine Marsbewohner. Der Mythos starb in Sekunden. Doch die wissenschaftliche Faszination wuchs. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Marssonde</span>n der Folgejahre lieferten ein detaillierteres Bild: Mariner 9 (1971) erste Orbiter-Mission, fotografierte den globalen Staubsturm und Olympus Mons. Viking 1 und 2 (1976) erste erfolgreiche Lander, suchten nach Leben — Ergebnisse mehrdeutig. Pathfinder (1997) erster Rover (Sojourner). Spirit und Opportunity (ab 2004) — letzterer rollte 14 Jahre lang. Curiosity (ab 2012) entdeckte organische Moleküle. <em>Perseverance</em> (Landung 18. Februar 2021 im Jezero-Krater) sucht aktiv nach fossilem Leben in alten Flussbettsedimenten. Und der erste Helikopter auf einem fremden Planeten, <em>Ingenuity</em>, flog von 2021 bis 2024 in der dünnen Marsatmosphäre.</p>
+<p>Am 14. Juli 1965 erreichte die NASA-Sonde Mariner 4 den Mars und sendete 22 körnige Schwarz-Weiß-Bilder zur Erde. Die Bilder zeigten eine kraterübersäte, mondähnliche Oberfläche — keine Kanäle, keine Vegetation, keine Marsbewohner. Der Mythos starb in Sekunden. Doch die wissenschaftliche Faszination wuchs. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Marssonde</span>n der Folgejahre lieferten ein detaillierteres Bild: Mariner 9 (1971) erste Orbiter-Mission, fotografierte den globalen Staubsturm und Olympus Mons. Viking 1 und 2 (1976) erste erfolgreiche Lander, suchten nach Leben — Ergebnisse mehrdeutig. Pathfinder (1997) erster Rover (Sojourner). Spirit und Opportunity (ab 2004) — letzterer rollte 14 Jahre lang. Curiosity (ab 2012) entdeckte organische Moleküle. <em>Perseverance</em> (Landung 18. Februar 2021 im Jezero-Krater) sucht aktiv nach fossilem Leben in alten Flussbettsedimenten. Und der erste Helikopter auf einem fremden Planeten, <em>Ingenuity</em>, flog von 2021 bis 2024 in der dünnen Marsatmosphäre.</p>
 
 <h3><em>Olympus Mons</em> und die Marsgeologie</h3>
-<p>Die Marsoberfläche hält Rekorde des Sonnensystems. <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Olympus Mons</span> ist der größte Vulkan des Sonnensystems — 22 km hoch, 600 km Durchmesser, ein Schildvulkan mit erloschenem Magma seit etwa 25 Millionen Jahren. Der Valles Marineris ist die größte Schlucht — 4 000 km lang, 200 km breit, 7 km tief; mehr als 10-mal so lang wie der Grand Canyon. Tharsis-Plateau ist eine vulkanisch erhobene Region so groß wie Europa. Die nördliche Hemisphäre ist tiefer als die südliche um durchschnittlich 5 km — möglicherweise das Ergebnis eines gigantischen Einschlags vor 4 Milliarden Jahren. Mars hat zwei Monde — Phobos und Deimos, klein und vermutlich eingefangene Asteroiden.</p>
+<p>Die Marsoberfläche hält Rekorde des Sonnensystems. <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Olympus Mons</span> ist der größte Vulkan des Sonnensystems — 22 km hoch, 600 km Durchmesser, ein Schildvulkan mit erloschenem Magma seit etwa 25 Millionen Jahren. Der Valles Marineris ist die größte Schlucht — 4 000 km lang, 200 km breit, 7 km tief; rund neunmal so lang wie der Grand Canyon. Tharsis-Plateau ist eine vulkanisch erhobene Region so groß wie Europa. Die nördliche Hemisphäre ist tiefer als die südliche um durchschnittlich 5 km — möglicherweise das Ergebnis eines gigantischen Einschlags vor 4 Milliarden Jahren. Mars hat zwei Monde — Phobos und Deimos, klein und vermutlich eingefangene Asteroiden.</p>
 
 <h3>Die Frage des Lebens</h3>
-<p>Die zentrale offene Frage 2026: Gab es einmal Leben auf Mars? Die geologischen Befunde zeigen: Vor 3,5-4 Milliarden Jahren hatte Mars eine dichtere Atmosphäre, flüssiges Wasser an der Oberfläche, möglicherweise einen warmen, feuchten Lebensraum. Dann verlor er sein Magnetfeld — der Sonnenwind blies die Atmosphäre weg. Heute herrschen -60 °C im Mittel, dünne Atmosphäre (1 Prozent der Erde), keine flüssiges Wasser an der Oberfläche. Aber: unter der Oberfläche existieren Eisreservoire; die Sonde InSight maß 2018 seismische Aktivität (<em>Marsbeben</em>); Curiosity entdeckte 2022 schwankende Methankonzentrationen — Methan kann von Mikroorganismen oder geologisch entstehen. Die Probenrückführmission von Perseverance soll 2030er Jahre erste Marsproben zur Erde bringen — sie könnten die Antwort liefern.</p>
+<p>Die zentrale offene Frage 2026: Gab es einmal Leben auf Mars? Die geologischen Befunde zeigen: Vor 3,5-4 Milliarden Jahren hatte Mars eine dichtere Atmosphäre, flüssiges Wasser an der Oberfläche, möglicherweise einen warmen, feuchten Lebensraum. Dann verlor er sein Magnetfeld — der Sonnenwind blies die Atmosphäre weg. Heute herrschen -60 °C im Mittel, dünne Atmosphäre (1 Prozent der Erde), kein flüssiges Wasser an der Oberfläche. Aber: unter der Oberfläche existieren Eisreservoire; die Sonde InSight maß ab 2019 seismische Aktivität (<em>Marsbeben</em>); Curiosity wies 2018 jahreszeitlich schwankende Methankonzentrationen nach — Methan kann von Mikroorganismen oder geologisch entstehen. Anfang 2026 strich die NASA aus Kostengründen die Mission, die die von Perseverance gesammelten Proben in den 2030er-Jahren zur Erde bringen sollte; dabei liegen die Proben bereit — sie könnten die Antwort liefern.</p>
 
 <h3>Die <em>Marskolonisierung</em>-Debatte</h3>
-<p>Eine zweite Frage betrifft die Zukunft. Soll der Mensch den Mars dauerhaft besiedeln? Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Marskolonisierung</span> ist 2026 mehr als ein literarisches Motiv. Konstantin Ziolkowski (1857-1935), russischer Pionier der Raumfahrt, schrieb 1903 in <em>Erkundung des Weltraums mit Reaktionsapparaten</em>, dass die Menschheit über die Erde hinauswachsen müsse, um langfristig zu überleben. Hundertzwanzig Jahre später nimmt Elon Musk dieses Argument auf — sein Plan, Mars im 21. Jahrhundert zu kolonisieren, mobilisiert SpaceX-Investitionen von 50 Milliarden Dollar. Kritiker wie Charles Wohlforth und Amanda Hendrix (<em>Beyond Earth</em> 2016) argumentieren, der Mars sei zu lebensfeindlich — zu viel Strahlung, kein Magnetfeld, kein Sauerstoff, kein wirklich nutzbares Wasser. Sie schlagen vor, stattdessen den Saturnmond Titan zu kolonisieren — er hat dichte Atmosphäre, Methanseen, kohlenwasserstoff-reiche Geologie. Die Debatte ist 2026 offen.</p>
+<p>Eine zweite Frage betrifft die Zukunft. Soll der Mensch den Mars dauerhaft besiedeln? Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Marskolonisierung</span> ist 2026 mehr als ein literarisches Motiv. Konstantin Ziolkowski (1857-1935), russischer Pionier der Raumfahrt, schrieb 1903 in <em>Erkundung des Weltraums mit Reaktionsapparaten</em>, dass die Menschheit über die Erde hinauswachsen müsse, um langfristig zu überleben. Hundertzwanzig Jahre später nimmt Elon Musk dieses Argument auf — er <span class="idiom idiom-ende" data-nr="59" tabindex="0" role="button">hat sich in den Kopf gesetzt</span>, den Mars im 21. Jahrhundert zu kolonisieren, und mobilisiert dafür SpaceX-Investitionen von 50 Milliarden Dollar. Kritiker wie Charles Wohlforth und Amanda Hendrix (<em>Beyond Earth</em> 2016) argumentieren, der Mars sei zu lebensfeindlich — zu viel Strahlung, kein Magnetfeld, kein Sauerstoff, kein wirklich nutzbares Wasser. Sie schlagen vor, stattdessen den Saturnmond Titan zu kolonisieren — er hat dichte Atmosphäre, Methanseen, kohlenwasserstoff-reiche Geologie. Die Debatte ist 2026 offen.</p>
 
 <h3>Bilanz</h3>
 <p>Mars ist 2026 der Planet, der uns am meisten verbindet — über Mythen aus 4 000 Jahren, durch wissenschaftliche Räume, durch literarische Spekulation, durch konkrete Raumfahrt. Wer die Mars-Geschichte verfolgt, sieht eine Spirale menschlicher Aspirationen: vom Kriegsgott zum Naturwissenschaftsgegenstand zum Sehnsuchtsort, vom mythischen Bild zum tatsächlichen Foto. Carus Sternes Aufsatz von 1900, in dem er den Mars als <em>nächsten Nachbarn</em> beschreibt, der die <em>Phantasie der Völker und den Scharfsinn der Astronomen</em> nachhaltig beschäftigt, hat seine Aktualität nicht verloren. Wir starren immer noch hinauf — und wir nähern uns Schritt für Schritt. Was wir auf dem Mars finden werden — Spuren toten Lebens, Spuren noch lebender Mikroorganismen, oder nichts — wird das Selbstverständnis der Menschheit grundlegend verändern.</p></div>
@@ -833,7 +861,9 @@ var satzbauData = [
     valid: [['Eisenoxid', 'verleiht', 'dem', 'Mars', 'seine', 'rötliche', 'Farbe', ',', 'die', 'ihm', 'den', 'Beinamen', 'roter', 'Planet', 'einbrachte']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🔴 the planet of war", "artikel": "der", "de": "Kriegsplanet", "plural": "Kriegsplaneten"}, {"id": 2, "type": "n", "en": "⭐ the celestial body", "artikel": "das", "de": "Wandelgestirn", "plural": "Wandelgestirne"}, {"id": 3, "type": "n", "en": "🧠 the mnemonic", "artikel": "die", "de": "Eselsbrücke", "plural": "Eselsbrücken"}, {"id": 4, "type": "n", "en": "🏛️ the mythology", "artikel": "die", "de": "Mythologie", "plural": "Mythologien"}, {"id": 5, "type": "n", "en": "🚀 the Mars probe", "artikel": "die", "de": "Marssonde", "plural": "Marssonden"}, {"id": 6, "type": "n", "en": "🏔️ Olympus Mons", "artikel": "–", "de": "Olympus Mons", "plural": "–"}, {"id": 7, "type": "n", "en": "🌍 the colonisation of Mars", "artikel": "die", "de": "Marskolonisierung", "plural": "–"}, {"id": 8, "type": "n", "en": "⚔️ the Roman god", "artikel": "der", "de": "Gott", "plural": "Götter"}, {"id": 9, "type": "n", "en": "🪐 the planet", "artikel": "der", "de": "Planet", "plural": "Planeten"}, {"id": 10, "type": "n", "en": "☄️ the meteorite", "artikel": "der", "de": "Meteorit", "plural": "Meteoriten"}, {"id": 11, "type": "adj", "en": "🌫️ gloomy", "artikel": "", "de": "düster", "plural": "–"}, {"id": 12, "type": "adj", "en": "📜 outdated", "artikel": "", "de": "veraltet", "plural": "–"}, {"id": 13, "type": "v", "en": "⚖️ to revere", "artikel": "", "de": "verherrlichen", "plural": "–"}, {"id": 14, "type": "v", "en": "🪐 to orbit", "artikel": "", "de": "umkreisen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🔴 the planet of war", "artikel": "der", "de": "Kriegsplanet", "plural": "Kriegsplaneten"}, {"id": 2, "type": "n", "en": "⭐ the celestial body", "artikel": "das", "de": "Wandelgestirn", "plural": "Wandelgestirne"}, {"id": 3, "type": "n", "en": "🧠 the mnemonic", "artikel": "die", "de": "Eselsbrücke", "plural": "Eselsbrücken"}, {"id": 4, "type": "n", "en": "🏛️ the mythology", "artikel": "die", "de": "Mythologie", "plural": "Mythologien"}, {"id": 5, "type": "n", "en": "🚀 the Mars probe", "artikel": "die", "de": "Marssonde", "plural": "Marssonden"}, {"id": 6, "type": "n", "en": "🏔️ Olympus Mons", "artikel": "–", "de": "Olympus Mons", "plural": "–"}, {"id": 7, "type": "n", "en": "🌍 the colonisation of Mars", "artikel": "die", "de": "Marskolonisierung", "plural": "–"}, {"id": 8, "type": "n", "en": "⚔️ the Roman god", "artikel": "der", "de": "Gott", "plural": "Götter"}, {"id": 9, "type": "n", "en": "🪐 the planet", "artikel": "der", "de": "Planet", "plural": "Planeten"}, {"id": 10, "type": "n", "en": "☄️ the meteorite", "artikel": "der", "de": "Meteorit", "plural": "Meteoriten"}, {"id": 11, "type": "adj", "en": "🌫️ gloomy", "artikel": "", "de": "düster", "plural": "–"}, {"id": 12, "type": "adj", "en": "📜 outdated", "artikel": "", "de": "veraltet", "plural": "–"}, {"id": 13, "type": "v", "en": "⚖️ to revere", "artikel": "", "de": "verherrlichen", "plural": "–"}, {"id": 14, "type": "v", "en": "🪐 to orbit", "artikel": "", "de": "umkreisen", "plural": "–"}
+ ,{"id": "rw59", "type": "p", "en": "💬 to set one's heart on sth.", "de": "sich in den Kopf setzen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3037RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1783,6 +1813,7 @@ var SP_DATA = [
   ],
   "loesung": "umkreisen"
  }
+ ,{"cue": "💬 to set one's heart on sth.", "luecke": "", "ok": ["setz|kopf", "gesetzt|kopf"], "loesung": "sich in den Kopf setzen (etwas unbedingt wollen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1956,6 +1987,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 59, "grundform": "sich etw. in den Kopf setzen", "bedeutung": "etwas unbedingt wollen", "bild": "Ein Ziel sitzt fest im Kopf und geht nicht mehr heraus.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Sie hat sich in den Kopf gesetzt, mit 50 noch Chinesisch zu lernen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

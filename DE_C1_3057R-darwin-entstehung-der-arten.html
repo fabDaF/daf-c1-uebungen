@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -620,28 +648,29 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom unbezahlten Naturforscher zum Erschütterer der Schöpfungsgeschichte</div>
       <div class="section-sub">Eine wissenschaftshistorische Hintergrundanalyse zu Darwin, der Beagle und der Geburt der Evolutionstheorie.</div>
-      <div class="lese-text"><p>Am 24. November 1859 erschien in London ein Buch, das die Welt veränderte. <em>On the Origin of Species by Means of Natural Selection</em> war an einem Donnerstag morgen in einer Auflage von 1.250 Exemplaren bei John Murray, dem Verlag für gehobene wissenschaftliche Literatur, publiziert worden. Bis Abend war die gesamte Auflage in den Buchhandlungen vergriffen. Sein Verfasser, Charles Robert Darwin, war zu diesem Zeitpunkt 50 Jahre alt, krank, von Magenschmerzen geplagt, und lebte zurückgezogen mit seiner Frau Emma in Down House südöstlich von London. Was er in seinem Buch entwickelt hatte, war die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Evolutionstheorie</span> — eine Erklärung der Vielfalt des Lebens, die ohne göttlichen Eingriff auskommt und die seither das Fundament der gesamten Biologie bildet.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Am 24. November 1859 erschien in London ein Buch, das die Welt veränderte. <em>On the Origin of Species by Means of Natural Selection</em> war an einem Donnerstagmorgen in einer Auflage von 1.250 Exemplaren bei John Murray, dem Verlag für gehobene wissenschaftliche Literatur, publiziert worden. Bis Abend war die gesamte Auflage in den Buchhandlungen vergriffen. Sein Verfasser, Charles Robert Darwin, war zu diesem Zeitpunkt 50 Jahre alt, krank, von Magenschmerzen geplagt, und lebte zurückgezogen mit seiner Frau Emma in Down House südöstlich von London. Was er in seinem Buch entwickelt hatte, war die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Evolutionstheorie</span> — eine Erklärung der Vielfalt des Lebens, die ohne göttlichen Eingriff auskommt und die seither das Fundament der gesamten Biologie bildet.</p>
 
 <h3>Der junge Darwin und die HMS Beagle</h3>
-<p>Charles Robert Darwin wurde am 12. Februar 1809 in Shrewsbury, England, geboren — exakt am selben Tag wie Abraham Lincoln. Sein Vater Robert war Arzt, sein Großvater Erasmus Darwin Mediziner, Naturphilosoph und einer der ersten Vordenker einer Evolutionsidee. Charles studierte zunächst Medizin in Edinburgh, brach ab und wechselte zur Theologie nach Cambridge — Naturkunde war damals oft Hobby angehender Pfarrer. 1831, im Alter von 22 Jahren, bot ihm der Botanik-Professor John Stevens Henslow eine Reise an: als unbezahlter Naturforscher und Tischgenosse des Kapitäns Robert FitzRoy auf der HMS Beagle, einem 27-Meter-Vermessungsschiff der Royal Navy. Die Reise sollte zwei Jahre dauern; sie wurde fünf. Vom 27. Dezember 1831 bis zum 2. Oktober 1836 segelte Darwin um die Welt — Brasilien, Argentinien, Patagonien, Feuerland, Chile, Galápagos, Tahiti, Neuseeland, Australien, Mauritius, Kapstadt.</p>
+<p>Charles Robert Darwin wurde am 12. Februar 1809 in Shrewsbury, England, geboren — exakt am selben Tag wie Abraham Lincoln. Sein Vater Robert war Arzt, sein Großvater Erasmus Darwin Mediziner, Naturphilosoph und einer der ersten Vordenker einer Evolutionsidee. Charles studierte zunächst Medizin in Edinburgh, brach ab und wechselte zur Theologie nach Cambridge — Naturkunde war damals oft Hobby angehender Pfarrer. 1831, im Alter von 22 Jahren, bot ihm der Botanik-Professor John Stevens Henslow eine Reise an: als unbezahlter Naturforscher und Tischgenosse des Kapitäns Robert FitzRoy auf der HMS Beagle, einem 27-Meter-Vermessungsschiff der Royal Navy. Die Reise sollte zwei Jahre dauern; sie <span class="idiom" data-nr="68" tabindex="0" role="button">zog sich</span> dann aber auf fast fünf Jahre <span class="idiom idiom-ende" data-nr="68" tabindex="0" role="button">in die Länge</span>. Vom 27. Dezember 1831 bis zum 2. Oktober 1836 segelte Darwin um die Welt — Brasilien, Argentinien, Patagonien, Feuerland, Chile, Galápagos, Tahiti, Neuseeland, Australien, Mauritius, Kapstadt.</p>
 
 <h3>Galápagos und die berühmten Finken</h3>
 <p>Vom 15. September bis 20. Oktober 1835 — also nur fünf Wochen — lag die Beagle bei den Galápagos-Inseln, einem Archipel etwa 1.000 Kilometer vor der ecuadorianischen Küste. Darwin sammelte dort ohne große Systematik Vögel, Pflanzen und einige Riesenschildkröten. Erst nach seiner Rückkehr identifizierte der Londoner Ornithologe John Gould 1837 die mitgebrachten Vögel: 13 verschiedene Finkenarten — heute Darwinfinken genannt —, die alle auf einen gemeinsamen Vorfahren vom südamerikanischen Festland zurückgehen, sich aber durch unterschiedliche Schnabel­formen an verschiedene Nahrungs­quellen angepasst hatten. Manche knackten harte Samen, andere fingen Insekten, wieder andere ernährten sich von Kakteen. Diese <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Anpassung</span> wurde für Darwin der Schlüssel: Wenn 13 Arten aus einer entstanden sind, dann ist Speziation ein realer Prozess.</p>
 
 <h3>Zwanzig schmerzhafte Jahre — 1837 bis 1858</h3>
-<p>Darwin schrieb seine erste theoretische Skizze 1837 in ein Notizbuch, formulierte 1842 einen 35-seitigen Entwurf, 1844 einen 230-seitigen Essay. Doch er publizierte nichts. Er ahnte die religiöse und gesellschaftliche Sprengkraft seiner Theorie und fürchtete den Bruch mit seiner streng anglikanischen Frau Emma. So forschte er privat über Korallenriffe, Rankenfußkrebse und Orchideen — alles Themen, an denen er die Mechanismen der Variation und Selektion vertiefte, ohne sie öffentlich Evolution zu nennen. Seine wachsende Sammlung domestizierter Tauben war eine versteckte Studie zur künstlichen Auslese — als Vorbereitung auf das Argument der natürlichen.</p>
+<p>Darwin schrieb seine erste theoretische Skizze 1837 in ein Notizbuch, formulierte 1842 einen 35-seitigen Entwurf, 1844 einen 230-seitigen Essay. Doch er <span class="idiom" data-nr="5" tabindex="0" role="button">legte</span> die Veröffentlichung <span class="idiom idiom-ende" data-nr="5" tabindex="0" role="button">auf Eis</span>. Er ahnte die religiöse und gesellschaftliche Sprengkraft seiner Theorie und fürchtete den Bruch mit seiner tiefgläubigen Frau Emma. So forschte er privat über Korallenriffe, Rankenfußkrebse und Orchideen — alles Themen, an denen er die Mechanismen der Variation und Selektion vertiefte, ohne sie öffentlich Evolution zu nennen. Seine wachsende Sammlung domestizierter Tauben war eine versteckte Studie zur künstlichen Auslese — als Vorbereitung auf das Argument der natürlichen.</p>
 
 <h3>Alfred Russel Wallace — die simultane Entdeckung</h3>
-<p>Im Juni 1858 erhielt Darwin einen Brief vom Naturforscher Alfred Russel Wallace, der gerade auf der Insel Ternate im malayischen Archipel im Fieberdelirium eine eigene Theorie der natürlichen Auslese formuliert hatte — fast wortgleich mit Darwins. Darwin war erschüttert: zwanzig Jahre Vorsprung schienen verloren. Doch zwei Freunde, der Geologe Charles Lyell und der Botaniker Joseph Hooker, organisierten eine elegante Lösung: am 1. Juli 1858 wurde der <em>Linnean Society</em> in London ein gemeinsamer Beitrag von Darwin und Wallace vorgelesen. Wallace, der noch in Asien war, akzeptierte die Doppelautorschaft anstandslos und nannte Darwin zeitlebens den älteren und besseren Theoretiker. Innerhalb eines Jahres schrieb Darwin sein Hauptwerk fertig — <em>On the Origin of Species</em>, am 24. November 1859 erschienen.</p>
+<p>Im Juni 1858 erhielt Darwin einen Brief vom Naturforscher Alfred Russel Wallace, der gerade auf der Insel Ternate im Malaiischen Archipel im Fieberdelirium eine eigene Theorie der natürlichen Auslese formuliert hatte — fast wortgleich mit Darwins. Darwin war erschüttert: zwanzig Jahre Vorsprung schienen verloren. Doch zwei Freunde, der Geologe Charles Lyell und der Botaniker Joseph Hooker, organisierten eine elegante Lösung: am 1. Juli 1858 wurde der <em>Linnean Society</em> in London ein gemeinsamer Beitrag von Darwin und Wallace vorgelesen. Wallace, der noch in Asien war, akzeptierte die Doppelautorschaft anstandslos und nannte Darwin zeitlebens den älteren und besseren Theoretiker. Innerhalb eines Jahres schrieb Darwin sein Hauptwerk fertig — <em>On the Origin of Species</em>, am 24. November 1859 erschienen.</p>
 
 <h3>Die fünf zentralen Thesen</h3>
 <p>Darwins Theorie ruht auf fünf eng verwobenen Behauptungen: Erstens, alle Lebewesen stammen von gemeinsamen Vorfahren ab — das Argument der gemeinsamen Abstammung. Zweitens, der Stammbaum des Lebens verzweigt sich — neue <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Arten</span> entstehen durch Aufspaltung. Drittens, die Veränderung ist graduell — nicht sprunghaft. Viertens, sie wirkt durch <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">natürliche Auslese</span>: Individuen mit nützlichen Variationen haben höhere Überlebens- und Fortpflanzungschancen, ihre Eigenschaften verbreiten sich. Fünftens, was variiert, sind erbliche Eigenschaften — auch wenn Darwin den Mechanismus der Vererbung noch nicht kannte. Gregor Mendels Experimente mit Erbsen wurden 1866 publiziert, blieben aber bis 1900 unbeachtet — Darwin wusste nichts davon.</p>
 
 <h3>Die Empörung — Wilberforce vs. Huxley</h3>
-<p>Die Reaktion war heftig. Die anglikanische Kirche sah die Schöpfungsgeschichte angegriffen, viele Wissenschaftler — Louis Agassiz in Harvard, Adam Sedgwick in Cambridge — verteidigten den traditionellen Standpunkt. Am 30. Juni 1860 kam es im neuen Oxford Museum zur berühmten Debatte: Bischof Samuel Wilberforce — wegen seiner Eloquenz <em>Soapy Sam</em> genannt — fragte den jungen Biologen Thomas Henry Huxley spöttisch, ob er sich denn väterlicher- oder mütterlicherseits vom Affen herleite. Huxley antwortete, er ziehe einen ehrlichen Affen jedem Bischof vor, der seine Begabung zur Verschleierung der Wahrheit nutze. Die Bemerkung wurde Legende, Huxley wurde als <em>Darwins Bulldogge</em> bekannt. Darwin selbst war an dem Tag krank zu Hause; öffentliche Debatten meidet er ein Leben lang.</p>
+<p>Die Reaktion war heftig. Die anglikanische Kirche sah die Schöpfungsgeschichte angegriffen, viele Wissenschaftler — Louis Agassiz in Harvard, Adam Sedgwick in Cambridge — verteidigten den traditionellen Standpunkt. Am 30. Juni 1860 kam es im neuen Oxford Museum zur berühmten Debatte: Bischof Samuel Wilberforce — wegen seiner Eloquenz <em>Soapy Sam</em> genannt — fragte den jungen Biologen Thomas Henry Huxley spöttisch, ob er sich denn väterlicher- oder mütterlicherseits vom Affen herleite. Huxley antwortete, er ziehe einen ehrlichen Affen jedem Bischof vor, der seine Begabung zur Verschleierung der Wahrheit nutze. Die Bemerkung wurde Legende, Huxley wurde als <em>Darwins Bulldogge</em> bekannt. Darwin selbst war an dem Tag krank zu Hause; öffentliche Debatten mied er ein Leben lang.</p>
 
 <h3>Darwin nach Darwin — die <em>moderne Synthese</em></h3>
-<p>Darwin starb am 19. April 1882 und wurde mit Staatsbegräbnis in der Westminster Abbey beigesetzt — neben Isaac Newton. Im 20. Jahrhundert verband Theodosius Dobzhansky (1937), Ernst Mayr (1942) und George Gaylord Simpson Darwins Theorie mit Mendels Genetik zur sogenannten <em>Modernen Synthese</em>. 1953 entdeckten James Watson und Francis Crick in Cambridge die Doppelhelix der DNA — der materielle Träger der erblichen Variation, von dem Darwin nur ahnen konnte. Heute ist die Evolutionstheorie das verbindende Prinzip der Lebenswissenschaften — von Genetik über Medizin bis zur Verhaltensforschung. Dobzhansky formulierte 1973: <em>Nichts in der Biologie ergibt einen Sinn außer im Lichte der Evolution.</em></p>
+<p>Darwin starb am 19. April 1882 und wurde mit Staatsbegräbnis in der Westminster Abbey beigesetzt — neben Isaac Newton. Im 20. Jahrhundert verbanden Theodosius Dobzhansky (1937), Ernst Mayr (1942) und George Gaylord Simpson (1944) Darwins Theorie mit Mendels Genetik zur sogenannten <em>Modernen Synthese</em>. 1953 entdeckten James Watson und Francis Crick in Cambridge die Doppelhelix der DNA — der materielle Träger der erblichen Variation, von dem Darwin nur ahnen konnte. Heute ist die Evolutionstheorie das verbindende Prinzip der Lebenswissenschaften — von Genetik über Medizin bis zur Verhaltensforschung. Dobzhansky formulierte 1973: <em>Nichts in der Biologie ergibt einen Sinn außer im Lichte der Evolution.</em></p>
 
 <h3>Bilanz</h3>
 <p>Charles Darwin war kein gewaltiger Redner, kein eleganter Stilist, kein politischer Provokateur. Er war ein leidlich gebildeter, krankheitsgeplagter, vorsichtiger Privatgelehrter, der zwanzig Jahre lang Argumente sammelte, weil er die Konsequenzen seiner Idee fürchtete. Doch genau diese Vorsicht verlieh dem Werk seine Kraft. Wer <em>Über die Entstehung der Arten</em> heute liest, findet keine wissenschaftliche Polemik, sondern eine sorgfältige, manchmal umständliche Argumentation, die jeden Einwand vorwegnimmt und entkräftet. Darwins Größe lag im langen Atem, in der Demut vor den Daten und im Mut, das Selbstbild der Menschheit zu erschüttern. <em>Es gibt eine Erhabenheit in dieser Sicht des Lebens</em>, schreibt er im letzten Absatz: <em>aus so einfachen Anfängen entwickelten und entwickeln sich noch immer endlose Formen — die schönsten und wundersamsten.</em></p></div>
@@ -830,7 +859,10 @@ var satzbauData = [
     valid: [['die', 'moderne', 'Synthese', 'vereint', 'Darwins', 'Theorie', 'mit', 'Mendels', 'Genetik', ',', 'wodurch', 'viele', 'alte', 'Widersprüche', 'endlich', 'verschwanden']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌳 the evolutionary theory", "artikel": "die", "de": "Evolutionstheorie", "plural": "Evolutionstheorien"}, {"id": 2, "type": "n", "en": "🎯 the natural selection", "artikel": "die", "de": "natürliche Auslese", "plural": "–"}, {"id": 3, "type": "n", "en": "🦒 the species", "artikel": "die", "de": "Art", "plural": "Arten"}, {"id": 4, "type": "n", "en": "🌿 the adaptation", "artikel": "die", "de": "Anpassung", "plural": "Anpassungen"}, {"id": 5, "type": "n", "en": "🧬 the mutation", "artikel": "die", "de": "Mutation", "plural": "Mutationen"}, {"id": 6, "type": "n", "en": "🌱 the ancestor (form)", "artikel": "die", "de": "Urform", "plural": "Urformen"}, {"id": 7, "type": "n", "en": "🔄 the variation", "artikel": "die", "de": "Variation", "plural": "Variationen"}, {"id": 8, "type": "n", "en": "📖 the preface", "artikel": "das", "de": "Vorwort", "plural": "Vorworte"}, {"id": 9, "type": "n", "en": "🚢 the voyage", "artikel": "die", "de": "Reise", "plural": "Reisen"}, {"id": 10, "type": "n", "en": "🦅 the finch", "artikel": "der", "de": "Fink", "plural": "Finken"}, {"id": 11, "type": "adj", "en": "🌳 evolutionary", "artikel": "", "de": "evolutionär", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌍 inherited", "artikel": "", "de": "erblich", "plural": "–"}, {"id": 13, "type": "v", "en": "🌱 to reproduce", "artikel": "", "de": "sich fortpflanzen", "plural": "–"}, {"id": 14, "type": "v", "en": "🎯 to evolve, develop", "artikel": "", "de": "sich entwickeln", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌳 the evolutionary theory", "artikel": "die", "de": "Evolutionstheorie", "plural": "Evolutionstheorien"}, {"id": 2, "type": "n", "en": "🎯 the natural selection", "artikel": "die", "de": "natürliche Auslese", "plural": "–"}, {"id": 3, "type": "n", "en": "🦒 the species", "artikel": "die", "de": "Art", "plural": "Arten"}, {"id": 4, "type": "n", "en": "🌿 the adaptation", "artikel": "die", "de": "Anpassung", "plural": "Anpassungen"}, {"id": 5, "type": "n", "en": "🧬 the mutation", "artikel": "die", "de": "Mutation", "plural": "Mutationen"}, {"id": 6, "type": "n", "en": "🌱 the ancestor (form)", "artikel": "die", "de": "Urform", "plural": "Urformen"}, {"id": 7, "type": "n", "en": "🔄 the variation", "artikel": "die", "de": "Variation", "plural": "Variationen"}, {"id": 8, "type": "n", "en": "📖 the preface", "artikel": "das", "de": "Vorwort", "plural": "Vorworte"}, {"id": 9, "type": "n", "en": "🚢 the voyage", "artikel": "die", "de": "Reise", "plural": "Reisen"}, {"id": 10, "type": "n", "en": "🦅 the finch", "artikel": "der", "de": "Fink", "plural": "Finken"}, {"id": 11, "type": "adj", "en": "🌳 evolutionary", "artikel": "", "de": "evolutionär", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌍 inherited", "artikel": "", "de": "erblich", "plural": "–"}, {"id": 13, "type": "v", "en": "🌱 to reproduce", "artikel": "", "de": "sich fortpflanzen", "plural": "–"}, {"id": 14, "type": "v", "en": "🎯 to evolve, develop", "artikel": "", "de": "sich entwickeln", "plural": "–"}
+ ,{"id": "rw5", "type": "p", "en": "💬 to put sth. on hold", "de": "auf Eis legen", "plural": ""} /*RW*/
+ ,{"id": "rw68", "type": "p", "en": "💬 to drag on", "de": "sich in die Länge ziehen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3057RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1780,6 +1812,8 @@ var SP_DATA = [
   ],
   "loesung": "sich entwickeln"
  }
+ ,{"cue": "💬 to put sth. on hold", "luecke": "", "ok": ["leg|eis", "gelegt|eis"], "loesung": "auf Eis legen (etwas vorläufig stoppen, verschieben)"} /*RW*/
+ ,{"cue": "💬 to drag on", "luecke": "", "ok": ["länge"], "loesung": "sich in die Länge ziehen (länger dauern als geplant)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1953,6 +1987,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 5, "grundform": "etw. auf Eis legen", "bedeutung": "etwas vorläufig stoppen, verschieben", "bild": "Wie Lebensmittel auf Eis: Es wird aufbewahrt, aber nicht benutzt.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Wegen der Krise wurde das Projekt auf Eis gelegt."}, {"nr": 68, "grundform": "sich in die Länge ziehen", "bedeutung": "länger dauern als geplant", "bild": "Wie ein Gummiband, das immer länger wird.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Sitzung hat sich bis neun Uhr abends in die Länge gezogen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

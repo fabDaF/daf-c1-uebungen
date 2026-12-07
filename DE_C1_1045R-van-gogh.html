@@ -645,6 +645,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,11 +738,12 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Zehn Jahre, achthundert Bilder — Vincent van Gogh und die Erfindung der modernen Malerei</div>
       <div class="section-sub">Eine kunsthistorische Hintergrundanalyse zu einem Maler, der zu Lebzeiten ein einziges Bild verkaufte und postum die Wertskala der Kunstwelt umgekrempelt hat.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Es gibt in der Kunstgeschichte kaum eine Biografie, die so legendär geworden ist wie die von Vincent <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">van Gogh</span> (1853–1890). Sie erzählt von einem Maler, der zu Lebzeiten ein einziges Gemälde verkaufte, der seine Karriere überhaupt erst mit 27 Jahren begann, der nur etwas mehr als zehn Jahre Malerei betrieb — und in dieser Zeit etwa 850 Gemälde und über 1300 Zeichnungen schuf, von denen heute keine fünf in einer Privatsammlung der Welt fehlen sollte. Wer das Werk und das Leben verstehen will, kommt an drei Personen, drei Orten und drei Jahren nicht vorbei.</p>
 
         <h3>Drei Personen — Vincent, Theo, Gauguin</h3>
-        <p>Die wichtigste Person in Vincents Leben war sein Bruder Theo van Gogh, vier Jahre jünger, ein erfolgreicher Pariser Kunsthändler, der den Maler über zehn Jahre lang finanziell trug und seelisch begleitete. Die mehr als 600 erhaltenen Briefe der beiden bilden eines der eindrucksvollsten <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Briefkorpora</span> der Kulturgeschichte — eine zentrale Quelle, ohne die wir Vincents Werk gar nicht verstehen würden. Eine zweite Schlüsselfigur war Paul <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Gauguin</span>, der von Oktober bis Dezember 1888 in Vincents ‚Gelbem Haus‘ in Arles lebte und mit ihm gemeinsam malte. Die Konstellation endete tragisch: nach einem Streit kam es zum berühmten <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Ohrabschneiden</span> am 23. Dezember 1888. Vincent selbst zerschnitt einen Teil seines linken Ohrs und übergab es einer Frau in einem Bordell. Drittens — und das wird oft übersehen — die Schwägerin Johanna van Gogh-Bonger. Theos Witwe verwaltete nach dem Tod beider Brüder den Nachlass und sorgte zwischen 1891 und 1925 systematisch dafür, dass Vincents Werk in die Museen Europas und Amerikas gelangte. Ohne sie hätte sein Ruhm sich vermutlich nie entwickelt.</p>
+        <p>Die wichtigste Person in Vincents Leben war sein Bruder Theo van Gogh, vier Jahre jünger, ein erfolgreicher Pariser Kunsthändler, der den Maler über zehn Jahre lang finanziell trug und seelisch begleitete. Die mehr als 600 erhaltenen Briefe der beiden bilden eines der eindrucksvollsten <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Briefkorpora</span> der Kulturgeschichte — eine zentrale Quelle, ohne die wir Vincents Werk gar nicht verstehen würden. Eine zweite Schlüsselfigur war Paul <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Gauguin</span>, der von Oktober bis Dezember 1888 in Vincents ‚Gelbem Haus‘ in Arles lebte und mit ihm gemeinsam malte. Die Konstellation endete tragisch: nach einem Streit kam es zum berühmten <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Ohrabschneiden</span> am 23. Dezember 1888. Vincent selbst zerschnitt einen Teil seines linken Ohrs und übergab es einer Frau in einem Bordell. Drittens — und das wird oft übersehen — die Schwägerin Johanna van Gogh-Bonger. Theos Witwe <span class="idiom" data-nr="52" tabindex="0" role="button">nahm</span> nach dem Tod beider Brüder den Nachlass <span class="idiom idiom-ende" data-nr="52" tabindex="0" role="button">in die Hand</span> und sorgte zwischen 1891 und 1925 systematisch dafür, dass Vincents Werk in die Museen Europas und Amerikas gelangte. Ohne sie hätte sein Ruhm sich vermutlich nie entwickelt.</p>
 
         <h3>Drei Orte — Nuenen, Arles, Saint-Rémy</h3>
         <p>Vincents Werk lässt sich grob in drei Phasen gliedern, die jeweils einem Ort zuzuordnen sind. Die holländische Phase (vor allem in Nuenen, 1883–1885) ist dunkel, erdfarben, sozial — Hauptwerk: ‚Die Kartoffelesser‘ (1885), das Bild einer Bauernfamilie beim kargen Abendessen, in dem Vincent die Schwere des Landlebens malen wollte. Die Pariser und arlesische Phase (1886–1889) bringt nach dem Kontakt mit den französischen Impressionisten den entscheidenden Durchbruch zu Farbe, Licht und Bewegung. In Arles entstanden in einem Schaffensrausch die berühmten Sonnenblumen, das ‚Schlafzimmer in Arles‘, die ‚Café-Terrasse am Abend‘. Die letzte Phase verbringt Vincent freiwillig in der psychiatrischen Anstalt Saint-Paul-de-Mausole in <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Saint-Rémy</span> (Mai 1889–Mai 1890), wo unter anderem die ‚Sternennacht‘ entsteht — sein wahrscheinlich berühmtestes Bild überhaupt. Auvers-sur-Oise nördlich von Paris ist der Ort der letzten zwei Monate und des Todes.</p>
@@ -1109,6 +1137,7 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to recognize (an artist)",                artikel:"",    de:"anerkennen",            plural:"" },
   { id:13, type:"adj", en:"misunderstood / unrecognized",            artikel:"",    de:"verkannt",              plural:"" },
   { id:14, type:"adj", en:"posthumous",                              artikel:"",    de:"posthum",               plural:"" }
+ ,{"id": "rw52", "type": "p", "en": "💬 to take charge of sth.", "de": "in die Hand nehmen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2419,6 +2448,7 @@ var SP_DATA = [
   ],
   "loesung": "posthum"
  }
+ ,{"cue": "💬 to take charge of sth.", "luecke": "", "ok": ["nehm|hand", "nimm|hand", "nahm|hand", "genommen|hand"], "loesung": "in die Hand nehmen (die Verantwortung für etwas übernehmen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2592,6 +2622,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 52, "grundform": "etw. in die Hand nehmen", "bedeutung": "die Verantwortung für etwas übernehmen", "bild": "Man nimmt die Sache selbst in die Hand, statt zu warten.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Wenn niemand etwas tut, nehme ich die Organisation selbst in die Hand."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

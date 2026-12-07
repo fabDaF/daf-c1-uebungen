@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,16 +646,17 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Henry-Beecher-Bericht 1955 zur Open-Label-Studie 2010 — Eine Geschichte des Placebo-Effekts</div>
       <div class="section-sub">Eine medizinhistorische und kognitionspsychologische Hintergrundanalyse zum Placebo-Effekt und seiner therapeutischen Bedeutung.</div>
-      <div class="lese-text"><p>Die Sache mit dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Placebo</span> ist paradox: Etwas, das chemisch gar nichts tut, hilft trotzdem. Schluckt jemand eine Tablette, die nur Stärke und Lactose enthält, und glaubt, sie sei ein starkes Schmerzmittel — kann er Schmerzlinderung erfahren, die in Bildgebungsverfahren (fMRT) als reale Aktivierung schmerzhemmender Hirnregionen messbar ist. Die moderne Medizin steht 2026 vor einer eindrucksvollen Erkenntnis: Erwartung ist Therapie.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Die Sache mit dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Placebo</span> ist paradox: Etwas, das chemisch gar nichts tut, hilft trotzdem. Schluckt jemand eine Tablette, die nur Stärke und Lactose enthält, und glaubt, sie sei ein starkes Schmerzmittel — kann er Schmerzlinderung erfahren, die in Bildgebungsverfahren (fMRT) als reale Aktivierung schmerzhemmender Hirnregionen messbar ist. Die moderne Medizin steht 2026 vor einer eindrucksvollen Erkenntnis: Erwartung ist Therapie.</p>
 
 <h3>Der Henry-Beecher-Bericht 1955</h3>
-<p>Lange galt der Placebo-Effekt als Randphänomen. Das änderte sich, als der amerikanische Anästhesist Henry Beecher 1955 im <em>Journal of the American Medical Association</em> einen Aufsatz mit dem programmatischen Titel <em>The Powerful Placebo</em> veröffentlichte. Beecher hatte als Militärarzt im Zweiten Weltkrieg beobachtet, dass Soldaten ohne Morphin in Süditalien dieselbe Schmerzlinderung wie mit Morphin zeigten — wenn sie glaubten, eines bekommen zu haben. Er meta-analysierte 26 klinische Studien und kam zum Schluss: Etwa 35 Prozent der Patienten reagieren auf Placebos mit messbarer Besserung. Sein Aufsatz wurde zum Klassiker; er machte den Placebo-Effekt zum Standardproblem der klinischen Forschung.</p>
+<p>Lange galt der Placebo-Effekt als Randphänomen. Das änderte sich, als der amerikanische Anästhesist Henry Beecher 1955 im <em>Journal of the American Medical Association</em> einen Aufsatz mit dem programmatischen Titel <em>The Powerful Placebo</em> veröffentlichte. Beecher hatte als Militärarzt im Zweiten Weltkrieg beobachtet, dass Soldaten ohne Morphin in Süditalien dieselbe Schmerzlinderung wie mit Morphin zeigten — wenn sie glaubten, eines bekommen zu haben. Er wertete 15 klinische Studien aus und kam zum Schluss: Etwa 35 Prozent der Patienten reagieren auf Placebos mit messbarer Besserung. Sein Aufsatz wurde zum Klassiker; er machte den Placebo-Effekt zum Standardproblem der klinischen Forschung.</p>
 
 <h3>Die <em>Doppelblindstudie</em> als methodologische Antwort</h3>
-<p>Beechers Befund hatte eine direkte Konsequenz: Wer einen neuen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Wirkstoff</span> testet, muss ihn gegen ein Placebo vergleichen — und zwar so, dass weder Patient noch Arzt wissen, wer was bekommt. Dieses Studiendesign — die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Doppelblindstudie</span> — ist seit den 1960ern Goldstandard und wurde 1976 in das deutsche Arzneimittelgesetz aufgenommen. Eine Pille gilt nur als wirksam, wenn sie statistisch signifikant besser wirkt als das Placebo. Diese Hürde ist hoch: Etwa 90 Prozent aller pharmazeutischen Kandidaten scheitern in klinischen Studien, weil ihr Effekt nicht über dem Placebo-Effekt liegt — oder weil das Placebo zu gut wirkt.</p>
+<p>Beechers Befund hatte eine direkte Konsequenz: Wer einen neuen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Wirkstoff</span> testet, muss ihn mit einem Placebo vergleichen — und zwar so, dass weder Patient noch Arzt wissen, wer was bekommt. Dieses Studiendesign — die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Doppelblindstudie</span> — ist seit den 1960ern Goldstandard und wurde 1976 in das deutsche Arzneimittelgesetz aufgenommen. Eine Pille gilt nur als wirksam, wenn sie statistisch signifikant besser wirkt als das Placebo. Diese Hürde ist hoch: Etwa 90 Prozent aller pharmazeutischen Kandidaten scheitern in klinischen Studien, weil ihr Effekt nicht über dem Placebo-Effekt liegt — oder weil das Placebo zu gut wirkt.</p>
 
 <h3>Die Mechanismen — Erwartung, Konditionierung, soziale Rituale</h3>
-<p>Was passiert im Körper, wenn ein Placebo wirkt? Drei Mechanismen sind heute identifiziert. Erstens die Erwartung: Wenn jemand glaubt, dass eine Pille hilft, schüttet der Körper Endorphine aus — körpereigene Schmerzmittel. fMRT-Studien (Tor Wager, Universität Colorado, 2004) zeigen, dass die schmerzlindernden Hirnregionen — Periaquäduktales Grau, Rostrale ventrale Medulla — bei Placebo-Schmerzlinderung aktiv werden. Zweitens die Konditionierung: Wer wiederholt erfährt, dass eine bestimmte Pille hilft, reagiert auf das nächste Pillen-Format auch dann, wenn die Substanz fehlt. Drittens das soziale Ritual: Der Arztbesuch, der Beipackzettel, das ärztliche Beratungsgespräch — all das aktiviert Heilungs-Erwartung. Studien zeigen, dass Patienten, die einen empathischen Arzt besuchen, häufiger Placebo-Reaktionen zeigen als Patienten von distanzierten Ärzten (Kaptchuk et al., Harvard 2008).</p>
+<p>Was passiert im Körper, wenn ein Placebo wirkt? Drei Mechanismen sind heute identifiziert. Erstens die Erwartung: Wenn jemand glaubt, dass eine Pille hilft, schüttet der Körper Endorphine aus — körpereigene Schmerzmittel. fMRT-Studien (Tor Wager, University of Michigan, 2004) zeigen, dass die schmerzlindernden Hirnregionen — Periaquäduktales Grau, Rostrale ventrale Medulla — bei Placebo-Schmerzlinderung aktiv werden. Zweitens die Konditionierung: Wer wiederholt erfährt, dass eine bestimmte Pille hilft, reagiert auf das nächste Pillen-Format auch dann, wenn die Substanz fehlt. Drittens das soziale Ritual: Der Arztbesuch, der Beipackzettel, das ärztliche Beratungsgespräch — all das aktiviert Heilungs-Erwartung. Studien zeigen, dass Patienten, die einen empathischen Arzt besuchen, häufiger Placebo-Reaktionen zeigen als Patienten von distanzierten Ärzten (Kaptchuk et al., Harvard 2008).</p>
 
 <h3>Der Pygmalion-Effekt und die Erwartung</h3>
 <p>Die Bedeutung der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Erwartungshaltung</span> wurde nicht nur in der Medizin erforscht. Robert Rosenthal (Harvard) zeigte 1968 in seinem Schulexperiment <em>Pygmalion in the Classroom</em>: Lehrer, denen man falsch sagte, bestimmte Schüler seien hochbegabt, behandelten sie unbewusst anders — die Schüler entwickelten daraufhin tatsächlich höhere IQ-Werte. Der Pygmalion-Effekt wurde zu einem der robustesten Befunde der Sozialpsychologie und ist seither Teil der Lehrerausbildung weltweit. Er zeigt: Erwartung ist Realität-erzeugend, nicht nur in der Medizin, sondern in jedem zwischenmenschlichen Kontext.</p>
@@ -640,13 +668,13 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Eine der spannendsten Entwicklungen der letzten 15 Jahre ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Open-Label-Studie</span>. Lange galt: Damit ein Placebo wirkt, muss der Patient getäuscht werden. Ted Kaptchuk (Harvard Medical School) widerlegte 2010 diese Annahme. In einer Reizdarm-Studie sagte er Patienten ausdrücklich: <em>Sie bekommen ein Placebo. Es enthält keinen Wirkstoff. Aber Studien zeigen, dass Placebos wirken können — durch psychologische und neurobiologische Mechanismen.</em> Die Patienten reagierten — die offene Placebo-Gruppe zeigte signifikant bessere Symptome als die Kontrollgruppe ohne Behandlung. Folgestudien für Migräne, chronische Rückenschmerzen, Chronische Fatigue, ADHS bestätigten den Befund. Das hat ethische Implikationen: Wenn Placebos auch ohne Täuschung wirken, könnten sie als reguläre Therapieoption eingesetzt werden.</p>
 
 <h3>Homöopathie — Placebo als Therapie?</h3>
-<p>Eine kontroverse Anwendung des Placebo-Konzepts ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Homöopathie</span>. Samuel Hahnemann (1755-1843), ein Arzt aus Meißen, formulierte 1796 das <em>Ähnlichkeitsprinzip</em>: <em>Similia similibus curentur</em> — Ähnliches werde durch Ähnliches geheilt. Eine Substanz, die bei Gesunden Symptome auslöst, soll bei Kranken mit ähnlichen Symptomen heilen. Hahnemann führte die <em>Hochpotenzierung</em> ein — die Substanz wird so weit verdünnt, dass kein Molekül mehr nachweisbar ist (D200 oder C30). Wissenschaftlich gilt die spezifische Wirksamkeit der Homöopathie seit der Cochrane-Metaanalyse von Shang et al. (Lancet 2005) als nicht belegt. Aber: Patienten, die Homöopathie nutzen, berichten häufig Besserung — was als Placebo-Effekt erklärbar ist. Die deutsche Debatte (BMG, Lauterbach 2024) drehte sich um die Frage, ob Krankenkassen Homöopathie weiterhin zahlen sollen — ab Januar 2025 entscheiden Krankenkassen darüber individuell.</p>
+<p>Eine kontroverse Anwendung des Placebo-Konzepts ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Homöopathie</span>. Samuel Hahnemann (1755-1843), ein Arzt aus Meißen, formulierte 1796 das <em>Ähnlichkeitsprinzip</em>: <em>Similia similibus curentur</em> — Ähnliches werde durch Ähnliches geheilt. Eine Substanz, die bei Gesunden Symptome auslöst, soll bei Kranken mit ähnlichen Symptomen heilen. Hahnemann führte die <em>Hochpotenzierung</em> ein — die Substanz wird so weit verdünnt, dass kein Molekül mehr nachweisbar ist (D200 oder C30). Wissenschaftlich gilt die spezifische Wirksamkeit der Homöopathie seit der Metaanalyse von Shang et al. (Lancet 2005) als nicht belegt. Aber: Patienten, die Homöopathie nutzen, berichten häufig Besserung — was als Placebo-Effekt erklärbar ist. Die deutsche Debatte (BMG, Lauterbach 2024) drehte sich um die Frage, ob Krankenkassen Homöopathie weiterhin zahlen sollen — Lauterbachs Plan, die Kassenleistung zu streichen, wurde 2024 fallen gelassen; die Kassen entscheiden weiterhin selbst darüber.</p>
 
 <h3>Akupunktur und Schein-Akupunktur</h3>
 <p>Ähnliche Befunde gibt es zur Akupunktur. Studien mit <em>Sham-Akupunktur</em> — Nadeln, die nicht in die Haut eindringen oder an falschen Punkten gesetzt werden — zeigen oft, dass die Schein-Behandlung dieselbe Schmerzlinderung erzeugt wie die echte. Der GERAC-Studie (German Acupuncture Trials, 2002-2007) folgend können deutsche Krankenkassen seit 2007 Akupunktur bei chronischen Rückenschmerzen und Knie-Osteoarthrose zahlen — wobei der Wirkmechanismus offiziell nicht spezifisch akupunkturisch, sondern als <em>Komplextherapie</em> verstanden wird, was ein Synonym für <em>Placebo-Effekt</em> ist.</p>
 
 <h3>Bilanz und ethische Perspektive</h3>
-<p>Der Placebo-Effekt ist 2026 keine Randerscheinung mehr, sondern ein zentrales Phänomen der Medizin. Er erklärt einen Teil der Wirkung jeder Therapie — auch der pharmakologisch <em>echten</em>. Wer Schmerzmittel nimmt und glaubt, dass sie helfen, kombiniert pharmakologische und Erwartungs-Wirkung. Die Frage, ob diese Erkenntnis ausgenutzt werden darf, bleibt ethisch knifflig. Die Open-Label-Forschung weist einen Weg: Patienten können wissentlich Placebos nehmen — und sie wirken trotzdem. Das eröffnet eine moralisch unproblematische Anwendung. Was die Wissenschaft 2026 weiß: Glaube ist nicht <em>nur</em> Einbildung. Glaube ist Neurochemie. Wer einen empathischen Arzt hat, ein Ritual befolgt, eine Pille schluckt, in deren Wirkung er vertraut — der heilt schneller. Diese Einsicht ist alt — sie wurde von der wissenschaftlichen Medizin lange ignoriert. Sie ist heute eine ihrer faszinierendsten Forschungsfelder.</p></div>
+<p>Der Placebo-Effekt ist 2026 keine Randerscheinung mehr, sondern ein zentrales Phänomen der Medizin. Er erklärt einen Teil der Wirkung jeder Therapie — auch der pharmakologisch <em>echten</em>. Wer Schmerzmittel nimmt und glaubt, dass sie helfen, kombiniert pharmakologische und Erwartungs-Wirkung. Die Frage, ob diese Erkenntnis ausgenutzt werden darf, bleibt ethisch knifflig. Die Open-Label-Forschung weist einen Weg: Patienten können wissentlich Placebos nehmen — und sie wirken trotzdem. Das eröffnet eine moralisch unproblematische Anwendung. Was die Wissenschaft 2026 weiß: Glaube ist nicht <em>nur</em> Einbildung. Glaube ist Neurochemie. Wer einen empathischen Arzt hat, ein Ritual befolgt, eine Pille schluckt, auf deren Wirkung er vertraut — der heilt schneller. Diese Einsicht ist alt — in der wissenschaftlichen Medizin <span class="idiom" data-nr="89" tabindex="0" role="button">fiel</span> sie lange <span class="idiom idiom-ende" data-nr="89" tabindex="0" role="button">unter den Tisch</span>. Sie ist heute eines ihrer faszinierendsten Forschungsfelder.</p></div>
     </div>
   </div>
 
@@ -833,7 +861,9 @@ var satzbauData = [
     valid: [['die', 'Schmerzlinderung', 'durch', 'Placebos', 'hängt', 'mit', 'der', 'Endorphin-Freisetzung', 'zusammen', ',', 'wie', 'Forscher', 'inzwischen', 'nachweisen', 'konnten']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "💊 the placebo", "artikel": "das", "de": "Placebo", "plural": "Placebos"}, {"id": 2, "type": "n", "en": "💊 the sham medication", "artikel": "das", "de": "Scheinmedikament", "plural": "Scheinmedikamente"}, {"id": 3, "type": "n", "en": "⚗️ the active ingredient", "artikel": "der", "de": "Wirkstoff", "plural": "Wirkstoffe"}, {"id": 4, "type": "n", "en": "📊 the double-blind study", "artikel": "die", "de": "Doppelblindstudie", "plural": "Doppelblindstudien"}, {"id": 5, "type": "n", "en": "💭 the expectation", "artikel": "die", "de": "Erwartungshaltung", "plural": "Erwartungshaltungen"}, {"id": 6, "type": "n", "en": "⚠️ the side effect", "artikel": "die", "de": "Nebenwirkung", "plural": "Nebenwirkungen"}, {"id": 7, "type": "n", "en": "🌿 the homeopathy", "artikel": "die", "de": "Homöopathie", "plural": "–"}, {"id": 8, "type": "n", "en": "📋 the open-label study", "artikel": "die", "de": "Open-Label-Studie", "plural": "Open-Label-Studien"}, {"id": 9, "type": "n", "en": "💪 the efficacy", "artikel": "die", "de": "Wirksamkeit", "plural": "–"}, {"id": 10, "type": "n", "en": "🤲 the cure", "artikel": "die", "de": "Heilung", "plural": "Heilungen"}, {"id": 11, "type": "adj", "en": "🧪 therapeutic", "artikel": "", "de": "therapeutisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "💭 imaginary / imagined", "artikel": "", "de": "eingebildet", "plural": "–"}, {"id": 13, "type": "v", "en": "💊 to prescribe", "artikel": "", "de": "verschreiben", "plural": "–"}, {"id": 14, "type": "v", "en": "🩹 to alleviate", "artikel": "", "de": "abschwächen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "💊 the placebo", "artikel": "das", "de": "Placebo", "plural": "Placebos"}, {"id": 2, "type": "n", "en": "💊 the sham medication", "artikel": "das", "de": "Scheinmedikament", "plural": "Scheinmedikamente"}, {"id": 3, "type": "n", "en": "⚗️ the active ingredient", "artikel": "der", "de": "Wirkstoff", "plural": "Wirkstoffe"}, {"id": 4, "type": "n", "en": "📊 the double-blind study", "artikel": "die", "de": "Doppelblindstudie", "plural": "Doppelblindstudien"}, {"id": 5, "type": "n", "en": "💭 the expectation", "artikel": "die", "de": "Erwartungshaltung", "plural": "Erwartungshaltungen"}, {"id": 6, "type": "n", "en": "⚠️ the side effect", "artikel": "die", "de": "Nebenwirkung", "plural": "Nebenwirkungen"}, {"id": 7, "type": "n", "en": "🌿 the homeopathy", "artikel": "die", "de": "Homöopathie", "plural": "–"}, {"id": 8, "type": "n", "en": "📋 the open-label study", "artikel": "die", "de": "Open-Label-Studie", "plural": "Open-Label-Studien"}, {"id": 9, "type": "n", "en": "💪 the efficacy", "artikel": "die", "de": "Wirksamkeit", "plural": "–"}, {"id": 10, "type": "n", "en": "🤲 the cure", "artikel": "die", "de": "Heilung", "plural": "Heilungen"}, {"id": 11, "type": "adj", "en": "🧪 therapeutic", "artikel": "", "de": "therapeutisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "💭 imaginary / imagined", "artikel": "", "de": "eingebildet", "plural": "–"}, {"id": 13, "type": "v", "en": "💊 to prescribe", "artikel": "", "de": "verschreiben", "plural": "–"}, {"id": 14, "type": "v", "en": "🩹 to alleviate", "artikel": "", "de": "abschwächen", "plural": "–"}
+ ,{"id": "rw89", "type": "p", "en": "💬 to fall by the wayside", "de": "unter den Tisch fallen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3024SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1783,6 +1813,7 @@ var SP_DATA = [
   ],
   "loesung": "abschwächen"
  }
+ ,{"cue": "💬 to fall by the wayside", "luecke": "", "ok": ["fall|tisch", "fiel|tisch", "gefallen|tisch"], "loesung": "unter den Tisch fallen (vergessen oder nicht beachtet werden)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1956,6 +1987,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 89, "grundform": "unter den Tisch fallen", "bedeutung": "vergessen oder nicht beachtet werden", "bild": "Was unter den Tisch fällt, sieht niemand mehr.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Bei der Planung ist das Budget für Weiterbildung unter den Tisch gefallen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,37 +647,38 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Alpenfaltungs-Geologen zum Klimawandel-Forscher — Eine Geschichte der Alpen</div>
       <div class="section-sub">Eine geologische, kulturelle und klimapolitische Hintergrundanalyse zu Europas wichtigstem Hochgebirge.</div>
-      <div class="lese-text"><p>Die Alpen sind das mächtigste Gebirge Europas. Wer sie zum ersten Mal sieht — vom Tegernsee aus, vom Bodensee aus, von Salzburg aus — versteht, warum sie seit Jahrtausenden Mythen, Reisen, Sehnsucht und Wirtschaft geprägt haben. Sie sind 1 200 km lang, bis zu 260 km breit, ziehen sich durch acht Länder (Frankreich, Monaco, Italien, Schweiz, Liechtenstein, Österreich, Deutschland, Slowenien) und haben mit dem Mont Blanc 4 810 m Höhe ihren Höhepunkt. Doch hinter den Zahlen steckt eine viel reichere Geschichte — geologisch, kulturell, klimatisch.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Die Alpen sind das mächtigste Gebirge Europas. Wer sie zum ersten Mal sieht — vom Tegernsee aus, vom Bodensee aus, von Salzburg aus — versteht, warum sie seit Jahrtausenden Mythen, Reisen, Sehnsucht und Wirtschaft geprägt haben. Sie sind 1 200 km lang, bis zu 260 km breit, ziehen sich durch acht Länder (Frankreich, Monaco, Italien, Schweiz, Liechtenstein, Österreich, Deutschland, Slowenien) und haben mit dem Mont Blanc 4 810 m Höhe ihren Höhepunkt. Doch hinter den Zahlen steckt eine viel reichere Geschichte — geologisch, kulturell, klimatisch.</p>
 
 <h3>Die geologische Genese 50 Millionen Jahre</h3>
 <p>Geologisch entstanden die Alpen durch die Kollision der afrikanischen mit der eurasischen Platte, beginnend vor 100 Millionen Jahren. Ihre charakteristische Form als <em>Faltengebirge</em> entstand in den letzten 50 Millionen Jahren — die afrikanische Platte schob sich nördlich; die ozeanische Tethys (zwischen Afrika und Eurasien) wurde geschlossen; ihre Sedimentschichten wurden zusammengepresst, gefaltet, übereinandergeschoben. Die heutigen Alpen sind nur ein Bruchteil ihrer einst maximalen Höhe — Erosion durch Eis und Wasser hat sie abgetragen. Die Eiszeit-Vergletscherungen der letzten 2,6 Millionen Jahre haben die Täler tief eingegraben (U-Form, charakteristisch für Gletschertäler) und 1 800 Seen geschaffen — vom Bodensee über den Genfersee bis zum Lago Maggiore.</p>
 
 <h3>Hannibals Alpenüberquerung 218 v. Chr.</h3>
-<p>Eine der ersten dokumentierten <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Alpenüberquerung</span>en ist legendär. Im Herbst 218 v. Chr. führte der karthagische Feldherr Hannibal eine Armee von 50 000 Soldaten, 9 000 Reitern und 37 Kriegselefanten über die Alpen — vermutlich über den Col de Clapier (2 477 m) zwischen Frankreich und Italien. Der Marsch dauerte 15 Tage, kostete 20 000 Mann und 24 Elefanten. Die Tat ist eine der größten militärischen Logistik-Leistungen der Antike — sie zeigt, dass die Alpen nicht unüberwindbar waren, aber teuer. Polybios und Livius haben sie überliefert; bis heute streiten Historiker über Hannibals genauen Pass-Weg. 1959 unternahm der britische Politiker John Hoyte mit einem Elefanten namens Jumbo eine wissenschaftliche Nachreise — er bestätigte den Col de Clapier als wahrscheinliche Route.</p>
+<p>Eine der ersten dokumentierten <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Alpenüberquerung</span>en ist legendär. Im Herbst 218 v. Chr. führte der karthagische Feldherr Hannibal eine Armee von 50 000 Soldaten, 9 000 Reitern und 37 Kriegselefanten über die Alpen — vermutlich über den Col de Clapier (2 477 m) zwischen Frankreich und Italien. Der Marsch dauerte 15 Tage, kostete 20 000 Mann und 24 Elefanten. Die Tat ist eine der größten militärischen Logistik-Leistungen der Antike — sie zeigt, dass die Alpen nicht unüberwindbar waren, aber teuer. Polybios und Livius haben sie überliefert; bis heute streiten Historiker über Hannibals genauen Pass-Weg. 1959 unternahm der britische Ingenieur John Hoyte mit einem Elefanten namens Jumbo eine wissenschaftliche Nachreise — er bestätigte den Col de Clapier als wahrscheinliche Route.</p>
 
 <h3>Die Alpenpässe und die mittelalterliche Wirtschaft</h3>
-<p>Im Mittelalter wurden die Alpenpässe zu wirtschaftlich-politischen Schlüsselstellen. Der Brenner (1 374 m) zwischen Innsbruck und Bozen ist der niedrigste der Hauptpässe — schon Goethe nutzte ihn 1786 auf seiner italienischen Reise. Der Großer St. Bernhard (2 469 m) verbindet die Schweiz mit dem Aostatal und beherbergt seit 1050 das berühmte Hospiz mit den St.-Bernhards-Hunden. Der St. Gotthard (2 091 m) wurde 1230 erstmals befahrbar; sein Tunnelbau begann 1872, war 1882 fertig. Die Pässe waren Zollstellen, Räuberbedrohungen, Handelszentren — Salz, Wein, Tuch, Pelze flossen über sie hinweg. Die Habsburger und die Schweizer Eidgenossenschaft verdankten ihren wirtschaftlichen Aufstieg den Alpen-Verkehrsrouten.</p>
+<p>Im Mittelalter wurden die Alpenpässe zu wirtschaftlich-politischen Schlüsselstellen. Der Brenner (1 374 m) zwischen Innsbruck und Bozen ist der niedrigste der Hauptpässe — schon Goethe nutzte ihn 1786 auf seiner italienischen Reise. Der Große St. Bernhard (2 469 m) verbindet die Schweiz mit dem Aostatal und beherbergt seit 1050 das berühmte Hospiz mit den St.-Bernhards-Hunden. Der St. Gotthard (2 091 m) wurde 1230 erstmals befahrbar; sein Tunnelbau begann 1872, war 1882 fertig. Die Pässe waren Zollstellen, Räuberbedrohungen, Handelszentren — Salz, Wein, Tuch, Pelze flossen über sie hinweg. Die Habsburger und die Schweizer Eidgenossenschaft verdankten ihren wirtschaftlichen Aufstieg den Alpen-Verkehrsrouten.</p>
 
 <h3>Mont-Blanc-Erstbesteigung 1786</h3>
-<p>Bis ins 18. Jahrhundert galten die Alpen als gefährlich, ja dämonisch. Erst die Aufklärung änderte das Bild. Am 8. August 1786 erreichten der Genfer Naturforscher Horace-Bénédict de Saussure (durch Auslobung eines Preises) und seine Begleiter Jacques Balmat und Michel-Gabriel Paccard erstmals den Gipfel des Mont Blanc — die Geburtsstunde des Alpinismus. Im 19. Jahrhundert folgten Erstbesteigungen aller großen Alpengipfel — Matterhorn (1865 durch Edward Whymper, mit dem berühmten Absturz beim Abstieg), Eiger-Nordwand (1938), K2 (Karakorum, durch Italiener 1954, aber das ist außer-alpin). Die Alpine-Club-Tradition entstand in London 1857 — der erste Bergsteigerverein der Welt. Die Schweizer Sektion folgte 1863, die deutsche 1869. Heute, 2026, hat der Deutsche Alpenverein über 1,4 Millionen Mitglieder — er ist der mitgliederstärkste Bergsportverband der Welt.</p>
+<p>Bis ins 18. Jahrhundert galten die Alpen als gefährlich, ja dämonisch. Erst die Aufklärung änderte das Bild. Am 8. August 1786 erreichten Jacques Balmat und Michel-Gabriel Paccard, angespornt durch einen Preis, den der Genfer Naturforscher Horace-Bénédict de Saussure ausgelobt hatte, erstmals den Gipfel des Mont Blanc — die Geburtsstunde des Alpinismus. Im 19. und 20. Jahrhundert folgten Erstbesteigungen aller großen Alpengipfel — Matterhorn (1865 durch Edward Whymper, mit dem berühmten Absturz beim Abstieg), Eiger-Nordwand (1938), K2 (Karakorum, durch Italiener 1954, aber das ist außer-alpin). Die Alpine-Club-Tradition entstand in London 1857 — der erste Bergsteigerverein der Welt. Die Schweizer Sektion folgte 1863, die deutsche 1869. Heute, 2026, hat der Deutsche Alpenverein über 1,4 Millionen Mitglieder — er ist der mitgliederstärkste Bergsportverband der Welt.</p>
 
 <h3>Tourismus seit Thomas Cook 1841</h3>
-<p>Thomas Cook organisierte 1841 die erste Pauschalreise — von Leicester nach Loughborough, 11 Meilen, gegen Alkoholmissbrauch. Doch sein Geschäftsmodell wurde 1855 durch Reisen in die Alpen zum globalen Phänomen. Die Schweizer Eisenbahn (Berlin-Wien-Zürich-Luzern) erschloss die Alpen für Massentouristen ab 1870; Grand Hotels in Davos, St. Moritz, Zermatt, Interlaken entstanden. 1882 begann der Wintertourismus — Davos wurde Tuberkulose-Kurort, später Skiort. Heute, 2026, generiert der Alpentourismus einen Jahresumsatz von 90 Milliarden Euro; etwa 470 000 Menschen leben direkt vom Tourismus. Doch der Wandel bringt auch Probleme: Massenskigebiete, Wasserverbrauch für künstlichen Schnee, Verkehr durch Skitourismus.</p>
+<p>Thomas Cook organisierte 1841 die erste Pauschalreise — von Leicester nach Loughborough, 11 Meilen, gegen Alkoholmissbrauch. Doch sein Geschäftsmodell wurde ab 1863 durch Reisen in die Alpen zum globalen Phänomen. Die Schweizer Eisenbahn (Berlin-Wien-Zürich-Luzern) erschloss die Alpen für Massentouristen ab 1870; Grand Hotels in Davos, St. Moritz, Zermatt, Interlaken entstanden. 1882 begann der Wintertourismus — Davos wurde Tuberkulose-Kurort, später Skiort. Heute, 2026, generiert der Alpentourismus einen Jahresumsatz von 90 Milliarden Euro; etwa 470 000 Menschen leben direkt vom Tourismus. Doch der Wandel bringt auch Probleme: Massenskigebiete, Wasserverbrauch für künstlichen Schnee, Verkehr durch Skitourismus.</p>
 
 <h3>Der Klimawandel und die <em>Gletscher</em>-Schmelze</h3>
-<p>Eine der dramatischsten Entwicklungen der letzten 30 Jahre ist die Gletscherschmelze. Seit 1980 haben die Alpen<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Gletscher</span> 50 Prozent ihrer Fläche verloren. Der Aletschgletscher (Schweizer Berner Alpen, der größte Alpengletscher) ist um 1,2 km zurückgegangen. Der Pizolgletscher in der Ostschweiz wurde im September 2019 mit einer Beerdigungsfeier zu Grabe getragen — Schweizer Politiker und Bürger trugen Trauer. Die <em>European Geophysical Union</em> prognostiziert, dass bis 2100 etwa 80 Prozent der Alpengletscher verschwunden sein werden, falls die Erderwärmung 1,5 °C nicht überschreitet — bei 2-3 °C praktisch alle. Die Konsequenzen: Wasserknappheit (Alpen-Wasser versorgt 170 Millionen Menschen via Donau, Po, Rhone, Rhein), Erdrutschgefahr (Permafrost-Auftauen), Skigebiete unter 2 000 m sind langfristig nicht mehr lebensfähig.</p>
+<p>Eine der dramatischsten Entwicklungen der letzten 30 Jahre ist die Gletscherschmelze. Seit 1980 haben die Alpen<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">gletscher</span> 50 Prozent ihrer Fläche verloren. Der Aletschgletscher (Schweizer Berner Alpen, der größte Alpengletscher) ist um 1,2 km zurückgegangen. Der Pizolgletscher in der Ostschweiz wurde im September 2019 mit einer Beerdigungsfeier zu Grabe getragen — Schweizer Politiker und Bürger trugen Trauer. Die European Geosciences Union prognostiziert, dass bis 2100 etwa 80 Prozent der Alpengletscher verschwunden sein werden, falls die Erderwärmung 1,5 °C nicht überschreitet — bei 2-3 °C praktisch alle. Die Konsequenzen: Wasserknappheit (Alpen-Wasser versorgt 170 Millionen Menschen via Donau, Po, Rhone, Rhein), Erdrutschgefahr (Permafrost-Auftauen), Skigebiete unter 2 000 m sind langfristig nicht mehr lebensfähig.</p>
 
 <h3>Die Alpenkonvention 1991</h3>
 <p>Die internationale politische Antwort auf diese Herausforderungen ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Alpenkonvention</span>. Am 7. November 1991 unterzeichneten in Salzburg die acht Alpenstaaten und die EU eine völkerrechtliche Vereinbarung zur nachhaltigen Entwicklung der Alpen. Sie regelt acht Themenbereiche: Bevölkerung & Kultur, Raumplanung, Luft, Boden, Wasser, Natur & Landschaft, Verkehr, Tourismus. Die Konvention ist bemerkenswert, weil sie eines der ersten Beispiele transnationaler Umweltpolitik ist; sie diente als Vorlage für die Karpaten-Konvention (2003) und den UN-Aktionsplan für Berggebiete. Doch die Konvention hat Schwächen: Ihre Umsetzung ist nationalstaatlich, ihre Sanktionsmechanismen schwach. Klimaschutz, der eigentlich Hauptthema sein sollte, ist nur in einem Protokoll von 2006 marginal behandelt.</p>
 
 <h3>Brenner-Basistunnel und der EU-Korridor</h3>
-<p>Eine der gewaltigsten Bauleistungen 2026 ist der Brenner-Basistunnel. Der 64 km lange Tunnel zwischen Innsbruck und Franzensfeste (Italien) wird der längste unterirdische Eisenbahntunnel der Welt sein. Baubeginn 2007, Fertigstellung erwartet 2032 (mit Verzögerungen bekannt). Er ist Teil des Skandinavien-Mittelmeer-Korridors der EU — eine Bahnverbindung von Helsinki bis Palermo. Ziel: 80 Prozent des Brenner-Güterverkehrs (heute Lkw) auf die Schiene zu bringen. Aktuelle Probleme: Tirol leidet unter dem Lkw-Transit; die österreichischen Tiroler Anti-Transit-Initiative kämpft seit 1989 für Transit-Beschränkungen; die EU-Kommission hat sie wiederholt als handelsdiskriminierend eingestuft. Der Brenner-Basistunnel soll diesen Konflikt lösen.</p>
+<p>Eine der gewaltigsten Bauleistungen 2026 ist der Brenner-Basistunnel. Der 64 km lange Tunnel zwischen Innsbruck und Franzensfeste (Italien) wird der längste unterirdische Eisenbahntunnel der Welt sein. Baubeginn 2007, Fertigstellung erwartet 2032 (mit Verzögerungen bekannt). Er ist Teil des Skandinavien-Mittelmeer-Korridors der EU — eine Bahnverbindung von Helsinki bis Palermo. Ziel: 80 Prozent des Brenner-Güterverkehrs (heute Lkw) auf die Schiene zu bringen. Aktuelle Probleme: Der Lkw-Transit ist Tirol <span class="idiom idiom-ende" data-nr="40" tabindex="0" role="button">ein Dorn im Auge</span>; die österreichische Tiroler Anti-Transit-Initiative kämpft seit 1989 für Transit-Beschränkungen; die EU-Kommission hat sie wiederholt als handelsdiskriminierend eingestuft. Der Brenner-Basistunnel soll diesen Konflikt lösen.</p>
 
 <h3>Transhumanz und Alm-Kultur</h3>
-<p>Eine alte Praxis erlebt 2026 eine Renaissance: die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Transhumanz</span>. Saisonale Weidewirtschaft mit Alm-Auftrieb im Frühsommer und Almabtrieb im Herbst ist seit der Bronzezeit in den Alpen praktiziert. Im Dezember 2019 erkannte die UNESCO sie als Kulturerbe an — als gemeinsames Erbe Österreichs, Italiens, Griechenlands. Die Praxis ist nicht nur folkloristisch — sie hat ökologische Funktion: Almweiden entstehen durch jahrhundertelange Beweidung; ohne sie verbuschen die Hochlagen. Die Almabtriebsfeste — die Tiere mit Glockengeschmücktem Kopfschmuck zurück ins Tal geführt — sind heute touristische Spektakel; die Lebensgrundlage der Almwirtschaft jedoch ist gefährdet, da junge Bauern den harten Alm-Sommer scheuen.</p>
+<p>Eine alte Praxis erlebt 2026 eine Renaissance: die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Transhumanz</span>. Saisonale Weidewirtschaft mit Alm-Auftrieb im Frühsommer und Almabtrieb im Herbst wird seit der Bronzezeit in den Alpen praktiziert. Im Dezember 2019 erkannte die UNESCO sie als Kulturerbe an — als gemeinsames Erbe Österreichs, Italiens, Griechenlands. Die Praxis ist nicht nur folkloristisch — sie hat ökologische Funktion: Almweiden entstehen durch jahrhundertelange Beweidung; ohne sie verbuschen die Hochlagen. Die Almabtriebsfeste — die Tiere mit glockengeschmücktem Kopfschmuck zurück ins Tal geführt — sind heute touristische Spektakel; die Lebensgrundlage der Almwirtschaft jedoch ist gefährdet, da junge Bauern den harten Alm-Sommer scheuen.</p>
 
 <h3>Bilanz</h3>
-<p>Die Alpen sind 2026 nicht mehr nur ein Gebirge — sie sind ein politisches, ökologisches, kulturelles Großthema. Sie sind Wasser-Speicher Europas, Klima-Frühwarnsystem, Tourismusziel, Heimat von 14 Millionen Menschen. Wer sie verstehen will, muss Geologie, Klimawissenschaft, Wirtschaftsgeschichte, Verkehrspolitik gleichzeitig denken. Ihre Zukunft hängt nicht nur von der Schweizer Bergpolizei ab, sondern von der Klimapolitik der gesamten Welt. Wer die Alpen liebt — und wer ihnen einmal ins Antlitz geblickt hat, kann es nicht anders — sollte für ihre Zukunft kämpfen. Sie sind nicht zu ersetzen.</p></div>
+<p>Die Alpen sind 2026 nicht mehr nur ein Gebirge — sie sind ein politisches, ökologisches, kulturelles Großthema. Sie sind Wasser-Speicher Europas, Klima-Frühwarnsystem, Tourismusziel, Heimat von 14 Millionen Menschen. Wer sie verstehen will, muss Geologie, Klimawissenschaft, Wirtschaftsgeschichte, Verkehrspolitik gleichzeitig denken. Ihre Zukunft hängt nicht nur von der Schweizer Bergpolizei ab, sondern von der Klimapolitik der gesamten Welt. Wer die Alpen liebt — und wer ihnen einmal ins Antlitz geblickt hat, kann nicht anders — sollte sich für ihre Zukunft <span class="idiom idiom-ende" data-nr="46" tabindex="0" role="button">ins Zeug legen</span>. Sie sind nicht zu ersetzen.</p></div>
     </div>
   </div>
 
@@ -833,7 +862,10 @@ var satzbauData = [
     valid: [['die', 'Transhumanz', 'ist', 'seit', '2019', 'UNESCO-Kulturerbe', ',', 'weil', 'sie', 'eine', 'jahrhundertealte', 'Tradition', 'der', 'Wanderweidewirtschaft', 'bewahrt']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "⛰️ the mountain range", "artikel": "der", "de": "Gebirgszug", "plural": "Gebirgszüge"}, {"id": 2, "type": "n", "en": "🏔️ the massif", "artikel": "das", "de": "Massiv", "plural": "Massive"}, {"id": 3, "type": "n", "en": "🧊 the glacier", "artikel": "der", "de": "Gletscher", "plural": "Gletscher"}, {"id": 4, "type": "n", "en": "💨 the foehn wind", "artikel": "der", "de": "Föhn", "plural": "–"}, {"id": 5, "type": "n", "en": "🥾 the alpine crossing", "artikel": "die", "de": "Alpenüberquerung", "plural": "Alpenüberquerungen"}, {"id": 6, "type": "n", "en": "📜 the Alpine Convention", "artikel": "die", "de": "Alpenkonvention", "plural": "–"}, {"id": 7, "type": "n", "en": "🚂 the Brenner railway", "artikel": "die", "de": "Brennerbahn", "plural": "–"}, {"id": 8, "type": "n", "en": "🐑 the transhumance", "artikel": "die", "de": "Transhumanz", "plural": "–"}, {"id": 9, "type": "n", "en": "🏔️ the summit", "artikel": "der", "de": "Gipfel", "plural": "Gipfel"}, {"id": 10, "type": "n", "en": "🌄 the valley", "artikel": "das", "de": "Tal", "plural": "Täler"}, {"id": 11, "type": "adj", "en": "⛰️ majestic", "artikel": "", "de": "majestätisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "🏔️ alpine", "artikel": "", "de": "alpin", "plural": "–"}, {"id": 13, "type": "v", "en": "⛰️ to extend", "artikel": "", "de": "sich erstrecken", "plural": "–"}, {"id": 14, "type": "v", "en": "🏞️ to recover", "artikel": "", "de": "sich erholen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "⛰️ the mountain range", "artikel": "der", "de": "Gebirgszug", "plural": "Gebirgszüge"}, {"id": 2, "type": "n", "en": "🏔️ the massif", "artikel": "das", "de": "Massiv", "plural": "Massive"}, {"id": 3, "type": "n", "en": "🧊 the glacier", "artikel": "der", "de": "Gletscher", "plural": "Gletscher"}, {"id": 4, "type": "n", "en": "💨 the foehn wind", "artikel": "der", "de": "Föhn", "plural": "–"}, {"id": 5, "type": "n", "en": "🥾 the alpine crossing", "artikel": "die", "de": "Alpenüberquerung", "plural": "Alpenüberquerungen"}, {"id": 6, "type": "n", "en": "📜 the Alpine Convention", "artikel": "die", "de": "Alpenkonvention", "plural": "–"}, {"id": 7, "type": "n", "en": "🚂 the Brenner railway", "artikel": "die", "de": "Brennerbahn", "plural": "–"}, {"id": 8, "type": "n", "en": "🐑 the transhumance", "artikel": "die", "de": "Transhumanz", "plural": "–"}, {"id": 9, "type": "n", "en": "🏔️ the summit", "artikel": "der", "de": "Gipfel", "plural": "Gipfel"}, {"id": 10, "type": "n", "en": "🌄 the valley", "artikel": "das", "de": "Tal", "plural": "Täler"}, {"id": 11, "type": "adj", "en": "⛰️ majestic", "artikel": "", "de": "majestätisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "🏔️ alpine", "artikel": "", "de": "alpin", "plural": "–"}, {"id": 13, "type": "v", "en": "⛰️ to extend", "artikel": "", "de": "sich erstrecken", "plural": "–"}, {"id": 14, "type": "v", "en": "🏞️ to recover", "artikel": "", "de": "sich erholen", "plural": "–"}
+ ,{"id": "rw40", "type": "p", "en": "💬 to be a thorn in sb.'s side", "de": "ein Dorn im Auge sein", "plural": ""} /*RW*/
+ ,{"id": "rw46", "type": "p", "en": "💬 to go all out", "de": "sich ins Zeug legen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3045RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1775,6 +1807,8 @@ var SP_DATA = [
   ],
   "loesung": "sich erholen"
  }
+ ,{"cue": "💬 to be a thorn in sb.'s side", "luecke": "", "ok": ["dorn|auge"], "loesung": "ein Dorn im Auge sein (jemanden sehr stören)"} /*RW*/
+ ,{"cue": "💬 to go all out", "luecke": "", "ok": ["zeug|ins"], "loesung": "sich ins Zeug legen (sich sehr anstrengen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1948,6 +1982,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 40, "grundform": "jm. ein Dorn im Auge sein", "bedeutung": "jemanden sehr stören", "bild": "Ein Dorn im Auge tut ständig weh.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die neue Regelung ist vielen Mitarbeitern ein Dorn im Auge."}, {"nr": 46, "grundform": "sich ins Zeug legen", "bedeutung": "sich sehr anstrengen", "bild": "Wie ein Zugpferd, das sich in sein Geschirr (das „Zeug“) legt.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Das Team hat sich für die Präsentation richtig ins Zeug gelegt."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

@@ -645,6 +645,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,7 +738,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Warum die Zeit beim Warten kriecht und beim Kaffee mit Freunden fliegt</div>
       <div class="section-sub">Eine wissenschaftsjournalistische Hintergrundanalyse zur subjektiven Zeitwahrnehmung — von Bergson bis zur post-pandemischen Zeitverzerrung.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Die Uhren in der Welt funktionieren alle gleich. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Atomuhr</span> in Braunschweig schwingt mit der Genauigkeit von rund 9,2 Milliarden Schwingungen pro Sekunde — und definiert damit, was eine Sekunde für alle übrigen Uhren der Welt zu sein hat. Wer aber einmal in einer Schlange am Berliner Hauptbahnhof gestanden hat, während die nächste S-Bahn als ‚in zwei Minuten‘ angekündigt war, weiß: Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">subjektive Zeit</span> hält sich an keine Atomuhr. Was uns zwei Minuten gefühlt fünfzehn Minuten lang vorkommen lassen kann, ist eines der faszinierendsten Phänomene der Wahrnehmungspsychologie.</p>
 
         <h3>Bergson — Zeit ist nicht messbar, sondern erlebt</h3>
@@ -721,13 +749,13 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Eines der hartnäckigsten Phänomene der Zeitforschung ist die Beobachtung, dass die Jahre mit zunehmendem Alter wie im Flug vergehen. Drei Erklärungen konkurrieren. Die <em>relativistische</em> argumentiert mit Anteilen: Ein Jahr ist für ein Fünfjähriges ein Fünftel seines Lebens, für eine Fünfzigjährige ein Fünfzigstel — proportional also zehnmal weniger. Die <em>kognitive</em> Erklärung verweist darauf, dass das Gehirn die Dauer eines Zeitraums anhand der Anzahl neuer Erinnerungen schätzt: Kinder erleben Tag für Tag etwas zum ersten Mal, ihre Wochen sind voller neuer Eindrücke. Erwachsene leben in Routinen — und Routinen werden vom Gedächtnis nicht einzeln gespeichert. Die <em>aufmerksamkeitsbezogene</em> Erklärung schließlich bezieht sich auf die Gegenwart: Wer eine Tätigkeit aufmerksam und neu ausführt, erlebt sie länger; wer halb-bei-der-Sache ist, erlebt sie kürzer.</p>
 
         <h3>Der Schock-Moment — Zeit dehnt sich</h3>
-        <p>Eine zweite, scheinbar gegenläufige Beobachtung: In Lebensgefahr — bei einem Autounfall, einem Sturz, einem Überfall — empfinden Betroffene oft eine seltsame <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Zeitdehnung</span>, als liefe die Welt in Zeitlupe. Der amerikanische Neurowissenschaftler David Eagleman experimentierte mit dieser Beobachtung und ließ Versuchspersonen aus 30 Metern in Sicherheitsnetze fallen. Er konnte nachweisen: Die <em>Erinnerung</em> an den Sturz ist gedehnt — die <em>tatsächliche Wahrnehmung</em> während des Sturzes nicht. Die Zeitdehnung ist also kein Echtzeit-Phänomen, sondern eine Eigenschaft des Gedächtnisses, das Stresssituationen ungewöhnlich dicht abspeichert. Was sich wie Zeitlupe anfühlt, ist in Wahrheit Zeit-Lüftungsbeziehung im Rückblick.</p>
+        <p>Eine zweite, scheinbar gegenläufige Beobachtung: In Lebensgefahr — bei einem Autounfall, einem Sturz, einem Überfall — empfinden Betroffene oft eine seltsame <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Zeitdehnung</span>, als liefe die Welt in Zeitlupe. Der amerikanische Neurowissenschaftler David Eagleman experimentierte mit dieser Beobachtung und ließ Versuchspersonen aus 30 Metern in Sicherheitsnetze fallen. Er konnte nachweisen: Die <em>Erinnerung</em> an den Sturz ist gedehnt — die <em>tatsächliche Wahrnehmung</em> während des Sturzes nicht. Die Zeitdehnung ist also kein Echtzeit-Phänomen, sondern eine Eigenschaft des Gedächtnisses, das Stresssituationen ungewöhnlich dicht abspeichert. Was sich wie Zeitlupe anfühlt, ist in Wahrheit eine Dehnung im Rückblick.</p>
 
         <h3>Wo im Gehirn ‚wohnt‘ die Zeit?</h3>
         <p>Anders als das Sehen oder das Hören hat die Zeitwahrnehmung im Gehirn keinen einzelnen Sitz. Mehrere Strukturen sind beteiligt — der präfrontale Kortex für längere Zeiträume, das Kleinhirn für millisekunden-genaue Bewegungs-Timings, der Hippocampus für die Verbindung von Zeit und Erinnerung, die Basalganglien für rhythmische Wahrnehmungen. Der Münchner Zeitforscher Marc Wittmann fasst es so zusammen: Es gibt keine ‚innere Uhr‘ — es gibt viele innere Uhren, die je nach Situation eingeschaltet werden. Ein Befund, der erklärt, warum dieselbe Person bei einer Beerdigung, bei einem Konzert und im Wartezimmer einer Notaufnahme nahezu gegensätzliche Zeit-Erfahrungen macht.</p>
 
         <h3>Die Pandemie-Zeitverzerrung</h3>
-        <p>Eine besondere Lehrgeschichte schrieb die COVID-19-Pandemie. Britische und deutsche Studien dokumentierten zwischen 2020 und 2022, dass weit über 80 Prozent der Befragten ihre Zeitwahrnehmung als verzerrt empfanden — die einen erlebten den ersten Lockdown als endlos langen Tunnel, andere als surrealen Zeitsprung. Wer den Lockdown allein verbrachte, neigte stärker zur Streckung; wer mit Kindern zu Hause war, eher zur Beschleunigung. Die Erklärung passt zu den Bergsonschen und Eaglemanschen Befunden: Wer wenige neue Erfahrungen macht, dessen Erinnerung an den Zeitraum schrumpft. Wer in besonderer Aufgabenüberlastung steckt, dem gerinnt die Gegenwart auf eine zähe Art ‚jetzt‘.</p>
+        <p>Eine besondere Lehrgeschichte schrieb die COVID-19-Pandemie. Britische und deutsche Studien dokumentierten zwischen 2020 und 2022, dass weit über 80 Prozent der Befragten ihre Zeitwahrnehmung als verzerrt empfanden — die einen erlebten den ersten Lockdown als endlos langen Tunnel, andere als surrealen Zeitsprung. Wer den Lockdown allein verbrachte, neigte stärker zur Streckung; wer mit Kindern zu Hause war, eher zur Beschleunigung. Die Erklärung passt zu den Bergsonschen und Eaglemanschen Befunden: Wer wenige neue Erfahrungen macht, dessen Erinnerung an den Zeitraum schrumpft. Wer dagegen <span class="idiom idiom-ende" data-nr="7" tabindex="0" role="button">alle Hände voll zu tun hat</span>, dem gerinnt die Gegenwart zu einem zähen ‚Jetzt‘.</p>
 
         <h3>Bilanz: Die wertvollste Maßnahme gegen das schnelle Vergehen der Zeit</h3>
         <p>Aus all dem lässt sich eine praktische Schlussfolgerung ziehen, die sich erstaunlich oft in der Forschung durchsetzt. Wer das Gefühl hat, das Leben rase davon, hat meist zu wenige neue Erfahrungen pro Zeiteinheit. Reisen — auch kleine —, das Lernen einer neuen Tätigkeit, das Aufsuchen ungewohnter Orte und Menschen, das aufmerksame Befassen mit dem, was wirklich vor einem liegt, all das verdichtet die Erinnerung und verlangsamt die rückblickende Zeitwahrnehmung. Bergson würde es mit einem Satz fassen, der über hundert Jahre alt ist und doch in einer KI-getriebenen Routinekultur des Jahres 2026 wieder neu zu denken gibt: <em>Zeit ist Erfindung — oder sie ist nichts.</em></p>
@@ -1109,6 +1137,7 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to slow down",                            artikel:"",    de:"verlangsamen",          plural:"" },
   { id:13, type:"adj", en:"subjective",                              artikel:"",    de:"subjektiv",             plural:"" },
   { id:14, type:"adj", en:"distorted (perception)",                  artikel:"",    de:"verzerrt",              plural:"" }
+ ,{"id": "rw7", "type": "p", "en": "💬 to have one's hands full", "de": "alle Hände voll zu tun haben", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2418,6 +2447,7 @@ var SP_DATA = [
   ],
   "loesung": "verzerrt"
  }
+ ,{"cue": "💬 to have one's hands full", "luecke": "", "ok": ["hände|voll"], "loesung": "alle Hände voll zu tun haben (sehr viel Arbeit haben)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2591,6 +2621,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 7, "grundform": "alle Hände voll zu tun haben", "bedeutung": "sehr viel Arbeit haben", "bild": "Beide Hände sind schon voll – mehr geht nicht.", "register_text": "💬 Im Gespräch – Besprechung, Kollegen, lockere Mail", "hinweis": "", "beispiel": "Vor Weihnachten haben wir im Lager alle Hände voll zu tun."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,13 +647,14 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Bern-Patentamt zum GPS-Satellit — Eine Geschichte der Relativitätstheorie</div>
       <div class="section-sub">Eine physik- und wissenschaftshistorische Hintergrundanalyse zu Einsteins Theorien und ihrem berühmten Paradoxon.</div>
-      <div class="lese-text"><p>Albert Einstein veröffentlichte 1905 fünf Aufsätze, die die Physik revolutionierten. Er war damals 26 Jahre alt, hatte keine Universitätsstelle, sondern arbeitete als technischer Experte dritter Klasse am Schweizer <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Patentamt</span> in Bern, zuständig für die Prüfung von Patentanträgen für elektrische Schaltungen und Synchronisationsmechanismen. Die Aufsätze entstanden in seiner Freizeit. Einer von ihnen — <em>Zur Elektrodynamik bewegter Körper</em>, eingereicht im Juni 1905 in den <em>Annalen der Physik</em> — formulierte die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Relativitätstheorie</span>. Das Jahr 1905 wird seither als <em>Annus Mirabilis</em> der Physik bezeichnet — Einsteins <em>Wunderjahr</em>.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Albert Einstein veröffentlichte 1905 fünf Aufsätze, die die Physik revolutionierten. Er war damals 26 Jahre alt, hatte keine Universitätsstelle, sondern arbeitete als technischer Experte dritter Klasse am Schweizer <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Patentamt</span> in Bern, zuständig für die Prüfung von Patentanträgen für elektrische Schaltungen und Synchronisationsmechanismen. Die Aufsätze entstanden in seiner Freizeit. Einer von ihnen — <em>Zur Elektrodynamik bewegter Körper</em>, eingereicht im Juni 1905 in den <em>Annalen der Physik</em> — formulierte die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Relativitätstheorie</span>. Das Jahr 1905 wird seither als <em>Annus Mirabilis</em> der Physik bezeichnet — Einsteins <em>Wunderjahr</em>.</p>
 
 <h3>Die Genese eines Genies</h3>
-<p>Einstein wurde am 14. März 1879 in Ulm geboren — einer schwäbischen Stadt am rechten Donau-Ufer, in der ein Schild noch heute auf das Geburtshaus hinweist (das Original wurde 1944 zerstört). Seine Eltern Hermann (Elektrotechniker) und Pauline (geborene Koch) waren säkular-jüdisch. Die Familie zog 1880 nach München, 1894 nach Italien — der Vater hatte mit seiner Elektrofirma Konkurs gemacht. Einstein selbst brach die Schule in München ab, holte 1896 das Schweizer Abitur (Matura) nach und studierte am Eidgenössischen Polytechnikum in Zürich (heute ETH) Mathematik und Physik. Sein Studium war mittelmäßig — er besuchte selten Vorlesungen, lernte aus Büchern, schloss 1900 mit einem Lehrer-Diplom ab. Danach: zwei Jahre Arbeitslosigkeit. Erst Marcel Grossmann, ein Studienfreund, vermittelte ihm 1902 die Stelle in Bern.</p>
+<p>Einstein wurde am 14. März 1879 in Ulm geboren — einer schwäbischen Stadt am linken Donau-Ufer, in der ein Schild noch heute auf das Geburtshaus hinweist (das Original wurde 1944 zerstört). Seine Eltern Hermann (Elektrotechniker) und Pauline (geborene Koch) waren säkular-jüdisch. Die Familie zog 1880 nach München, 1894 nach Italien — der Vater hatte mit seiner Elektrofirma Konkurs gemacht. Einstein selbst brach die Schule in München ab, holte 1896 das Schweizer Abitur (Matura) nach und studierte am Eidgenössischen Polytechnikum in Zürich (heute ETH) Mathematik und Physik. Sein Studium war mittelmäßig — er besuchte selten Vorlesungen, lernte aus Büchern, schloss 1900 mit einem Lehrer-Diplom ab. Danach: zwei Jahre Arbeitslosigkeit. Erst Marcel Grossmann, ein Studienfreund, <span class="idiom" data-nr="92" tabindex="0" role="button">half</span> ihm 1902 <span class="idiom idiom-ende" data-nr="92" tabindex="0" role="button">aus der Patsche</span>: Er vermittelte ihm eine Stelle am Patentamt in Bern.</p>
 
 <h3>Das <em>Annus Mirabilis</em> 1905</h3>
-<p>In Bern lebte Einstein bescheiden mit Frau Mileva Marić (Mathematikerin aus Serbien) und Sohn Hans Albert. Aus dem ruhigen, vorhersagbaren Patentamt-Alltag heraus schrieb er die fünf Aufsätze, die das 20. Jahrhundert prägen sollten: erstens die Erklärung des photoelektrischen Effekts (Quanten-Hypothese, später Nobelpreis-Grundlage), zweitens die Brownsche Bewegung (Beweis der Atomtheorie), drittens die Spezielle Relativitätstheorie, viertens das Energie-Masse-Äquivalent <em>E = mc²</em>, fünftens die Doktorarbeit über molekulare Dimensionen. Diese Dichte an wissenschaftlichen Durchbrüchen ist beispiellos — vergleichbar nur mit Newton im <em>annus mirabilis</em> 1666 in Cambridge.</p>
+<p>In Bern lebte Einstein bescheiden mit Frau Mileva Marić (Mathematikerin aus Serbien) und Sohn Hans Albert. Aus dem ruhigen, vorhersagbaren Patentamt-Alltag heraus schrieb er die fünf Aufsätze, die das 20. Jahrhundert prägen sollten: erstens die Erklärung des photoelektrischen Effekts (Quanten-Hypothese, später Nobelpreis-Grundlage), zweitens die Brownsche Bewegung (Beweis der Atomtheorie), drittens die Spezielle Relativitätstheorie, viertens das Energie-Masse-Äquivalent <em>E = mc²</em>, fünftens die Doktorarbeit über molekulare Dimensionen. Diese Dichte an wissenschaftlichen Durchbrüchen ist beispiellos — vergleichbar nur mit Newton im <em>annus mirabilis</em> 1666 in seinem Heimatort Woolsthorpe.</p>
 
 <h3>Die Spezielle Relativitätstheorie</h3>
 <p>Die Spezielle Relativitätstheorie ruht auf zwei Postulaten. Erstens: Die Naturgesetze sind in allen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Inertialsystem</span>en gleich. Zweitens: Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Lichtgeschwindigkeit</span> im Vakuum ist konstant — unabhängig vom Bezugssystem. Aus diesen beiden Postulaten folgen drei kontraintuitive Konsequenzen. Erstens die Zeitdilatation: Bewegte Uhren gehen langsamer als ruhende. Zweitens die Längenkontraktion: Bewegte Stäbe sind kürzer als ruhende. Drittens die Energie-Masse-Äquivalenz: <em>E = mc²</em> — Energie und Masse sind zwei Seiten derselben Medaille. Letztere wird in Atomwaffen, Kernreaktoren und der Sonne genutzt. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Zeitdilatation</span> ist Grundlage des berühmten Zwillingsparadoxons.</p>
@@ -634,16 +663,16 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Einstein selbst formulierte das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Zwillingsparadoxon</span> 1911 in einem Vortrag in Zürich. Zwei eineiige Zwillinge starten gleichaltrig. Einer bleibt auf der Erde; der andere reist mit 90 Prozent Lichtgeschwindigkeit zu einem 25 Lichtjahre entfernten Stern und zurück. Aus Sicht der Erde dauert die Reise rund 56 Jahre; aus Sicht des reisenden Zwillings (mit Zeitdilatation) nur 24 Jahre. Wenn er zurückkehrt, ist er 24 Jahre älter geworden, sein Zwilling auf der Erde 56. Das Paradoxon: Beide Zwillinge sehen das jeweils andere Bezugssystem als bewegt — wer altert nun mehr? Auflösung: Der reisende Zwilling beschleunigt am Ziel, um umzukehren; diese Beschleunigung bricht die Symmetrie. Das Paradoxon ist nur scheinbar.</p>
 
 <h3>Die Allgemeine Relativitätstheorie 1915</h3>
-<p>Zehn Jahre nach der Speziellen veröffentlichte Einstein die Allgemeine Relativitätstheorie — am 25. November 1915 vor der Preußischen Akademie der Wissenschaften in Berlin. Sie behandelt Gravitation als geometrisches Phänomen: Massen krümmen Raum und Zeit; Bewegung in diesem gekrümmten Raum erscheint als Anziehung. Eine Vorhersage: Licht eines Sterns am Sonnenrand wird durch die Sonne abgelenkt. Arthur Eddington bewies dies bei der Sonnenfinsternis am 29. Mai 1919 vor Brasilien und Príncipe — die Schlagzeile <em>Lights All Askew in the Heavens</em> in der <em>New York Times</em> machte Einstein über Nacht zur globalen Berühmtheit.</p>
+<p>Zehn Jahre nach der Speziellen veröffentlichte Einstein die Allgemeine Relativitätstheorie — am 25. November 1915 vor der Preußischen Akademie der Wissenschaften in Berlin. Sie behandelt Gravitation als geometrisches Phänomen: Massen krümmen Raum und Zeit; Bewegung in diesem gekrümmten Raum erscheint als Anziehung. Eine Vorhersage: Licht eines Sterns am Sonnenrand wird durch die Sonne abgelenkt. Expeditionen unter Arthur Eddington bewiesen dies bei der Sonnenfinsternis am 29. Mai 1919 in Brasilien und auf Príncipe — die Schlagzeile <em>Lights All Askew in the Heavens</em> in der <em>New York Times</em> machte Einstein über Nacht zur globalen Berühmtheit.</p>
 
 <h3>Hafele-Keating und der Praxistest 1971</h3>
-<p>Einsteins Theorie blieb für sechs Jahrzehnte mathematische Spekulation. Erst 1971 unternahmen die amerikanischen Physiker Joseph Hafele und Richard Keating den ersten direkten Test der Zeitdilatation im Alltag. Sie buchten Tickets für vier Caesium-<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Atomuhr</span>en in der ersten Klasse von Linienflugzeugen, die zwei Mal um die Erde flogen — einmal nach Osten, einmal nach Westen. Bei der Rückkehr verglichen sie die geflogenen Uhren mit baugleichen Uhren am Boden des US Naval Observatory. Die Ergebnisse stimmten mit Einsteins Vorhersagen auf 10 Prozent genau überein — die geflogenen Uhren waren tatsächlich nachgegangen. Heute, 2026, gibt es tausende solcher Tests; alle bestätigten die Theorie.</p>
+<p>Einsteins Theorie blieb für sechs Jahrzehnte mathematische Spekulation. Erst 1971 unternahmen die amerikanischen Physiker Joseph Hafele und Richard Keating den ersten direkten Test der Zeitdilatation im Alltag. Sie buchten Tickets für vier Caesium-<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Atomuhr</span>en in der ersten Klasse von Linienflugzeugen, die zwei Mal um die Erde flogen — einmal nach Osten, einmal nach Westen. Bei der Rückkehr verglichen sie die geflogenen Uhren mit baugleichen Uhren am Boden des US Naval Observatory. Die Ergebnisse stimmten mit Einsteins Vorhersagen auf 10 Prozent genau überein — die geflogenen Uhren waren tatsächlich nachgegangen. Heute, 2026, gibt es tausende solcher Tests; sie bestätigen die Theorie <span class="idiom idiom-ende" data-nr="100" tabindex="0" role="button">durch die Bank</span>.</p>
 
 <h3>GPS — Relativität im Alltag</h3>
 <p>Die schönste Bestätigung von Einsteins Theorie ist 2026 in jedem Smartphone. Das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">GPS</span> (Global Positioning System) verwendet 30 Satelliten in 20 200 km Höhe, jeder mit vier Caesium-Atomuhren. Damit das System auf 5 m genau funktioniert, muss die Zeit synchronisiert sein auf 30 Nanosekunden genau. Doch zwei relativistische Effekte greifen ein. Erstens die Spezielle Relativitätstheorie: Die Satelliten bewegen sich mit 14 000 km/h gegenüber der Erde — ihre Uhren gehen 7 Mikrosekunden pro Tag langsamer. Zweitens die Allgemeine Relativitätstheorie: Die Satelliten sind in geringerer Gravitation — ihre Uhren gehen 45 Mikrosekunden pro Tag schneller. Netto: 38 Mikrosekunden pro Tag schneller. Würde GPS diese Korrektur nicht einrechnen, würde der Positionsfehler pro Tag 11 km betragen. Einstein berechnete diese Effekte 1916 — heute hängt jeder Lieferdienst, jede Notrettung, jede Online-Karte davon ab.</p>
 
 <h3>LIGO und die Gravitationswellen 2015</h3>
-<p>Eine letzte spektakuläre Bestätigung kam 100 Jahre nach der Allgemeinen Relativitätstheorie. Am 14. September 2015 — genau ein Jahrhundert nach Einsteins Vorlesungen — registrierten die LIGO-Detektoren in Hanford, Washington, und Livingston, Louisiana, das erste direkte Signal von Gravitationswellen — Verzerrungen in Raum-Zeit, die Einstein 1916 vorhergesagt hatte. Die Quelle: zwei verschmelzende schwarze Löcher, 1,3 Milliarden Lichtjahre entfernt. Die Entdeckung wurde mit dem Physik-Nobelpreis 2017 ausgezeichnet. Seit 2017 detektiert LIGO und Virgo (Italien) regelmäßig solche Wellen — 2026 sind es weit über 100 dokumentierte Ereignisse. Die Astrophysik hat dadurch ein neues <em>Sinnesorgan</em> bekommen — das Universum lässt sich nicht mehr nur sehen, sondern auch <em>fühlen</em>.</p>
+<p>Eine letzte spektakuläre Bestätigung kam 100 Jahre nach der Allgemeinen Relativitätstheorie. Am 14. September 2015 — genau ein Jahrhundert nach Einsteins Vorlesungen — registrierten die LIGO-Detektoren in Hanford, Washington, und Livingston, Louisiana, das erste direkte Signal von Gravitationswellen — Verzerrungen in Raum-Zeit, die Einstein 1916 vorhergesagt hatte. Die Quelle: zwei verschmelzende schwarze Löcher, 1,3 Milliarden Lichtjahre entfernt. Die Entdeckung wurde mit dem Physik-Nobelpreis 2017 ausgezeichnet. Seit 2017 detektieren LIGO und Virgo (Italien) regelmäßig solche Wellen — 2026 sind es weit über 100 dokumentierte Ereignisse. Die Astrophysik hat dadurch ein neues <em>Sinnesorgan</em> bekommen — das Universum lässt sich nicht mehr nur sehen, sondern auch <em>fühlen</em>.</p>
 
 <h3>Bilanz</h3>
 <p>Albert Einsteins Werk verändert das Bild des Universums in einer Weise, die mit Newton und Galilei vergleichbar ist. Aus dem statischen, absoluten Raum-Zeit-Kontinuum von Newton wurde ein dynamisches, gekrümmtes, vom Beobachter abhängiges Gewebe. Die Konsequenzen sind technologisch (GPS, Atomwaffen, Solarzellen), aber auch philosophisch — Einsteins Theorie zwingt uns, Zeit nicht als universelle Konstante, sondern als perspektivische Größe zu sehen. Das Zwillingsparadoxon ist mehr als physikalisches Gedankenspiel — es ist eine Einladung, die alltägliche Annahme einer absoluten Zeit aufzugeben. Wer einmal verstanden hat, dass Zeit relativ ist, sieht die Welt anders. Und genau das macht Wissenschaft groß: nicht nur Erklärungen zu liefern, sondern Wahrnehmungen zu verändern.</p></div>
@@ -832,7 +861,10 @@ var satzbauData = [
     valid: [['der', 'reisende', 'Zwilling', 'kehrt', 'jünger', 'zur', 'Erde', 'zurück', ',', 'während', 'sein', 'Bruder', 'deutlich', 'stärker', 'gealtert', 'ist']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "⏰ the relativity theory", "artikel": "die", "de": "Relativitätstheorie", "plural": "Relativitätstheorien"}, {"id": 2, "type": "n", "en": "⏳ the time dilation", "artikel": "die", "de": "Zeitdilatation", "plural": "–"}, {"id": 3, "type": "n", "en": "💡 the speed of light", "artikel": "die", "de": "Lichtgeschwindigkeit", "plural": "–"}, {"id": 4, "type": "n", "en": "🚀 the inertial frame", "artikel": "das", "de": "Inertialsystem", "plural": "Inertialsysteme"}, {"id": 5, "type": "n", "en": "👯 the twin paradox", "artikel": "das", "de": "Zwillingsparadoxon", "plural": "Zwillingsparadoxa"}, {"id": 6, "type": "n", "en": "📜 the patent office", "artikel": "das", "de": "Patentamt", "plural": "Patentämter"}, {"id": 7, "type": "n", "en": "⚛️ the atomic clock", "artikel": "die", "de": "Atomuhr", "plural": "Atomuhren"}, {"id": 8, "type": "n", "en": "🛰️ the GPS", "artikel": "das", "de": "GPS", "plural": "–"}, {"id": 9, "type": "n", "en": "🌌 the universe", "artikel": "das", "de": "Universum", "plural": "Universen"}, {"id": 10, "type": "n", "en": "👁️ the observer", "artikel": "der", "de": "Betrachter", "plural": "Betrachter"}, {"id": 11, "type": "adj", "en": "🌟 admirable", "artikel": "", "de": "bewundernswert", "plural": "–"}, {"id": 12, "type": "adj", "en": "⚖️ relative", "artikel": "", "de": "relativ", "plural": "–"}, {"id": 13, "type": "v", "en": "🚀 to accelerate", "artikel": "", "de": "beschleunigen", "plural": "–"}, {"id": 14, "type": "v", "en": "👁️ to perceive", "artikel": "", "de": "wahrnehmen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "⏰ the relativity theory", "artikel": "die", "de": "Relativitätstheorie", "plural": "Relativitätstheorien"}, {"id": 2, "type": "n", "en": "⏳ the time dilation", "artikel": "die", "de": "Zeitdilatation", "plural": "–"}, {"id": 3, "type": "n", "en": "💡 the speed of light", "artikel": "die", "de": "Lichtgeschwindigkeit", "plural": "–"}, {"id": 4, "type": "n", "en": "🚀 the inertial frame", "artikel": "das", "de": "Inertialsystem", "plural": "Inertialsysteme"}, {"id": 5, "type": "n", "en": "👯 the twin paradox", "artikel": "das", "de": "Zwillingsparadoxon", "plural": "Zwillingsparadoxa"}, {"id": 6, "type": "n", "en": "📜 the patent office", "artikel": "das", "de": "Patentamt", "plural": "Patentämter"}, {"id": 7, "type": "n", "en": "⚛️ the atomic clock", "artikel": "die", "de": "Atomuhr", "plural": "Atomuhren"}, {"id": 8, "type": "n", "en": "🛰️ the GPS", "artikel": "das", "de": "GPS", "plural": "–"}, {"id": 9, "type": "n", "en": "🌌 the universe", "artikel": "das", "de": "Universum", "plural": "Universen"}, {"id": 10, "type": "n", "en": "👁️ the observer", "artikel": "der", "de": "Betrachter", "plural": "Betrachter"}, {"id": 11, "type": "adj", "en": "🌟 admirable", "artikel": "", "de": "bewundernswert", "plural": "–"}, {"id": 12, "type": "adj", "en": "⚖️ relative", "artikel": "", "de": "relativ", "plural": "–"}, {"id": 13, "type": "v", "en": "🚀 to accelerate", "artikel": "", "de": "beschleunigen", "plural": "–"}, {"id": 14, "type": "v", "en": "👁️ to perceive", "artikel": "", "de": "wahrnehmen", "plural": "–"}
+ ,{"id": "rw92", "type": "p", "en": "💬 to help sb. out of a jam", "de": "aus der Patsche helfen", "plural": ""} /*RW*/
+ ,{"id": "rw100", "type": "p", "en": "💬 across the board", "de": "durch die Bank", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3033RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1782,6 +1814,8 @@ var SP_DATA = [
   ],
   "loesung": "wahrnehmen"
  }
+ ,{"cue": "💬 to help sb. out of a jam", "luecke": "", "ok": ["patsche"], "loesung": "aus der Patsche helfen (jemandem aus einer schwierigen Lage helfen)"} /*RW*/
+ ,{"cue": "💬 across the board", "luecke": "", "ok": ["bank|durch"], "loesung": "durch die Bank (ohne Ausnahme, alle)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1955,6 +1989,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 92, "grundform": "jm. aus der Patsche helfen", "bedeutung": "jemandem aus einer schwierigen Lage helfen", "bild": "„Patsche“ ist Matsch: Man zieht jemanden aus dem Schlamm.", "register_text": "💬 Im Gespräch – Besprechung, Kollegen, lockere Mail", "hinweis": "", "beispiel": "Mein Bruder hat mir mit einem Kredit aus der Patsche geholfen."}, {"nr": 100, "grundform": "durch die Bank", "bedeutung": "ohne Ausnahme, alle", "bild": "", "register_text": "💬 Im Gespräch – Besprechung, Kollegen, lockere Mail", "hinweis": "", "beispiel": "Die Rückmeldungen waren durch die Bank positiv."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

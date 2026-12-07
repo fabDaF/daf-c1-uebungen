@@ -650,6 +650,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -715,7 +742,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Wellington-Beschluss 1893 zur Saudi-Wahl 2015 — Eine Globalgeschichte des Frauenwahlrechts</div>
       <div class="section-sub">Eine politik- und sozialhistorische Hintergrundanalyse zur weltweiten Geschichte des Frauenwahlrechts.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Im April 2026 ist das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Wahlrecht</span> für Frauen in fast allen Staaten der Welt selbstverständlich. Doch dieses Recht ist erstaunlich jung — und in einigen Ländern erst Jahrzehnte alt. Die Geschichte des weiblichen Stimmrechts ist eine der entscheidendsten Demokratisierungs-Geschichten der Moderne.</p>
 
         <h3>Der Anfang: Neuseeland 1893</h3>
@@ -739,7 +767,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Das formale Wahlrecht ist nicht alles. In der Nationalversammlung von 1919 saßen unter 423 Abgeordneten nur 37 Frauen. Die <em>politische Repräsentation</em> blieb über Jahrzehnte gering. Erst seit den 1990er-Jahren stieg der Frauenanteil unter den Bundestagsabgeordneten von rund 20 auf knapp 35 Prozent (2021); 2025 sank er wieder auf etwa 32 Prozent. Dazu trugen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Quotenregelung</span>en bei: Die Grünen führten 1986 die 50-Prozent-Frauenquote für Listenplätze ein; die SPD folgte 1988 mit 40 Prozent, die Linke verpflichtet sich auf 50 Prozent, meist im Reißverschluss-Verfahren. CDU und CSU lehnten feste Quoten lange ab; die CDU ersetzte ihr bisheriges Frauenquorum von einem Drittel erst 2022 durch eine verbindliche Quote für Vorstandsämter, die bis 2025 auf 50 Prozent steigt. Das <em>Zweite Führungspositionen-Gesetz</em> von 2021 schreibt für Vorstände börsennotierter und paritätisch mitbestimmter Unternehmen mit mehr als drei Mitgliedern mindestens eine Frau vor.</p>
 
         <h3>Die ungelösten Lücken</h3>
-        <p>Trotz formaler Gleichstellung bleiben drei <em>Gender Gaps</em> hartnäckig. Erstens der <em>Pay Gap</em>: Frauen in Deutschland verdienten 2025 unbereinigt 16 Prozent weniger pro Stunde als Männer (bereinigt 6 Prozent). Zweitens der <em>Power Gap</em>: Im April 2026 sind 12 von 27 EU-Kommissaren Frauen, in den Vorständen der DAX-, MDAX- und SDAX-Unternehmen sind es nur knapp 20 Prozent. Drittens der <em>Care Gap</em>: Frauen leisten in Deutschland täglich rund 44 Prozent mehr unbezahlte Sorgearbeit — Haushalt, Kinderbetreuung, Pflege — als Männer — eine unbezahlte Arbeit, die statistisch sichtbar gemacht wird, aber politisch wenig Antworten bekommt. Wer also fragt, ob das Frauenwahlrecht <em>ausreicht</em>, antwortet vermutlich: Ja, formal — aber das Ende der Frauenrechtsgeschichte ist es nicht.</p>
+        <p>Trotz formaler Gleichstellung bleiben drei <em>Gender Gaps</em> hartnäckig. Erstens der <em>Pay Gap</em>: Frauen in Deutschland verdienten 2025 unbereinigt 16 Prozent weniger pro Stunde als Männer (bereinigt 6 Prozent). Zweitens der <em>Power Gap</em>: Im April 2026 sind 12 von 27 EU-Kommissaren Frauen, in den Vorständen der DAX-, MDAX- und SDAX-Unternehmen sind es nur knapp 20 Prozent. Drittens der <em>Care Gap</em>: Frauen leisten in Deutschland täglich rund 44 Prozent mehr unbezahlte Sorgearbeit — Haushalt, Kinderbetreuung, Pflege — als Männer — eine unbezahlte Arbeit, die statistisch sichtbar gemacht wird, politisch aber weitgehend <span class="idiom idiom-ende" data-nr="89" tabindex="0" role="button">unter den Tisch fällt</span>. Wer also fragt, ob das Frauenwahlrecht <em>ausreicht</em>, antwortet vermutlich: Ja, formal — aber das Ende der Frauenrechtsgeschichte ist es nicht.</p>
 
         <h3>Die vierte Welle</h3>
         <p>Seit 2017 hat eine vierte Welle der Frauenbewegung begonnen — geprägt durch die digitalen Plattformen und globale Solidarisierung. #MeToo, ausgelöst durch die Tarana-Burke-Initiative bzw. die Alyssa-Milano-Tweets im Oktober 2017, hat die Diskussion über sexuelle Belästigung weltweit verschoben. In Deutschland brachte sie Strukturveränderungen: stärkere Sensibilisierung in Medien und Politik (Fall Dieter Wedel 2018) und die Gründung der Vertrauensstelle Themis gegen sexuelle Belästigung in der Film-, Fernseh- und Theaterbranche (2018). Parallel hat sich seit 2018 die <em>Fridays-for-Future</em>-Bewegung mit weiblicher Führungsspitze (Greta Thunberg, Luisa Neubauer) etabliert — auch hier ist das politische Engagement von Mädchen und jungen Frauen prägend.</p>
@@ -1105,6 +1133,7 @@ var WORTSCHATZ = [
   { id:12, type:"adj", en:"🗳️ entitled to vote",                       artikel:"",    de:"wahlberechtigt",        plural:"–" },
   { id:13, type:"v", en:"🗳️ to vote",                                   artikel:"",    de:"wählen",                  plural:"–" },
   { id:14, type:"v", en:"📣 to fight (for rights)",                     artikel:"",    de:"kämpfen für",            plural:"–" }
+ ,{"id": "rw89", "type": "p", "en": "💬 to fall by the wayside", "de": "unter den Tisch fallen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2414,6 +2443,7 @@ var SP_DATA = [
   ],
   "loesung": "kämpfen für"
  }
+ ,{"cue": "💬 to fall by the wayside", "luecke": "", "ok": ["fall|tisch", "fiel|tisch", "gefallen|tisch"], "loesung": "unter den Tisch fallen (vergessen oder nicht beachtet werden)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2587,6 +2617,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 89, "grundform": "unter den Tisch fallen", "bedeutung": "vergessen oder nicht beachtet werden", "bild": "Was unter den Tisch fällt, sieht niemand mehr.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Bei der Planung ist das Budget für Weiterbildung unter den Tisch gefallen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

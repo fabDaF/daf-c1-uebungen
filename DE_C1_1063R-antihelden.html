@@ -645,6 +645,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,11 +739,12 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom edlen Ritter zum Methamphetamin-Lehrer — die lange Karriere des Antihelden</div>
       <div class="section-sub">Eine literatur- und filmhistorische Hintergrundanalyse zu einer Figur, die alle klassischen Heldentugenden infrage stellt — und uns gerade deshalb fasziniert.</div>
-      <div class="lese-text">
-        <p>Wenn man Filme oder Serien der letzten 25 Jahre nebeneinander legt — die HBO-Saga ‚The Sopranos‘ (1999–2007), AMC-Serien wie ‚Breaking Bad‘ (2008–2013) oder ‚Mad Men‘ (2007–2015), Netflix-Hits wie ‚Ozark‘ oder ‚Better Call Saul‘ —, fällt eine gemeinsame Eigenheit auf: Ihre Hauptfiguren sind keine klassischen Helden mehr. Tony Soprano ist Mafia-Pate. Walter White wird vom Chemielehrer zum Drogenkönig. Don Draper ist trinksüchtiger Werbe-Mann mit Identitäts-Lüge. Sie alle gehören zur literarischen Familie des <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Antihelden</span> — einer Figur, die das letzte halbe Jahrhundert der Erzählkunst dominiert hat.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
+        <p>Wenn man Filme oder Serien der letzten 25 Jahre nebeneinanderlegt — die HBO-Saga ‚The Sopranos‘ (1999–2007), AMC-Serien wie ‚Breaking Bad‘ (2008–2013) oder ‚Mad Men‘ (2007–2015), Netflix-Hits wie ‚Ozark‘ oder ‚Better Call Saul‘ —, <span class="idiom" data-nr="90" tabindex="0" role="button">springt</span> eine gemeinsame Eigenheit <span class="idiom idiom-ende" data-nr="90" tabindex="0" role="button">ins Auge</span>: Ihre Hauptfiguren sind keine klassischen Helden mehr. Tony Soprano ist Mafia-Pate. Walter White wird vom Chemielehrer zum Drogenkönig. Don Draper ist trinksüchtiger Werbe-Mann mit Identitäts-Lüge. Sie alle gehören zur literarischen Familie des <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Antihelden</span> — einer Figur, die das letzte halbe Jahrhundert der Erzählkunst dominiert hat.</p>
 
         <h3>Die alte Tradition — Don Quijote und der Werther</h3>
-        <p>Antihelden sind kein Erfindung der Streaming-Ära. Schon Cervantes‘ ‚<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Don Quijote</span>‘ (1605) — der edle Ritter, der gegen Windmühlen kämpft — ist im strengen Sinne ein Antiheld: ein Mann, der die klassische Helden-Pose einnimmt, aber an der Welt scheitert. Goethes ‚Werther‘ (1774) — der unglücklich verliebte junge Mann, der am Ende Selbstmord begeht — ist ein anderer früher Vertreter: ein Held nicht der Tat, sondern des Gefühls. Mary Shelleys Frankenstein (1818) — der Wissenschaftler, der zum Schöpfer wird und an seiner Schöpfung zerbricht — ein dritter. Was sie verbindet: keine eindeutige moralische Position, gemischte Sympathien, ein Verlust statt eines Triumphs.</p>
+        <p>Antihelden sind keine Erfindung der Streaming-Ära. Schon Cervantes‘ ‚<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Don Quijote</span>‘ (1605) — der edle Ritter, der gegen Windmühlen kämpft — ist im strengen Sinne ein Antiheld: ein Mann, der die klassische Helden-Pose einnimmt, aber an der Welt scheitert. Goethes ‚Werther‘ (1774) — der unglücklich verliebte junge Mann, der am Ende Selbstmord begeht — ist ein anderer früher Vertreter: ein Held nicht der Tat, sondern des Gefühls. Mary Shelleys Frankenstein (1818) — der Wissenschaftler, der zum Schöpfer wird und an seiner Schöpfung zerbricht — ein dritter. Was sie verbindet: keine eindeutige moralische Position, gemischte Sympathien, ein Verlust statt eines Triumphs.</p>
 
         <h3>Was den Antihelden ausmacht</h3>
         <p>Drei Eigenschaften kennzeichnen den modernen Antihelden. Erstens das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">moralische Grau</span>: Er ist weder rein gut noch rein böse, sondern eine Figur mit nachvollziehbaren Motiven für unsympathische Handlungen. Walter White ist krebskrank und will seine Familie versorgen — bevor er zum Drogen­könig wird. Zweitens die <em>komplexe Charakterzeichnung</em>: Antihelden haben Tiefe, Widersprüche, Entwicklung; sie sind nicht statisch wie klassische Helden. Drittens die <em>moralische Herausforderung an den Zuschauer</em>: Wir sympathisieren mit Figuren, die wir im echten Leben verachten würden — und müssen uns fragen, was das über uns selbst aussagt.</p>
@@ -724,7 +753,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Den Begriff ‚Antiheld‘ in der Literaturwissenschaft hat 1957 der kanadische Theoretiker Northrop Frye in ‚Anatomy of Criticism‘ systematisch eingeführt — als Figur unterhalb der ‚gewöhnlichen menschlichen Norm‘. Vorbereitet wurde die Figur aber schon im 19. Jahrhundert: Dostojewskis ‚Aufzeichnungen aus dem Kellerloch‘ (1864) — der namenlose Ich-Erzähler ist klassisches Antihelden-Modell — Madame Bovary von Flaubert (1856), die Dostojewskis dunklem Charakter eine weibliche Variante zur Seite stellt. Bertolt Brecht setzte mit seinen Theaterhelden — Mutter Courage, Galilei — bewusst auf moralisch ambivalente Figuren, deren Sympathiewert begrenzt ist.</p>
 
         <h3>Das ‚Goldene Zeitalter‘ der Serien (1999–2025)</h3>
-        <p>Die wirkliche Dominanz des Antihelden begann mit ‚<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">The Sopranos</span>‘. Als die Serie 1999 startete, war ihr Modell — eine Mafia-Familie als Hauptfiguren-Cluster, mit dem Mafia-Boss Tony Soprano als sympathisch gezeichnetem Mörder — eine Provokation. Sie wurde ein Riesenerfolg. Daraus entwickelte sich das, was Filmkritiker als das ‚Goldene Zeitalter‘ der TV-Serien bezeichneten: ‚The Wire‘, ‚Mad Men‘, ‚Breaking Bad‘, ‚Game of Thrones‘, ‚Succession‘, ‚Better Call Saul‘ — alle haben moralisch komplizierte Hauptfiguren. Die Erfolgsformel: hochwertige Produktionsstandards, Roman-artige Erzählbögen über mehrere Staffeln, und die zentrale Bereitschaft, dem Zuschauer keine moralische Sicherheit zu bieten.</p>
+        <p>Die wirkliche Dominanz des Antihelden begann mit ‚<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">The Sopranos</span>‘. Als die Serie 1999 startete, <span class="idiom" data-nr="75" tabindex="0" role="button">fiel</span> ihr Modell — eine Mafia-Familie als Hauptfiguren-Cluster, mit dem Mafia-Boss Tony Soprano als sympathisch gezeichnetem Mörder — völlig <span class="idiom idiom-ende" data-nr="75" tabindex="0" role="button">aus dem Rahmen</span>. Sie wurde ein Riesenerfolg. Daraus entwickelte sich das, was Filmkritiker als das ‚Goldene Zeitalter‘ der TV-Serien bezeichneten: ‚The Wire‘, ‚Mad Men‘, ‚Breaking Bad‘, ‚Game of Thrones‘, ‚Succession‘, ‚Better Call Saul‘ — alle haben moralisch komplizierte Hauptfiguren. Die Erfolgsformel: hochwertige Produktionsstandards, Roman-artige Erzählbögen über mehrere Staffeln, und die zentrale Bereitschaft, dem Zuschauer keine moralische Sicherheit zu bieten.</p>
 
         <h3>Die Anti-Heldin als Korrektur</h3>
         <p>Eine spätere Phase brachte die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Anti-Heldin</span>. Lange war der Antiheld männlich — der Lehrer, der Mafia-Boss, der korrupte Cop. Erst ab etwa 2012 (‚Homeland‘, ‚Killing Eve‘, ‚Fleabag‘, ‚Yellowjackets‘, ‚I May Destroy You‘) etablierten sich auch komplexe weibliche Antihelden-Figuren. Phoebe Waller-Bridges Fleabag (2016/2019) — eine schräge Frau, die direkt in die Kamera spricht und das Publikum mit ihrer Ehrlichkeit konfrontiert — ist das Schulbeispiel.</p>
@@ -1114,6 +1143,8 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to provoke / challenge",                artikel:"",    de:"herausfordern",         plural:"" },
   { id:13, type:"adj", en:"morally grey",                          artikel:"",    de:"ambivalent",            plural:"" },
   { id:14, type:"adj", en:"complex (character)",                   artikel:"",    de:"vielschichtig",         plural:"" }
+ ,{"id": "rw75", "type": "p", "en": "💬 to stand out, be unusual", "de": "aus dem Rahmen fallen", "plural": ""} /*RW*/
+ ,{"id": "rw90", "type": "p", "en": "💬 to catch one's eye", "de": "ins Auge springen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2424,6 +2455,8 @@ var SP_DATA = [
   ],
   "loesung": "vielschichtig"
  }
+ ,{"cue": "💬 to stand out, be unusual", "luecke": "", "ok": ["rahmen"], "loesung": "aus dem Rahmen fallen (ungewöhnlich sein, nicht ins Bild passen)"} /*RW*/
+ ,{"cue": "💬 to catch one's eye", "luecke": "", "ok": ["spring|auge", "sprang|auge", "gesprungen|auge"], "loesung": "ins Auge springen (sofort auffallen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2597,6 +2630,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 75, "grundform": "aus dem Rahmen fallen", "bedeutung": "ungewöhnlich sein, nicht ins Bild passen", "bild": "Ein Bild, das nicht in seinen Rahmen passt.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Sein Vorschlag fällt völlig aus dem Rahmen."}, {"nr": 90, "grundform": "jm. ins Auge springen", "bedeutung": "sofort auffallen", "bild": "Etwas springt dem Betrachter förmlich entgegen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Der Fehler in der Tabelle springt sofort ins Auge."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

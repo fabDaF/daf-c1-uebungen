@@ -645,6 +645,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,11 +738,12 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Mahlzeit, Pünktlichkeit, Feierabend — Eine deutsche Firmenkultur, die sich neu verhandelt</div>
       <div class="section-sub">Eine arbeitskulturelle Hintergrundanalyse über deutsche Werte, Routinen und Aushandlungsprozesse — vom Stereotyp bis zum Wandel seit 2020.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>An einem Dienstag im Februar 2026 sitzt eine japanische Investmentmanagerin im 24. Stock eines Frankfurter Bürohochhauses und wartet auf einen Termin, der für 14 Uhr angesetzt ist. Um 13:55 sind alle deutschen Kollegen da. Um 13:58 wird der Kaffee verteilt. Um 14:00 beginnt die Sitzung — und um 14:01 entschuldigt sich der einzige Spätkommer per kurzem Anruf. Es ist eine kleine Szene mit großer Aussagekraft. Was hier sichtbar wird, ist deutsche <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Firmenkultur</span> in ihrer reinen Form. Aber sie ist nicht mehr ganz so eindeutig, wie sie noch vor zehn Jahren schien.</p>
 
         <h3>Die fünf klassischen Werte</h3>
-        <p>Wer das deutsche Berufsleben beschreibt, listet meist fünf Werte auf, die in unterschiedlicher Härte gelten: <em>Pünktlichkeit, Planung, Direktheit, Trennung von Arbeit und Privatleben, gegenseitiger Respekt</em>. Diese fünf Größen prägen den Alltag in Konzernen, Behörden und im Mittelstand seit Jahrzehnten. <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Pünktlichkeit</span> bedeutet konkret: Termine werden nicht angekündigt und dann nach Bauchgefühl wahrgenommen, sondern Wochen vorher festgelegt und auf die Minute gehalten. Wer im klassischen Konzern fünf Minuten zu spät kommt, hat fünf Minuten zu erklären, warum. Und die Erklärung soll bitte nicht <em>der Verkehr war schlecht</em> heißen — das hätte man einplanen können.</p>
+        <p>Wer das deutsche Berufsleben beschreibt, listet meist fünf Werte auf, die in unterschiedlicher Härte gelten: <em>Pünktlichkeit, Planung, Direktheit, Trennung von Arbeit und Privatleben, gegenseitiger Respekt</em>. Diese fünf Größen prägen den Alltag in Konzernen, Behörden und im Mittelstand seit Jahrzehnten. <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Pünktlichkeit</span> bedeutet konkret: Termine werden nicht angekündigt und dann nach Bauchgefühl wahrgenommen, sondern Wochen vorher festgelegt und auf die Minute gehalten. Wer im klassischen Konzern fünf Minuten zu spät kommt, hat fünf Minuten lang <span class="idiom idiom-ende" data-nr="74" tabindex="0" role="button">Rede und Antwort zu stehen</span>. Und die Erklärung soll bitte nicht <em>der Verkehr war schlecht</em> heißen — das hätte man einplanen können.</p>
 
         <h3>Direktheit ohne Umschweife</h3>
         <p>Die zweite große Auffälligkeit ist die deutsche Direktheit. Probleme werden in den meisten Branchen relativ unverpackt benannt — was internationale Geschäftspartner regelmäßig in das Klischee von der deutschen Kühle führt. Tatsächlich aber ist diese Direktheit eine Form von Respekt: Sie unterstellt dem Gegenüber, dass es die Sache nüchtern hören kann. Das im deutschsprachigen Raum geläufige Sprichwort <em>Erst die Arbeit, dann das Vergnügen</em> ist genau in diesem Sinn zu verstehen — nicht als Lebensphilosophie, sondern als Sortierprinzip. Während der Arbeitszeit wird gearbeitet; danach wird gefeiert. Vermischung gilt traditionell als Risiko der Effizienz.</p>
@@ -1116,6 +1144,7 @@ var WORTSCHATZ = [
   { id:12, type:"v", en:"📌 to set, to fix (a date or rule)",            artikel:"",    de:"festlegen",             plural:"–" },
   { id:13, type:"v", en:"⏸️ to be held up, delayed",                       artikel:"",    de:"aufgehalten werden",   plural:"–" },
   { id:14, type:"adv", en:"📣 without circumlocution, straight out",     artikel:"",    de:"ohne Umschweife",       plural:"–" }
+ ,{"id": "rw74", "type": "p", "en": "💬 to answer questions, account for sth.", "de": "Rede und Antwort stehen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2426,6 +2455,7 @@ var SP_DATA = [
   ],
   "loesung": "ohne Umschweife"
  }
+ ,{"cue": "💬 to answer questions, account for sth.", "luecke": "", "ok": ["rede|antwort"], "loesung": "Rede und Antwort stehen (jemandem Fragen beantworten und sich erklären)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2599,6 +2629,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 74, "grundform": "jm. Rede und Antwort stehen", "bedeutung": "jemandem Fragen beantworten und sich erklären", "bild": "", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Der Minister musste den Journalisten Rede und Antwort stehen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

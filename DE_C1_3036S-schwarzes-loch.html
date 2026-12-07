@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,31 +646,32 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Schwarzschild-Radius zum M87-Foto — Eine Geschichte des schwarzen Lochs</div>
       <div class="section-sub">Eine astrophysikalische und wissenschaftshistorische Hintergrundanalyse zu schwarzen Löchern und ihrer Entdeckung.</div>
-      <div class="lese-text"><p>Im April 2019 sah die Menschheit zum ersten Mal direkt das Bild eines schwarzen Lochs. Am 10. April präsentierten Astronomen weltweit gleichzeitig eine Fotografie des supermassereichen schwarzen Lochs im Zentrum der Galaxie M87 — 55 Millionen Lichtjahre entfernt, sechs Milliarden Sonnenmassen schwer. Das Bild ist verschwommen, körnig, ringförmig, mit einem schwarzen Schatten in der Mitte. Es ist ein Triumph der Physik. Drei Jahre später, am 12. Mai 2022, folgte das Bild von Sagittarius A* — dem schwarzen Loch im Zentrum unserer eigenen Galaxie. Was wir sehen, hatte Karl Schwarzschild bereits 1916 berechnet.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Im April 2019 sah die Menschheit zum ersten Mal direkt das Bild eines schwarzen Lochs. Am 10. April präsentierten Astronomen weltweit gleichzeitig eine Fotografie des supermassereichen schwarzen Lochs im Zentrum der Galaxie M87 — 55 Millionen Lichtjahre entfernt, sechs Milliarden Sonnenmassen schwer. Das Bild ist verschwommen, körnig, ringförmig, mit einem schwarzen Schatten in der Mitte. Es ist ein Triumph der Physik. Drei Jahre später, am 12. Mai 2022, folgte das Bild von Sagittarius A* — dem schwarzen Loch im Zentrum unserer eigenen Galaxie. Was wir sehen, hatte Karl Schwarzschild bereits 1916 berechnet.</p>
 
 <h3>Schwarzschilds Schützengraben-Lösung</h3>
 <p>Im Frühjahr 1916, mitten im Ersten Weltkrieg, lag der deutsche Astrophysiker Karl Schwarzschild als Leutnant der Artillerie an der russischen Ostfront in Belarus. Wenige Monate zuvor hatte Albert Einstein in Berlin seine Allgemeine Relativitätstheorie veröffentlicht. Schwarzschild las sie im Schützengraben — und löste binnen weniger Wochen die Einstein-Gleichungen für eine kugelsymmetrische Massenkonzentration. Das Ergebnis: eine spezielle Lösung, die einen Bereich vorhersagt, aus dem nichts entkommen kann — der spätere Schwarzschild-Radius. Ein <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">schwarzes Loch</span> der Sonnenmasse hätte nach Schwarzschilds Berechnung einen Radius von rund 3 Kilometern. Schwarzschild starb am 11. Mai 1916 an einer Hautkrankheit (Pemphigus), 42 Jahre alt — ohne zu wissen, dass seine Theorie ein halbes Jahrhundert später die Astrophysik dominieren würde.</p>
 
 <h3>Vom mathematischen Modell zum physikalischen Objekt</h3>
-<p>Vierzig Jahre lang galt Schwarzschilds Lösung als mathematisches Kuriosum — exotisch, aber ohne Anwendung. Der entscheidende Wandel kam durch zwei Entwicklungen. Erstens 1939: Robert Oppenheimer und Hartland Snyder zeigten an der University of California, dass ein massereicher Stern am Ende seines Lebens unweigerlich zum schwarzen Loch kollabiert, wenn keine andere Kraft seinen Kollaps verhindert. Zweitens 1965: Roger Penrose bewies in einem berühmten Aufsatz, dass eine <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Singularität</span> im Inneren des Lochs zwingend folgt — keine Reparaturlösung möglich. Penrose erhielt dafür 2020 den Physik-Nobelpreis. 1967 prägte der amerikanische Physiker John Wheeler an einem Vortrag in New York den Begriff <em>black hole</em> — bis dahin hieß die Sache <em>frozen star</em> oder <em>collapsed star</em>.</p>
+<p>Vierzig Jahre lang galt Schwarzschilds Lösung als mathematisches Kuriosum — exotisch, aber ohne Anwendung. Der entscheidende Wandel kam durch zwei Entwicklungen. Erstens 1939: Robert Oppenheimer und Hartland Snyder zeigten an der University of California, dass ein massereicher Stern am Ende seines Lebens unweigerlich zum schwarzen Loch kollabiert, wenn keine andere Kraft seinen Kollaps verhindert. Zweitens 1965: Roger Penrose bewies in einem berühmten Aufsatz, dass eine <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Singularität</span> im Inneren des Lochs zwingend folgt — keine Reparaturlösung möglich. Penrose erhielt dafür 2020 den Physik-Nobelpreis. 1967 prägte der amerikanische Physiker John Wheeler in einem Vortrag in New York den Begriff <em>black hole</em> — bis dahin hieß die Sache <em>frozen star</em> oder <em>collapsed star</em>.</p>
 
 <h3>Cygnus X-1 — das erste reale schwarze Loch 1971</h3>
-<p>1962 entdeckten Riccardo Giacconi und Bruno Rossi mit Höhenraketen eine starke Röntgenquelle im Sternbild Schwan — Cygnus X-1. 1971 zeigten Beobachtungen mit dem Uhuru-Satelliten der NASA: Cygnus X-1 ist Teil eines Doppelsterns; der unsichtbare Partner hat 15 Sonnenmassen, ist aber nicht-leuchtend. Das passt zur Schwarzen-Loch-Hypothese. Stephen Hawking und Kip Thorne wetten 1974: Hawking glaubte, es sei kein schwarzes Loch (er wollte die Theorie der Konkurrenz vermeiden); Thorne, dass es eines ist. 1990 gestand Hawking die Niederlage und zahlte ein Penthouse-Magazin-Abo. Seither sind Hunderte schwarze Löcher in unserer Galaxie und in anderen identifiziert.</p>
+<p>1964 entdeckten US-Forscher mit Höhenraketen eine starke Röntgenquelle im Sternbild Schwan — Cygnus X-1. 1971 zeigten Beobachtungen mit dem Uhuru-Satelliten der NASA: Cygnus X-1 ist Teil eines Doppelsterns; der unsichtbare Partner hat 15 Sonnenmassen, ist aber nicht-leuchtend. Das passt zur Schwarzen-Loch-Hypothese. Stephen Hawking und Kip Thorne wetteten 1974: Hawking glaubte, es sei kein schwarzes Loch (tatsächlich hielt er es für eines — die Wette war eine Art Versicherung, falls seine eigene Forschung zu schwarzen Löchern ins Leere liefe); Thorne, dass es eines ist. 1990 gestand Hawking die Niederlage und zahlte ein Penthouse-Magazin-Abo. Seither sind Hunderte schwarze Löcher in unserer Galaxie und in anderen identifiziert.</p>
 
 <h3>Hawkings Verdampfungs-Theorie 1974</h3>
-<p>Stephen Hawkings revolutionärer Beitrag kam 1974. In einem Nature-Aufsatz publizierte er: Schwarze Löcher sind nicht völlig schwarz. Durch Quanteneffekte am <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Ereignishorizont</span> entstehen virtuelle Teilchenpaare — eines fällt in das Loch, das andere flieht ins Universum. Über kosmische Zeiträume verlieren schwarze Löcher dadurch Masse — sie <em>verdampfen</em>. Ein schwarzes Loch der Sonnenmasse braucht 10⁶⁷ Jahre, um zu verdampfen — länger als das jetzige Universum (1,4 × 10¹⁰ Jahre). Aber kleinere primordiale Löcher aus dem frühen Universum könnten in unserer Zeit verdampfen — mit gewaltigem Gamma-Blitz am Ende. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Hawking-Strahlung</span> ist eines der wichtigsten Resultate der Quantengravitation. Sie wurde experimentell noch nicht direkt bestätigt — aber Analoga in Plasma- und Schallwellen-Experimenten (Tel Aviv 2010, Vancouver 2016) stützen die Theorie.</p>
+<p>Stephen Hawkings revolutionärer Beitrag kam 1974. In einem Nature-Aufsatz publizierte er: Schwarze Löcher sind nicht völlig schwarz. Durch Quanteneffekte am <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Ereignishorizont</span> entstehen virtuelle Teilchenpaare — eines fällt in das Loch, das andere flieht ins Universum. Über kosmische Zeiträume verlieren schwarze Löcher dadurch Masse — sie <em>verdampfen</em>. Ein schwarzes Loch der Sonnenmasse braucht 10⁶⁷ Jahre, um zu verdampfen — länger als das jetzige Universum (1,4 × 10¹⁰ Jahre). Aber kleinere primordiale Löcher aus dem frühen Universum könnten in unserer Zeit verdampfen — mit gewaltigem Gamma-Blitz am Ende. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Hawking-Strahlung</span> ist eines der wichtigsten Resultate der Quantengravitation. Sie wurde experimentell noch nicht direkt bestätigt — aber Analog-Experimente mit Wasser- und Schallwellen (Vancouver 2011, Haifa 2016) stützen die Theorie.</p>
 
 <h3>Sagittarius A* — das eigene Monster</h3>
-<p>Im Zentrum unserer Galaxie sitzt seit 1974 belegt: <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sagittarius A*</span>. Reinhard Genzel (Max-Planck-Institut für Extraterrestrische Physik in Garching bei München) und Andrea Ghez (UCLA) verfolgten ab den 1990ern die Bahnen der Sterne im galaktischen Zentrum. Der Stern S2 umkreist Sgr A* in einer Bahn von 16 Jahren mit bis zu 7 700 km/s. Aus den Bahn-Parametern ergibt sich: Im Zentrum sitzt eine Masse von 4,3 Millionen Sonnenmassen — auf einem Volumen kleiner als unser Sonnensystem. Nichts anderes als ein supermassereiches schwarzes Loch kann diese Massendichte erklären. 2020 erhielten Genzel und Ghez (zusammen mit Penrose) den Nobelpreis für Physik. 2022 fotografierte das Event Horizon Telescope das Loch direkt — der Schatten ist 12 Millionen Kilometer breit.</p>
+<p>Im Zentrum unserer Galaxie sitzt, seit 1974 als Radioquelle bekannt, <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sagittarius A*</span>. Reinhard Genzel (Max-Planck-Institut für Extraterrestrische Physik in Garching bei München) und Andrea Ghez (UCLA) <span class="idiom" data-nr="1" tabindex="0" role="button">behielten</span> ab den 1990ern die Bahnen der Sterne im galaktischen Zentrum <span class="idiom idiom-ende" data-nr="1" tabindex="0" role="button">im Auge</span>. Der Stern S2 umkreist Sgr A* in einer Bahn von 16 Jahren mit bis zu 7 700 km/s. Aus den Bahn-Parametern ergibt sich: Im Zentrum sitzt eine Masse von 4,3 Millionen Sonnenmassen — in einem Volumen kleiner als unser Sonnensystem. Nichts anderes als ein supermassereiches schwarzes Loch kann diese Massendichte erklären. 2020 erhielten Genzel und Ghez (zusammen mit Penrose) den Nobelpreis für Physik. 2022 fotografierte das Event Horizon Telescope das Loch direkt — der Schatten ist rund 60 Millionen Kilometer breit.</p>
 
 <h3>Das <em>Event Horizon Telescope</em></h3>
 <p>Das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Event Horizon Telescope</span> (EHT) ist ein Verbund-Radioteleskop, das acht Antennen weltweit synchronisiert: vom IRAM 30m-Teleskop bei Granada (Spanien) über ALMA in der chilenischen Atacama-Wüste, das South Pole Telescope am geographischen Südpol, bis zum James Clerk Maxwell-Teleskop auf Hawaii. Durch <em>Very Long Baseline Interferometry</em> (VLBI) erreicht das EHT eine Auflösung von 20 Mikrobogen-Sekunden — das entspricht dem Lesen eines Zeitungstextes auf dem Mond von Berlin aus. Im April 2017 sammelte das EHT fünf Tage lang Daten von M87 und Sgr A*. Die Auswertung dauerte zwei Jahre — für ein einzelnes Bild wurden fünf Petabyte Daten verarbeitet. Das Ergebnis 2019 war historisch.</p>
 
 <h3>Was geschieht im Inneren?</h3>
-<p>Hinter dem Ereignishorizont versagt die klassische Allgemeine Relativitätstheorie. Die Materie kollabiert auf eine Singularität — einen Punkt unendlicher Dichte. Aber das ist physikalisch sinnlos; es bedeutet nur, dass die Theorie hier nicht mehr gilt. Die richtige Beschreibung müsste eine vereinheitlichte Theorie der Quantengravitation liefern — ein heiliger Gral der Physik, den seit Einstein keine Theorie geknackt hat. Stringtheorie und Schleifenquantengravitation sind die zwei führenden Kandidaten. Letztere sagt voraus, dass ein schwarzes Loch nach Verdampfen die ursprüngliche Information freigibt — das löst das berühmte <em>Information-Paradox</em> Hawkings. Die experimentelle Überprüfung dauert noch Jahrzehnte.</p>
+<p>Hinter dem Ereignishorizont versagt die klassische Allgemeine Relativitätstheorie. Die Materie kollabiert auf eine Singularität — einen Punkt unendlicher Dichte. Aber das ist physikalisch sinnlos; es bedeutet nur, dass die Theorie hier nicht mehr gilt. Die richtige Beschreibung müsste eine vereinheitlichte Theorie der Quantengravitation liefern — ein heiliger Gral der Physik, den seit Einstein keine Theorie geknackt hat. Stringtheorie und Schleifenquantengravitation sind die zwei führenden Kandidaten. Letztere sagt voraus, dass ein schwarzes Loch nach Verdampfen die ursprüngliche Information freigibt — das löst das berühmte <em>Informationsparadoxon</em> Hawkings. Die experimentelle Überprüfung dauert noch Jahrzehnte.</p>
 
 <h3>Schwarze Löcher als Galaxien-Architekten</h3>
-<p>Eine 2026 etablierte Erkenntnis: Praktisch jede <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Galaxie</span> hat ein supermassereiches schwarzes Loch im Zentrum. Die Masse dieses Lochs korreliert mit der Masse der Galaxie (M-Sigma-Relation, Magorrian et al. 1998). Schwarze Löcher sind nicht Eindringlinge; sie sind Bestandteile der galaktischen Evolution — vermutlich Geburtsmotoren. Aktive Galaxiekerne (AGN) wie Quasare sind aktiv akkretierende schwarze Löcher; sie strahlen so hell, dass man sie aus 13 Milliarden Lichtjahren Entfernung sieht — Licht aus dem frühen Universum. Das James Webb Space Telescope (Start 25. Dezember 2021) hat seit 2022 mehrere supermassereiche schwarze Löcher entdeckt, die schon 400 Millionen Jahre nach dem Urknall existierten — viel früher, als die klassische Bildung erlaubte. Die Astrophysik steht 2026 vor Rätseln, die nur tiefere Quantengravitations-Theorien lösen können.</p>
+<p>Eine 2026 etablierte Erkenntnis: Praktisch jede <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Galaxie</span> hat ein supermassereiches schwarzes Loch im Zentrum. Die Masse dieses Lochs korreliert mit der Masse der Galaxie (Magorrian-Relation, Magorrian et al. 1998). Schwarze Löcher sind nicht Eindringlinge; sie sind Bestandteile der galaktischen Evolution — vermutlich Geburtsmotoren. Aktive Galaxienkerne (AGN) wie Quasare sind aktiv akkretierende schwarze Löcher; sie strahlen so hell, dass man sie aus 13 Milliarden Lichtjahren Entfernung sieht — Licht aus dem frühen Universum. Das James Webb Space Telescope (Start 25. Dezember 2021) hat seit 2022 mehrere supermassereiche schwarze Löcher entdeckt, die schon 400 Millionen Jahre nach dem Urknall existierten — viel früher, als die klassische Bildung erlaubte. Die Astrophysik steht 2026 vor Rätseln, die nur tiefere Quantengravitations-Theorien lösen können.</p>
 
 <h3>Bilanz</h3>
 <p>Schwarze Löcher waren bis 1971 ein Spielzeug der theoretischen Physik. 50 Jahre später sind sie integraler Bestandteil unseres Verständnisses des Kosmos — Endprodukte massereicher Sterne, Architekten von Galaxien, möglicherweise Schlüssel zur Quantengravitation. Wer 2026 in den Nachthimmel schaut, blickt durch eine Welt, deren Schwerkraft von Millionen schwarzer Löcher mitgeformt wird. Schwarzschilds Berechnung im Schützengraben war nicht mathematische Spielerei — sie war der Anfang einer Reise, die uns 2026 die exotischsten Objekte des Universums fotografieren lässt. Die Wissenschaft ist seit Schwarzschild keine reine Theorie mehr; sie ist ein technologisches und sozio-politisches Großprojekt, das Tausende Forscher, Milliarden Euro, Antennen auf vier Kontinenten und Jahrzehnte Geduld braucht. Aber sie liefert Bilder, die das menschliche Selbstverständnis verändern.</p></div>
@@ -828,7 +856,9 @@ var satzbauData = [
     valid: [['das', 'Event', 'Horizon', 'Telescope', 'verbindet', 'Antennen', 'auf', 'vier', 'Kontinenten', ',', 'um', 'schwarze', 'Löcher', 'direkt', 'abzubilden']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🕳️ the black hole", "artikel": "das", "de": "schwarze Loch", "plural": "schwarzen Löcher"}, {"id": 2, "type": "n", "en": "📍 the singularity", "artikel": "die", "de": "Singularität", "plural": "Singularitäten"}, {"id": 3, "type": "n", "en": "🌅 the event horizon", "artikel": "der", "de": "Ereignishorizont", "plural": "Ereignishorizonte"}, {"id": 4, "type": "n", "en": "💥 the supernova", "artikel": "die", "de": "Supernova", "plural": "Supernovae"}, {"id": 5, "type": "n", "en": "🌠 the Hawking radiation", "artikel": "die", "de": "Hawking-Strahlung", "plural": "–"}, {"id": 6, "type": "n", "en": "🌌 the galaxy", "artikel": "die", "de": "Galaxie", "plural": "Galaxien"}, {"id": 7, "type": "n", "en": "⚛️ the gravity", "artikel": "die", "de": "Schwerkraft", "plural": "–"}, {"id": 8, "type": "n", "en": "⭐ the neutron star", "artikel": "der", "de": "Neutronenstern", "plural": "Neutronensterne"}, {"id": 9, "type": "n", "en": "🔭 the telescope", "artikel": "das", "de": "Teleskop", "plural": "Teleskope"}, {"id": 10, "type": "n", "en": "💫 the universe", "artikel": "das", "de": "Universum", "plural": "Universen"}, {"id": 11, "type": "adj", "en": "🌟 mass-rich", "artikel": "", "de": "massenreich", "plural": "–"}, {"id": 12, "type": "adj", "en": "😱 enormous", "artikel": "", "de": "riesengroß", "plural": "–"}, {"id": 13, "type": "v", "en": "🔄 to collapse", "artikel": "", "de": "kollabieren", "plural": "–"}, {"id": 14, "type": "v", "en": "💧 to absorb", "artikel": "", "de": "aufsaugen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🕳️ the black hole", "artikel": "das", "de": "schwarze Loch", "plural": "schwarzen Löcher"}, {"id": 2, "type": "n", "en": "📍 the singularity", "artikel": "die", "de": "Singularität", "plural": "Singularitäten"}, {"id": 3, "type": "n", "en": "🌅 the event horizon", "artikel": "der", "de": "Ereignishorizont", "plural": "Ereignishorizonte"}, {"id": 4, "type": "n", "en": "💥 the supernova", "artikel": "die", "de": "Supernova", "plural": "Supernovae"}, {"id": 5, "type": "n", "en": "🌠 the Hawking radiation", "artikel": "die", "de": "Hawking-Strahlung", "plural": "–"}, {"id": 6, "type": "n", "en": "🌌 the galaxy", "artikel": "die", "de": "Galaxie", "plural": "Galaxien"}, {"id": 7, "type": "n", "en": "⚛️ the gravity", "artikel": "die", "de": "Schwerkraft", "plural": "–"}, {"id": 8, "type": "n", "en": "⭐ the neutron star", "artikel": "der", "de": "Neutronenstern", "plural": "Neutronensterne"}, {"id": 9, "type": "n", "en": "🔭 the telescope", "artikel": "das", "de": "Teleskop", "plural": "Teleskope"}, {"id": 10, "type": "n", "en": "💫 the universe", "artikel": "das", "de": "Universum", "plural": "Universen"}, {"id": 11, "type": "adj", "en": "🌟 mass-rich", "artikel": "", "de": "massenreich", "plural": "–"}, {"id": 12, "type": "adj", "en": "😱 enormous", "artikel": "", "de": "riesengroß", "plural": "–"}, {"id": 13, "type": "v", "en": "🔄 to collapse", "artikel": "", "de": "kollabieren", "plural": "–"}, {"id": 14, "type": "v", "en": "💧 to absorb", "artikel": "", "de": "aufsaugen", "plural": "–"}
+ ,{"id": "rw1", "type": "p", "en": "💬 to keep an eye on sth.", "de": "im Auge behalten", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3036SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1778,6 +1808,7 @@ var SP_DATA = [
   ],
   "loesung": "aufsaugen"
  }
+ ,{"cue": "💬 to keep an eye on sth.", "luecke": "", "ok": ["behalt|auge", "behält|auge", "behielt|auge"], "loesung": "im Auge behalten (jemanden oder etwas weiter beobachten, nicht vergessen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1951,6 +1982,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 1, "grundform": "jn./etw. im Auge behalten", "bedeutung": "jemanden oder etwas weiter beobachten, nicht vergessen", "bild": "Man lässt den Blick nicht von etwas weg.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Wir behalten die Kosten in den nächsten Monaten genau im Auge."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,25 +646,26 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Borneo-Tiefland zum Amazonas — Eine Geschichte der globalen Entwaldung</div>
       <div class="section-sub">Eine umwelt- und wirtschaftsgeschichtliche Hintergrundanalyse zur Abholzung und ihren Konsequenzen.</div>
-      <div class="lese-text"><p>Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Abholzung</span> ist 2026 keine Schlagzeile mehr — sie ist ein chronisches Symptom der Industriegesellschaft. Etwa 4,7 Millionen Hektar Wald gingen 2023 weltweit verloren, eine Fläche, die fast der Schweiz entspricht (Global Forest Watch Bericht 2024). Über die Hälfte davon entfiel auf den tropischen Gürtel — Brasilien, Indonesien, Demokratische Republik Kongo, Bolivien. In den letzten 30 Jahren hat die Erde nach FAO-Schätzung etwa zehn Prozent ihrer Waldfläche eingebüßt; die Entwaldung verlangsamt sich politisch dort, wo wirtschaftliche Anreize geändert wurden — etwa in Costa Rica, das nach drei Jahrzehnten Aufforstungsprogramm seine Waldbedeckung von 21 Prozent (1987) auf 60 Prozent (2024) verdoppelte.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Abholzung</span> ist 2026 keine Schlagzeile mehr — sie ist ein chronisches Symptom der Industriegesellschaft. Etwa 4,7 Millionen Hektar Wald gingen 2023 weltweit verloren, eine Fläche, die größer ist als die Schweiz (Global Forest Watch Bericht 2024). Über die Hälfte davon entfiel auf den tropischen Gürtel — Brasilien, Indonesien, Demokratische Republik Kongo, Bolivien. In den letzten 30 Jahren hat die Erde nach FAO-Schätzung etwa zehn Prozent ihrer Waldfläche eingebüßt; die Entwaldung verlangsamt sich politisch dort, wo wirtschaftliche Anreize geändert wurden — etwa in Costa Rica, das nach drei Jahrzehnten Aufforstungsprogramm seine Waldbedeckung von 21 Prozent (1987) auf 60 Prozent (2024) fast verdreifachte.</p>
 
 <h3>Brasilien — der Amazonas im Spiegel der Politik</h3>
-<p>Der Amazonas ist der größte zusammenhängende <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Regenwald</span> der Welt — etwa 5,5 Millionen Quadratkilometer, davon 60 Prozent in Brasilien. Seit 1970 wurden hier rund 18 Prozent der ursprünglichen Waldfläche zerstört, eine Fläche größer als Frankreich. Die Entwaldungs-Rate folgt dem politischen Pendel: Unter Lula da Silva (2003-2010) sank sie um 80 Prozent durch Satellitenüberwachung und Strafverfolgung. Unter Jair Bolsonaro (2019-2022) verdreifachte sie sich. Lulas zweite Präsidentschaft (seit Januar 2023) hat die Werte erneut um 50 Prozent reduziert (INPE-Satellitendaten 2024). Die brasilianische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Brandrodung</span> wird <em>queimada</em> genannt — 2024 zählten die Satelliten 38 000 Brandherde im brasilianischen Amazonas allein.</p>
+<p>Der Amazonas ist der größte zusammenhängende <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Regenwald</span> der Welt — etwa 5,5 Millionen Quadratkilometer, davon 60 Prozent in Brasilien. Seit 1970 wurden hier rund 18 Prozent der ursprünglichen Waldfläche zerstört, eine Fläche größer als Frankreich. Die Entwaldungs-Rate folgt dem politischen Pendel: Unter Lula da Silva (2003-2010) sank sie um 80 Prozent durch Satellitenüberwachung und Strafverfolgung. Unter Jair Bolsonaro (2019-2022) nahm sie um rund 70 Prozent zu. Lulas zweite Präsidentschaft (seit Januar 2023) hat die Werte erneut um 50 Prozent reduziert (INPE-Satellitendaten 2024). Die brasilianische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Brandrodung</span> wird <em>queimada</em> genannt — 2024 zählten die Satelliten rund 140 000 Brandherde im brasilianischen Amazonas allein.</p>
 
 <h3>Indonesien — Palmöl und die Borneo-Tropen</h3>
-<p>Eine zweite Schwerregion ist Südostasien. Indonesien hat seit 1900 etwa 72 Prozent seiner ursprünglichen Waldbedeckung verloren — vor allem auf Sumatra und Borneo. Treiber: Palmöl-Plantagen. Indonesien produziert 60 Prozent des weltweiten Palmöls, das in zwei von drei Supermarkt-Produkten steckt — von Schokolade über Kosmetik bis zu Bio-Diesel. Die Konsequenz: Die Lebensräume von Sumatra-Tiger (verbleibend ca. 400 Individuen), Sumatra-Orang-Utan (ca. 14 000) und Borneo-Orang-Utan (ca. 100 000) schrumpfen jährlich um zwei bis drei Prozent. Das EU-Entwaldungsgesetz (EUDR), in Kraft seit 30. Dezember 2025, verbietet Importe von Palmöl, Kakao, Kaffee, Holz und Soja, deren Anbau auf nach 2020 entwaldeten Flächen erfolgte — die erste Industrieländer-Regulierung dieser Art weltweit.</p>
+<p>Eine zweite Schwerregion ist Südostasien. Indonesien hat seit 1900 etwa 72 Prozent seiner ursprünglichen Waldbedeckung verloren — vor allem auf Sumatra und Borneo. Treiber: Palmöl-Plantagen. Indonesien produziert 60 Prozent des weltweiten Palmöls, das in zwei von drei Supermarkt-Produkten steckt — von Schokolade über Kosmetik bis zu Bio-Diesel. Die Konsequenz: Die Lebensräume von Sumatra-Tiger (verbleibend ca. 400 Individuen), Sumatra-Orang-Utan (ca. 14 000) und Borneo-Orang-Utan (ca. 100 000) schrumpfen jährlich um zwei bis drei Prozent. Das EU-Entwaldungsgesetz (EUDR), das ab dem 30. Dezember 2026 angewendet wird, verbietet Importe von Palmöl, Kakao, Kaffee, Holz und Soja, deren Anbau auf nach 2020 entwaldeten Flächen erfolgte — die erste Industrieländer-Regulierung dieser Art weltweit.</p>
 
 <h3>Die Treiber der Abholzung</h3>
 <p>Die FAO listet vier Haupttreiber globaler Entwaldung: Erstens die kommerzielle Landwirtschaft (Soja, Rinder, Palmöl, Kakao) — verantwortlich für rund 70 Prozent der tropischen Abholzung. Zweitens die Subsistenz-Landwirtschaft armer Familien — vor allem in Afrika südlich der Sahara. Drittens der Holzhandel — legal wie illegal. Viertens Infrastruktur — Straßen, Staudämme, Bergbau. Eine fünfte, oft unterschätzte Ursache ist die globale Nachfrage: Wo immer die Verbraucher in Europa, Nordamerika oder China nach billigem Rindfleisch, billigem Palmöl, billigem Tropenholz fragen, entstehen die Anreize zur Rodung tausende Kilometer entfernt.</p>
 
 <h3>Die Folgen — von Klima bis Hochwasser</h3>
-<p>Die Konsequenzen sind dramatisch. Erstens: Klimawandel. Wälder speichern weltweit etwa 800 Milliarden Tonnen Kohlenstoff; bei der Rodung wird ein Teil davon als CO2 freigesetzt — etwa 12 Prozent der globalen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Treibhauseffekt</span>-Emissionen stammen aus Entwaldung. Zweitens: <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Artenvielfalt</span>. Tropische Regenwälder beherbergen 50-80 Prozent aller terrestrischen Tier- und Pflanzenarten; ihre Zerstörung treibt die sechste Massenaussterbe-Welle der Erdgeschichte. Drittens: Wasser-Kreislauf. Bäume verdunsten Wasser; ihre Abwesenheit reduziert lokale Niederschläge, mit Risiko von Dürren und Erdrutschen. Viertens: Indigene Völker. Im Amazonas leben über 150 Ethnien — Yanomami, Kayapó, Munduruku, Awá-Guajá. Ihre Lebensweise und Sprachen verschwinden mit dem Wald.</p>
+<p>Die Konsequenzen sind dramatisch. Erstens: Klimawandel. Wälder speichern weltweit etwa 800 Milliarden Tonnen Kohlenstoff; bei der Rodung wird ein Teil davon als CO2 freigesetzt — etwa 12 Prozent der globalen Treibhausgas-Emissionen stammen aus Entwaldung. Zweitens: <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Artenvielfalt</span>. Tropische Regenwälder beherbergen 50-80 Prozent aller terrestrischen Tier- und Pflanzenarten; ihre Zerstörung treibt die sechste Massenaussterbe-Welle der Erdgeschichte. Drittens: Wasser-Kreislauf. Bäume verdunsten Wasser; ihre Abwesenheit reduziert lokale Niederschläge, mit Risiko von Dürren und Erdrutschen. Viertens: Indigene Völker. Im Amazonas leben über 150 Ethnien — Yanomami, Kayapó, Munduruku, Awá-Guajá. Ihre Lebensweise und Sprachen verschwinden mit dem Wald.</p>
 
 <h3>Lichtblicke und Initiativen</h3>
-<p>Es gibt auch Erfolge. Costa Rica gilt als <em>Wald-Wunder</em> — durch Subventionen für Waldbesitzer und Kakao-Agroforst hat das Land seit den 1990ern wieder mehr Wald als vor 50 Jahren. Das Bonn Challenge-Programm, 2011 in Bonn beschlossen, hat sich zum Ziel gesetzt, 350 Millionen Hektar degradierter Flächen weltweit bis 2030 wieder aufzuforsten — bis Anfang 2026 sind 230 Millionen Hektar versprochen, 130 Millionen umgesetzt. Auch in Deutschland nimmt die Waldfläche seit den 1950ern zu; das deutsche Bundeswaldgesetz von 1975 verlangt: Wer einen Wald rodet, muss eine gleich große Fläche aufforsten. Der deutsche Wald deckt heute 32 Prozent der Landesfläche.</p>
+<p>Es gibt auch Erfolge. Costa Rica gilt als <em>Wald-Wunder</em> — durch Subventionen für Waldbesitzer und Kakao-Agroforst hat das Land seit den 1990ern wieder mehr Wald als vor 50 Jahren. Das Bonn Challenge-Programm, 2011 in Bonn beschlossen, hat sich zum Ziel gesetzt, 350 Millionen Hektar degradierter Flächen weltweit bis 2030 wieder aufzuforsten — bis Anfang 2026 sind 230 Millionen Hektar versprochen, 130 Millionen umgesetzt. Auch in Deutschland nimmt die Waldfläche seit den 1950ern zu; das deutsche Bundeswaldgesetz von 1975 legt <span class="idiom idiom-ende" data-nr="14" tabindex="0" role="button">schwarz auf weiß</span> fest: Wer einen Wald rodet, muss eine gleich große Fläche aufforsten. Der deutsche Wald deckt heute 32 Prozent der Landesfläche.</p>
 
 <h3>Die ökonomische Frage</h3>
-<p>Warum hört die Abholzung trotz allem nicht auf? Weil sie sich rechnet. Eine gerodete Hektar Amazonas-Wald für Soja oder Rinderzucht bringt einem Brasilianer kurzfristig 1 000 bis 3 000 US-Dollar pro Jahr; die globalen Klima-Schäden, die diese Hektar verursacht, betragen aber 8 000 bis 20 000 US-Dollar pro Jahr (Stern-Report 2006, aktualisiert 2024). Das Problem ist klassisch: Privater Gewinn, sozialer Verlust. Lösungsansätze sind Mechanismen wie REDD+ (UN-Programm seit 2008), das tropische Länder für Waldschutz finanziell entschädigt — bisher mit gemischtem Erfolg. Erst wenn die wirtschaftlichen Anreize geändert werden, wird sich die Entwaldungs-Logik umkehren.</p>
+<p>Warum hört die Abholzung trotz allem nicht auf? Weil sie sich rechnet. Ein gerodeter Hektar Amazonas-Wald für Soja oder Rinderzucht bringt einem Brasilianer kurzfristig 1 000 bis 3 000 US-Dollar pro Jahr; die globalen Klima-Schäden, die dieser Hektar verursacht, betragen aber 8 000 bis 20 000 US-Dollar pro Jahr (Stern-Report 2006, aktualisiert 2024). Das Problem ist klassisch: Privater Gewinn, sozialer Verlust. Lösungsansätze sind Mechanismen wie REDD+ (UN-Programm seit 2008), das tropische Länder für Waldschutz finanziell entschädigt — bisher mit gemischtem Erfolg. Erst wenn die wirtschaftlichen Anreize geändert werden, wird sich die Entwaldungs-Logik umkehren.</p>
 
 <h3>Bilanz</h3>
 <p>Wälder sind nicht nur ein Klima-Werkzeug, sondern auch Heimat, Lebensraum, Lebensgrundlage. Die EU-Entwaldungs-Verordnung 2025, die Bonn Challenge, die brasilianische Wende seit 2023 zeigen: politische Steuerung wirkt, wenn sie konsequent ist. Doch die Geschwindigkeit der Zerstörung ist immer noch größer als die der Wiederherstellung. Wer 2026 ein Stück Wald sieht, sieht etwas, das in 50 Jahren möglicherweise nicht mehr da sein wird, wenn nicht jetzt umgesteuert wird. Die Wälder zu erhalten, ist nicht nur ökologische Nostalgie — es ist eine der zentralen Investitionen in das, was eine Zivilisation in der zweiten Hälfte des 21. Jahrhunderts überleben lässt.</p></div>
@@ -826,7 +854,9 @@ var satzbauData = [
     valid: [['Naturschutzgebiete', 'sichern', 'das', 'Überleben', 'seltener', 'Arten', ',', 'indem', 'sie', 'Jagd', 'und', 'Rodung', 'streng', 'begrenzen']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌳 the deforestation", "artikel": "die", "de": "Abholzung", "plural": "Abholzungen"}, {"id": 2, "type": "n", "en": "🌧️ the rainforest", "artikel": "der", "de": "Regenwald", "plural": "Regenwälder"}, {"id": 3, "type": "n", "en": "🦋 the biodiversity", "artikel": "die", "de": "Artenvielfalt", "plural": "–"}, {"id": 4, "type": "n", "en": "🔥 the slash-and-burn", "artikel": "die", "de": "Brandrodung", "plural": "Brandrodungen"}, {"id": 5, "type": "n", "en": "🌡️ the greenhouse effect", "artikel": "der", "de": "Treibhauseffekt", "plural": "–"}, {"id": 6, "type": "n", "en": "🌿 the ecosystem", "artikel": "das", "de": "Ökosystem", "plural": "Ökosysteme"}, {"id": 7, "type": "n", "en": "🛡️ the nature reserve", "artikel": "das", "de": "Naturschutzgebiet", "plural": "Naturschutzgebiete"}, {"id": 8, "type": "n", "en": "🌾 the agriculture", "artikel": "die", "de": "Landwirtschaft", "plural": "–"}, {"id": 9, "type": "n", "en": "🐅 the wild animal", "artikel": "das", "de": "Wildtier", "plural": "Wildtiere"}, {"id": 10, "type": "n", "en": "🌴 the palm oil", "artikel": "das", "de": "Palmöl", "plural": "–"}, {"id": 11, "type": "adj", "en": "⚠️ threatened", "artikel": "", "de": "bedroht", "plural": "–"}, {"id": 12, "type": "adj", "en": "♾️ inconceivable", "artikel": "", "de": "unbegreiflich", "plural": "–"}, {"id": 13, "type": "v", "en": "🪓 to clear (forest)", "artikel": "", "de": "roden", "plural": "–"}, {"id": 14, "type": "v", "en": "🌍 to harm / damage", "artikel": "", "de": "schaden", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌳 the deforestation", "artikel": "die", "de": "Abholzung", "plural": "Abholzungen"}, {"id": 2, "type": "n", "en": "🌧️ the rainforest", "artikel": "der", "de": "Regenwald", "plural": "Regenwälder"}, {"id": 3, "type": "n", "en": "🦋 the biodiversity", "artikel": "die", "de": "Artenvielfalt", "plural": "–"}, {"id": 4, "type": "n", "en": "🔥 the slash-and-burn", "artikel": "die", "de": "Brandrodung", "plural": "Brandrodungen"}, {"id": 5, "type": "n", "en": "🌡️ the greenhouse effect", "artikel": "der", "de": "Treibhauseffekt", "plural": "–"}, {"id": 6, "type": "n", "en": "🌿 the ecosystem", "artikel": "das", "de": "Ökosystem", "plural": "Ökosysteme"}, {"id": 7, "type": "n", "en": "🛡️ the nature reserve", "artikel": "das", "de": "Naturschutzgebiet", "plural": "Naturschutzgebiete"}, {"id": 8, "type": "n", "en": "🌾 the agriculture", "artikel": "die", "de": "Landwirtschaft", "plural": "–"}, {"id": 9, "type": "n", "en": "🐅 the wild animal", "artikel": "das", "de": "Wildtier", "plural": "Wildtiere"}, {"id": 10, "type": "n", "en": "🌴 the palm oil", "artikel": "das", "de": "Palmöl", "plural": "–"}, {"id": 11, "type": "adj", "en": "⚠️ threatened", "artikel": "", "de": "bedroht", "plural": "–"}, {"id": 12, "type": "adj", "en": "♾️ inconceivable", "artikel": "", "de": "unbegreiflich", "plural": "–"}, {"id": 13, "type": "v", "en": "🪓 to clear (forest)", "artikel": "", "de": "roden", "plural": "–"}, {"id": 14, "type": "v", "en": "🌍 to harm / damage", "artikel": "", "de": "schaden", "plural": "–"}
+ ,{"id": "rw14", "type": "p", "en": "💬 in black and white", "de": "schwarz auf weiß", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3014SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1776,6 +1806,7 @@ var SP_DATA = [
   ],
   "loesung": "schaden"
  }
+ ,{"cue": "💬 in black and white", "luecke": "", "ok": ["schwarz|weiß"], "loesung": "schwarz auf weiß (schriftlich, als sicherer Beweis)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1949,6 +1980,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 14, "grundform": "schwarz auf weiß", "bedeutung": "schriftlich, als sicherer Beweis", "bild": "Schwarze Schrift auf weißem Papier.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Das möchte ich bitte schwarz auf weiß haben."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

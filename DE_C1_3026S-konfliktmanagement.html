@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,13 +646,14 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Friedrich Glasl bis zum Harvard-Konzept — Eine Geschichte der Konfliktbearbeitung</div>
       <div class="section-sub">Eine sozial- und organisationspsychologische Hintergrundanalyse zum Konflikt und seinen Lösungsstrategien.</div>
-      <div class="lese-text"><p>Wer in einer Organisation arbeitet, kennt sie: die kleinen und großen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Konflikt</span>e des beruflichen Alltags. Ein Kollege, der dauernd zu spät kommt. Eine Vorgesetzte, die kritische Rückmeldung als persönlichen Angriff versteht. Ein Team, das sich seit Wochen über die richtige Strategie streitet. Konflikte sind unvermeidbar — und sie sind nicht nur Störfälle, sondern oft notwendige Reibungen, aus denen Innovation, Klärung und Wachstum entstehen können. Doch ohne professionelle Bearbeitung eskalieren sie. Die letzten 80 Jahre haben deshalb eine reiche Disziplin der Konfliktforschung hervorgebracht — von Kurt Lewins Gruppendynamik bis zur deutschen Mediationsgesetzgebung 2012.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wer in einer Organisation arbeitet, kennt sie: die kleinen und großen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Konflikt</span>e des beruflichen Alltags. Ein Kollege, der dauernd zu spät kommt. Eine Vorgesetzte, die kritische Rückmeldung als persönlichen Angriff versteht. Ein Team, dessen Mitglieder sich immer wieder wegen der richtigen Strategie <span class="idiom idiom-ende" data-nr="32" tabindex="0" role="button">in die Haare geraten</span>. Konflikte sind unvermeidbar — und sie sind nicht nur Störfälle, sondern oft notwendige Reibungen, aus denen Innovation, Klärung und Wachstum entstehen können. Doch ohne professionelle Bearbeitung eskalieren sie. Die letzten 80 Jahre haben deshalb eine reiche Disziplin der Konfliktforschung hervorgebracht — von Kurt Lewins Gruppendynamik bis zur deutschen Mediationsgesetzgebung 2012.</p>
 
 <h3>Kurt Lewin und die Gruppendynamik</h3>
-<p>Die wissenschaftliche Konfliktforschung beginnt 1947 mit Kurt Lewin (1890-1947), einem aus Berlin emigrierten Sozialpsychologen. In seinem Massachusetts Institute of Technology gründete er das <em>Research Center for Group Dynamics</em>; sein posthum 1948 erschienenes Buch <em>Resolving Social Conflicts</em> wurde Standardwerk. Lewin beschrieb Konflikte als Folge inkompatibler Kraftfelder; er entwickelte die berühmten Drei-Phasen-Veränderungsmodelle (<em>unfreeze, change, refreeze</em>) und die Idee der T-Gruppen (Trainingsgruppen) — Selbsterfahrung in Gruppen, um die eigene Konfliktdynamik wahrzunehmen. Seine Schüler — Leon Festinger, Stanley Schachter, Morton Deutsch — bauten daraus die moderne Sozialpsychologie auf.</p>
+<p>Die wissenschaftliche Konfliktforschung beginnt 1947 mit Kurt Lewin (1890-1947), einem aus Berlin emigrierten Sozialpsychologen. Am Massachusetts Institute of Technology gründete er das <em>Research Center for Group Dynamics</em>; sein posthum 1948 erschienenes Buch <em>Resolving Social Conflicts</em> wurde Standardwerk. Lewin beschrieb Konflikte als Folge inkompatibler Kraftfelder; er entwickelte das berühmte Drei-Phasen-Modell der Veränderung (<em>unfreeze, change, refreeze</em>) und die Idee der T-Gruppen (Trainingsgruppen) — Selbsterfahrung in Gruppen, um die eigene Konfliktdynamik wahrzunehmen. Seine Schüler — Leon Festinger, Stanley Schachter, Morton Deutsch — bauten daraus die moderne Sozialpsychologie auf.</p>
 
 <h3>Friedrich Glasl und die <em>9 Stufen der Eskalation</em></h3>
-<p>Das wichtigste Werkzeug zur Diagnose von Konflikten stammt aus Österreich. Friedrich Glasl, ein in Hamburg geborener und in Salzburg arbeitender Konfliktforscher, publizierte 1980 sein <em>Konfliktmanagement</em>. Sein 9-Stufen-Modell der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Eskalation</span> ist heute Standardwissen jedes Personalreferats. Die Stufen 1-3 (Win-Win-Phase): Verhärtung der Standpunkte → Polarisierung in Wort und Handlung → Taten statt Worte. Die Stufen 4-6 (Win-Lose-Phase): Sorge um Image und Koalitionsbildung → Gesichtsverlust → Drohstrategien. Die Stufen 7-9 (Lose-Lose-Phase): begrenzte Vernichtungsschläge → Zersplitterung des Gegners → gemeinsam in den Abgrund. Wichtige These: In den ersten drei Stufen können Parteien selbst lösen; in 4-6 brauchen sie Mediation; in 7-9 nur noch Gerichte oder Trennung. Die Stufen-Diagnose erlaubt die richtige Intervention — und das ist der praktische Wert des Modells.</p>
+<p>Das wichtigste Werkzeug zur Diagnose von Konflikten stammt aus Österreich. Friedrich Glasl, ein in Wien geborener und in Salzburg arbeitender Konfliktforscher, publizierte 1980 sein <em>Konfliktmanagement</em>. Sein 9-Stufen-Modell der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Eskalation</span> ist heute Standardwissen jedes Personalreferats. Die Stufen 1-3 (Win-Win-Phase): Verhärtung der Standpunkte → Polarisierung in Wort und Handlung → Taten statt Worte. Die Stufen 4-6 (Win-Lose-Phase): Sorge um Image und Koalitionsbildung → Gesichtsverlust → Drohstrategien. Die Stufen 7-9 (Lose-Lose-Phase): begrenzte Vernichtungsschläge → Zersplitterung des Gegners → gemeinsam in den Abgrund. Wichtige These: In den ersten drei Stufen können die Parteien den Konflikt selbst lösen; in 4-6 brauchen sie Mediation; in 7-9 nur noch Gerichte oder Trennung. Die Stufen-Diagnose erlaubt die richtige Intervention — und das ist der praktische Wert des Modells.</p>
 
 <h3>Das Harvard-Konzept 1981</h3>
 <p>Wenige Monate nach Glasl publizierten Roger Fisher und William Ury (Harvard Negotiation Project) ihr Werk <em>Getting to Yes</em>. Das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Harvard-Konzept</span> formuliert vier Prinzipien für jede Verhandlung. Erstens: Trenne die Person von der Sache. Zweitens: Verhandle Interessen statt Positionen — Beispiel: Zwei Schwestern streiten um eine Orange (Position); Schwester A will Saft (Interesse), Schwester B die Schale für einen Kuchen (Interesse) — beide Interessen sind kompatibel. Drittens: Suche Optionen mit beidseitigem Vorteil (<em>win-win</em>). Viertens: Wende objektive Kriterien an. Das Harvard-Konzept hat sich seit 1981 weltweit als Verhandlungs-Standard durchgesetzt — von Friedensvermittlung in Nordirland (Mitchell-Verhandlungen 1998) bis zu Tarifverhandlungen in deutschen Konzernen.</p>
@@ -634,13 +662,13 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Eine dritte einflussreiche Schule kommt vom amerikanischen Psychologen Marshall Rosenberg (1934-2015). Aus Detroit, Schüler von Carl Rogers, entwickelte er ab 1963 die <em>Nonviolent Communication</em> (NVC, deutsch: GFK). Vier Schritte: Beobachtung statt Bewertung — <em>Du bist immer zu spät</em> wird zu <em>Du bist diese Woche dreimal nach 9 Uhr gekommen</em>. Gefühl statt Vorwurf — <em>Das ärgert mich</em> wird zu <em>Ich fühle mich frustriert</em>. Bedürfnis ausdrücken — <em>Mir ist Verlässlichkeit wichtig</em>. Bitte formulieren — <em>Würdest du mir kurz Bescheid geben, wenn du später kommst?</em> Die GFK ist im Schulwesen, im Gefängnisbereich, in Friedensmissionen weltweit verbreitet; allein das Hauptbuch <em>Gewaltfreie Kommunikation</em> ist in 35 Sprachen erschienen.</p>
 
 <h3>Schulz von Thuns Vier-Ohren-Modell</h3>
-<p>Im selben Jahr 1981 wie Fisher und Ury publizierte Friedemann Schulz von Thun (Hamburg) <em>Miteinander reden</em>. Sein <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Vier-Ohren-Modell</span> ist im deutschsprachigen Raum das wahrscheinlich bekannteste Kommunikationsmodell. Jede Botschaft hat vier Seiten: Sachinhalt (worüber informiere ich?), Selbstkundgabe (was sage ich über mich?), Beziehungshinweis (was halte ich von dir?), Appell (was möchte ich erreichen?). Wenn die Frau zum Mann sagt <em>Da ist eine grüne Ampel</em>, kann der Mann es vier-fach hören: Information, Selbstkundgabe (sie sieht), Beziehung (sie traut mir nicht), Appell (fahr los!). Konflikte entstehen oft, weil Sender und Empfänger unterschiedliche Ohren-Kanäle aktivieren. Das Modell ist kein theoretisches Werkzeug — es ist ein Diagnose-Filter, der binnen Minuten Klarheit schafft.</p>
+<p>Im selben Jahr 1981 wie Fisher und Ury publizierte Friedemann Schulz von Thun (Hamburg) <em>Miteinander reden</em>. Sein <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Vier-Ohren-Modell</span> ist im deutschsprachigen Raum das wahrscheinlich bekannteste Kommunikationsmodell. Jede Botschaft hat vier Seiten: Sachinhalt (worüber informiere ich?), Selbstkundgabe (was sage ich über mich?), Beziehungshinweis (was halte ich von dir?), Appell (was möchte ich erreichen?). Wenn die Frau zum Mann sagt <em>Da ist eine grüne Ampel</em>, kann der Mann es vierfach hören: Information, Selbstkundgabe (sie sieht), Beziehung (sie traut mir nicht), Appell (fahr los!). Konflikte entstehen oft, weil Sender und Empfänger unterschiedliche Ohren-Kanäle aktivieren. Das Modell ist kein theoretisches Werkzeug — es ist ein Diagnose-Filter, der binnen Minuten Klarheit schafft.</p>
 
 <h3>Das Mediationsgesetz 2012</h3>
-<p>Der politische Reflex auf diese theoretischen Errungenschaften kam in Deutschland 2012. Das Mediationsgesetz vom 21. Juli 2012 (umsetzend die EU-Mediationsrichtlinie 2008/52/EG) regelte erstmals den rechtlichen Rahmen der außergerichtlichen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mediation</span>. Mediatoren müssen mindestens 120 Stunden Ausbildung nachweisen; sie sind zur Verschwiegenheit verpflichtet; das Verfahren ist freiwillig und endet, wenn eine Partei aussteigt. In Deutschland gibt es 2026 etwa 18 000 ausgebildete Mediatoren (BMV-Schätzung); die häufigsten Anwendungsbereiche sind Familienmediation (Trennung, Sorgerecht), Wirtschaftsmediation (Gesellschafterstreit, Kündigungen) und Nachbarschafts­konflikte. Die Wirtschaftlichkeit ist beeindruckend: Eine Mediation kostet 1 500 bis 5 000 Euro, ein vergleichbares Gerichtsverfahren 50 000 bis 500 000 Euro.</p>
+<p>Der politische Reflex auf diese theoretischen Errungenschaften kam in Deutschland 2012. Das Mediationsgesetz vom 21. Juli 2012 (umsetzend die EU-Mediationsrichtlinie 2008/52/EG) regelte erstmals den rechtlichen Rahmen der außergerichtlichen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mediation</span>. Zertifizierte Mediatoren müssen mindestens 130 Stunden Ausbildung nachweisen; sie sind zur Verschwiegenheit verpflichtet; das Verfahren ist freiwillig und endet, wenn eine Partei aussteigt. In Deutschland gibt es 2026 etwa 18 000 ausgebildete Mediatoren (BMV-Schätzung); die häufigsten Anwendungsbereiche sind Familienmediation (Trennung, Sorgerecht), Wirtschaftsmediation (Gesellschafterstreit, Kündigungen) und Nachbarschafts­konflikte. Die Wirtschaftlichkeit ist beeindruckend: Eine Mediation kostet 1 500 bis 5 000 Euro, ein vergleichbares Gerichtsverfahren 50 000 bis 500 000 Euro.</p>
 
 <h3>Aleida Assmann und die deutsche Streitkultur</h3>
-<p>Eine zweite Dimension des Konfliktmanagements ist die gesellschaftliche. Die deutsche <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Streitkultur</span> hat sich seit den 1990er-Jahren wesentlich verändert. Kulturwissenschaftlerin Aleida Assmann beschreibt in <em>Wir und der Westen</em> (2018), wie politische Konflikte sich seither verschoben haben: weniger Klassenkampf, mehr Identitätspolitik; weniger sachliche Disputation, mehr emotionale Polarisierung; weniger eintauchende Diskussion, mehr verkürzte Tweet-Kämpfe. Die Hertie School in Berlin gründete 2025 ein <em>Conflict Lab</em> — ein interdisziplinäres Forschungszentrum, das KI-gestützte Mediations-Tools für gesellschaftliche Konflikte entwickelt. Das Bundesjustizministerium veröffentlichte im November 2025 einen Leitfaden zur <em>digitalen Mediation</em>: Plattformen, auf denen Konfliktparteien strukturiert moderiert werden — ein Werkzeug für die zunehmend digitale Konfliktlandschaft.</p>
+<p>Eine zweite Dimension des Konfliktmanagements ist die gesellschaftliche. Die deutsche <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Streitkultur</span> hat sich seit den 1990er-Jahren wesentlich verändert. Viele Beobachter beschreiben, wie politische Konflikte sich seither verschoben haben: weniger Klassenkampf, mehr Identitätspolitik; weniger sachliche Disputation, mehr emotionale Polarisierung; weniger eintauchende Diskussion, mehr verkürzte Tweet-Kämpfe. Zugleich wächst das Angebot digitaler Mediation: Plattformen, auf denen Gespräche zwischen Konfliktparteien strukturiert moderiert werden — ein Werkzeug für die zunehmend digitale Konfliktlandschaft.</p>
 
 <h3>Konfliktarten — Sachebene, Beziehungsebene, Wertekonflikt</h3>
 <p>Eine taxonomische Unterscheidung hilft bei der Diagnose. Konflikte auf der Sachebene betreffen das <em>Was</em>: unterschiedliche Fakten, Strategien, Methoden. Sie sind durch Recherche, Daten, Argumente lösbar. Konflikte auf der Beziehungsebene betreffen das <em>Wie</em> der Zusammenarbeit: Vertrauen, Fairness, Wertschätzung. Sie sind durch Kommunikation und manchmal Mediation lösbar. Wertekonflikte betreffen das <em>Wofür</em> — grundsätzliche Ziele und Werte. Sie sind oft nicht lösbar, sondern nur durch Trennung oder Akzeptanz von Differenz behandelbar. Friedrich Glasl wies früh darauf hin: Wer einen Wertekonflikt mit Sach-Argumenten lösen will, eskaliert ihn — und wer einen Sach-Konflikt mit Wert-Argumenten lösen will, polarisiert.</p>
@@ -832,7 +860,9 @@ var satzbauData = [
     valid: [['Schulz', 'von', 'Thuns', 'Vier-Ohren-Modell', 'erschien', '1981', ',', 'das', 'jede', 'Nachricht', 'auf', 'vier', 'Ebenen', 'deutet']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "⚔️ the conflict", "artikel": "der", "de": "Konflikt", "plural": "Konflikte"}, {"id": 2, "type": "n", "en": "🧘 the mediation", "artikel": "die", "de": "Mediation", "plural": "Mediationen"}, {"id": 3, "type": "n", "en": "📈 the escalation", "artikel": "die", "de": "Eskalation", "plural": "Eskalationen"}, {"id": 4, "type": "n", "en": "📉 the de-escalation", "artikel": "die", "de": "Deeskalation", "plural": "Deeskalationen"}, {"id": 5, "type": "n", "en": "🌳 the conflict level", "artikel": "die", "de": "Konfliktebene", "plural": "Konfliktebenen"}, {"id": 6, "type": "n", "en": "🤝 the compromise", "artikel": "der", "de": "Kompromiss", "plural": "Kompromisse"}, {"id": 7, "type": "n", "en": "🌐 the negotiation", "artikel": "die", "de": "Verhandlung", "plural": "Verhandlungen"}, {"id": 8, "type": "n", "en": "💬 the negotiation method", "artikel": "das", "de": "Harvard-Konzept", "plural": "–"}, {"id": 9, "type": "n", "en": "🧊 the iceberg model", "artikel": "das", "de": "Eisbergmodell", "plural": "–"}, {"id": 10, "type": "n", "en": "🌍 the culture of disagreement", "artikel": "die", "de": "Streitkultur", "plural": "–"}, {"id": 11, "type": "adj", "en": "😨 sensitive", "artikel": "", "de": "sensibel", "plural": "–"}, {"id": 12, "type": "adj", "en": "⚖️ neutral", "artikel": "", "de": "neutral", "plural": "–"}, {"id": 13, "type": "v", "en": "🤝 to mediate", "artikel": "", "de": "vermitteln", "plural": "–"}, {"id": 14, "type": "v", "en": "🌬️ to de-escalate", "artikel": "", "de": "deeskalieren", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "⚔️ the conflict", "artikel": "der", "de": "Konflikt", "plural": "Konflikte"}, {"id": 2, "type": "n", "en": "🧘 the mediation", "artikel": "die", "de": "Mediation", "plural": "Mediationen"}, {"id": 3, "type": "n", "en": "📈 the escalation", "artikel": "die", "de": "Eskalation", "plural": "Eskalationen"}, {"id": 4, "type": "n", "en": "📉 the de-escalation", "artikel": "die", "de": "Deeskalation", "plural": "Deeskalationen"}, {"id": 5, "type": "n", "en": "🌳 the conflict level", "artikel": "die", "de": "Konfliktebene", "plural": "Konfliktebenen"}, {"id": 6, "type": "n", "en": "🤝 the compromise", "artikel": "der", "de": "Kompromiss", "plural": "Kompromisse"}, {"id": 7, "type": "n", "en": "🌐 the negotiation", "artikel": "die", "de": "Verhandlung", "plural": "Verhandlungen"}, {"id": 8, "type": "n", "en": "💬 the negotiation method", "artikel": "das", "de": "Harvard-Konzept", "plural": "–"}, {"id": 9, "type": "n", "en": "🧊 the iceberg model", "artikel": "das", "de": "Eisbergmodell", "plural": "–"}, {"id": 10, "type": "n", "en": "🌍 the culture of disagreement", "artikel": "die", "de": "Streitkultur", "plural": "–"}, {"id": 11, "type": "adj", "en": "😨 sensitive", "artikel": "", "de": "sensibel", "plural": "–"}, {"id": 12, "type": "adj", "en": "⚖️ neutral", "artikel": "", "de": "neutral", "plural": "–"}, {"id": 13, "type": "v", "en": "🤝 to mediate", "artikel": "", "de": "vermitteln", "plural": "–"}, {"id": 14, "type": "v", "en": "🌬️ to de-escalate", "artikel": "", "de": "deeskalieren", "plural": "–"}
+ ,{"id": "rw32", "type": "p", "en": "💬 to get into an argument", "de": "sich in die Haare geraten", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3026SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1782,6 +1812,7 @@ var SP_DATA = [
   ],
   "loesung": "deeskalieren"
  }
+ ,{"cue": "💬 to get into an argument", "luecke": "", "ok": ["gerat|haare", "gerät|haare", "geriet|haare"], "loesung": "sich in die Haare geraten (sich streiten)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1955,6 +1986,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 32, "grundform": "sich in die Haare geraten", "bedeutung": "sich streiten", "bild": "Im Streit packt man sich an den Haaren.", "register_text": "💬 Im Gespräch – Besprechung, Kollegen, lockere Mail", "hinweis": "", "beispiel": "Die beiden Abteilungsleiter geraten sich ständig in die Haare."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -620,19 +647,20 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Hopi-Tempus zur Genderdebatte — wie Sprache unser Denken prägt</div>
       <div class="section-sub">Eine sprachwissenschaftlich-soziolinguistische Hintergrundanalyse zur Macht der Worte.</div>
-      <div class="lese-text"><p>Wenn ein Politiker von einer <em>Flüchtlingswelle</em> spricht, hört man Bedrohung mit; spricht er hingegen von <em>Schutzsuchenden</em>, hört man Verantwortung. Wenn ein Konzern von einem <em>Stellen­abbau</em> redet, klingt das anders als <em>Kündigungswelle</em>. Wenn die Polizei von einer <em>Demonstration</em> spricht oder von einem <em>Auflauf</em>, ändern sich nicht nur Wörter, sondern Wahrnehmungen. Sprache ist nicht bloß ein Werkzeug zur Beschreibung der Welt — sie ist ein Werkzeug, mit dem wir Welt strukturieren, bewerten, manchmal manipulieren. Diese Einsicht teilt die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Linguistik</span> seit über hundert Jahren; sie ist heute aktueller denn je.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wenn ein Politiker von einer <em>Flüchtlingswelle</em> spricht, hört man Bedrohung mit; spricht er hingegen von <em>Schutzsuchenden</em>, hört man Verantwortung. Wenn ein Konzern von einem <em>Stellen­abbau</em> redet, klingt das anders als <em>Kündigungswelle</em>. Wenn die Polizei von einer <em>Demonstration</em> spricht oder von einem <em>Auflauf</em>, ändern sich nicht nur Wörter, sondern Wahrnehmungen. Sprache ist nicht bloß ein Werkzeug zur Beschreibung der Welt — sie ist ein Werkzeug, mit dem wir Welt strukturieren, bewerten, manchmal manipulieren. Diese Einsicht teilt die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Linguistik</span> seit über hundert Jahren; sie ist heute aktueller denn je.</p>
 
 <h3>Die Sapir-Whorf-Hypothese — Sprache prägt Denken</h3>
 <p>Die zentrale Theorie zum Verhältnis von Sprache und Denken stammt von zwei amerikanischen Linguisten: Edward Sapir (1884–1939) und seinem Schüler Benjamin Lee Whorf (1897–1941). In den 1920ern und 30ern formulierten sie die <em>linguistische Relativität</em>: Verschiedene Sprachen prägen verschiedene Denkmuster. Whorf, ein Versicherungs­ingenieur und Hobby-Linguist, untersuchte indigene Sprachen wie das Hopi und behauptete: Diese Sprachen kennen kein Tempussystem wie das Englische, also denken Hopi-Sprecher Zeit anders. Die starke Form dieser These — Sprache <em>determiniert</em> Denken — gilt heute als widerlegt; die schwache Form — Sprache <em>beeinflusst</em> Denken — ist empirisch gut belegt. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sapir-Whorf-Hypothese</span> wurde lange als Relikt belächelt, ist aber seit der kognitiven Wende der 1980er wieder Forschungsgegenstand.</p>
 
 <h3>Lakoff und Johnson — Metaphern, in denen wir leben</h3>
-<p>1980 erschien an der University of California in Berkeley ein Buch, das die Linguistik veränderte: <em>Metaphors We Live By</em> von George Lakoff und Mark Johnson. Die These: <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Metaphern</span> sind nicht bloß sprachlicher Schmuck, sondern Denkwerkzeuge. Wenn wir <em>Argumente bauen</em>, <em>Theorien stützen</em>, <em>Standpunkte verteidigen</em> — dann nutzen wir die unbewusste Metapher <em>Argumentation = Krieg</em>. Würden wir <em>Argumentation = Tanz</em> denken, wäre die Diskussionskultur radikal anders: kooperativ statt konfrontativ. Lakoffs spätere Bücher (<em>Don't Think of an Elephant</em> 2004, <em>The Political Mind</em> 2008) übertrugen diese Einsicht auf die Politik. Republikaner und Demokraten, so Lakoff, kämpfen mit konkurrierenden Metaphern: <em>strenger Vater</em> (konservativ) versus <em>nährende Eltern</em> (progressiv). Wer das Wort wählt, gewinnt den Streit.</p>
+<p>1980 erschien an der University of California in Berkeley ein Buch, das die Linguistik veränderte: <em>Metaphors We Live By</em> von George Lakoff und Mark Johnson. Die These: <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Metaphern</span> sind nicht bloß sprachlicher Schmuck, sondern Denkwerkzeuge. Wenn wir <em>Argumente bauen</em>, <em>Theorien stützen</em>, <em>Standpunkte verteidigen</em> — dann nutzen wir die unbewusste Metapher <em>Argumentation = Krieg</em>. Würden wir <em>Argumentation = Tanz</em> denken, wäre die Diskussionskultur radikal anders: kooperativ statt konfrontativ. Lakoffs spätere Bücher (<em>Don't Think of an Elephant</em> 2004, <em>The Political Mind</em> 2008) übertrugen diese Einsicht auf die Politik. Republikaner und Demokraten, so Lakoff, kämpfen mit konkurrierenden Metaphern: <em>strenger Vater</em> (konservativ) versus <em>nährende Eltern</em> (progressiv). Wer die Begriffe wählt, <span class="idiom" data-nr="54" tabindex="0" role="button">hat</span> im Streit <span class="idiom idiom-ende" data-nr="54" tabindex="0" role="button">das letzte Wort</span>.</p>
 
 <h3>Das Stanford-Experiment 2011 — Verbrechen als Virus oder Bestie</h3>
-<p>2011 publizierten Paul Thibodeau und Lera Boroditsky von der Stanford University ein berühmt gewordenes Experiment. Probanden lasen einen kurzen Text über die Stadt Addison, in dem die Kriminalität entweder als <em>wildes Tier auf der Jagd</em> oder als <em>Virus, das die Stadt infiziert</em> beschrieben war. Die Daten waren in beiden Versionen identisch. Doch die Lösungs­vorschläge unterschieden sich dramatisch: Wer das wilde Tier las, plädierte für härteres Strafrecht, mehr Polizei, höhere Gefängnisstrafen. Wer den Virus las, sprach von Ursachenbekämpfung — Armut, Bildung, sozialer Zusammenhalt. Die Studie wurde in <em>PLoS ONE</em> publiziert und vielfach repliziert. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Wortwahl</span> bestimmt nicht nur, wie wir reden — sie bestimmt, was wir tun.</p>
+<p>2011 publizierten Paul Thibodeau und Lera Boroditsky von der Stanford University ein berühmt gewordenes Experiment. Probanden lasen einen kurzen Text über die Stadt Addison, in dem die Kriminalität entweder als <em>wildes Tier auf der Jagd</em> oder als <em>Virus, das die Stadt infiziert</em> beschrieben war. Die Daten waren in beiden Versionen identisch. Doch die Lösungs­vorschläge unterschieden sich dramatisch: Wer das wilde Tier las, plädierte für härteres Strafrecht, mehr Polizei, höhere Gefängnisstrafen. Wer das Virus las, sprach von Ursachenbekämpfung — Armut, Bildung, sozialer Zusammenhalt. Die Studie wurde in <em>PLoS ONE</em> publiziert und vielfach repliziert. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Wortwahl</span> bestimmt nicht nur, wie wir reden — sie bestimmt, was wir tun.</p>
 
 <h3>Guugu Yimithirr — wenn Himmelsrichtungen die Welt strukturieren</h3>
-<p>Eines der spektakulärsten Beispiele für sprachliche Relativität liefert die Aborigine-Sprache Guugu Yimithirr aus Nord-Queensland, Australien. Sie kennt keine Wörter für <em>links</em> oder <em>rechts</em>. Statt­dessen wird alles mit Himmelsrichtungen ausgedrückt: <em>Du hast einen Käfer auf deinem südlichen Arm</em>, <em>Bewege dich nördlich</em>, <em>Reiche mir das Buch westlich vom Stuhl</em>. Stephen Levinson (Max-Planck-Institut Nijmegen) untersucht seit 1992 Guugu-Yimithirr-Sprecher: sie haben einen kulturell bedingten Orientierungssinn, der den meisten Europäern fehlt. Sie wissen jederzeit, wo Norden ist — auch in geschlossenen Räumen, auch nachts, auch in fremden Städten. Die Sprache hat ihren Kompass quasi eingebaut. Verwandte Phänomene zeigen sich bei den Tzeltal-Maya in Mexiko und den Tenejapaner in Chiapas.</p>
+<p>Eines der spektakulärsten Beispiele für sprachliche Relativität liefert die Aborigine-Sprache Guugu Yimithirr aus Nord-Queensland, Australien. Sie kennt keine Wörter für <em>links</em> oder <em>rechts</em>. Statt­dessen wird alles mit Himmelsrichtungen ausgedrückt: <em>Du hast einen Käfer auf deinem südlichen Arm</em>, <em>Bewege dich nördlich</em>, <em>Reiche mir das Buch westlich vom Stuhl</em>. Stephen Levinson (Max-Planck-Institut Nijmegen) untersucht seit 1992 Guugu-Yimithirr-Sprecher: sie haben einen kulturell bedingten Orientierungssinn, der den meisten Europäern fehlt. Sie wissen jederzeit, wo Norden ist — auch in geschlossenen Räumen, auch nachts, auch in fremden Städten. Die Sprache hat ihren Kompass quasi eingebaut. Verwandte Phänomene zeigen sich bei den Tzeltal-Maya in Tenejapa (Chiapas, Mexiko).</p>
 
 <h3>Wie unterschiedlich wir Welt sehen</h3>
 <p>Auch zwischen den großen Weltsprachen gibt es bemerkenswerte Unterschiede. Russisch hat zwei verschiedene Wörter für <em>blau</em> — <em>siniy</em> (dunkelblau) und <em>goluboy</em> (hellblau) — und russische Sprecher unterscheiden Blautöne in psycholinguistischen Tests messbar schneller als Englisch- oder Deutschsprachige (Winawer et al., 2007). Mandarin-Chinesisch nutzt für Familien­mitglieder hochpräzise Termini: nicht <em>Tante</em>, sondern <em>jiùmā</em> (Ehefrau des mütterlichen Onkels) versus <em>shěnshen</em> (Ehefrau des väterlichen Onkels) — chinesische Sprecher rekonstruieren Familienverhältnisse schneller. Deutsch hat Komposita wie <em>Schadenfreude</em>, <em>Fernweh</em>, <em>Weltschmerz</em>, <em>Vergangenheits­bewältigung</em>, die in andere Sprachen nicht direkt übersetzbar sind — sie kapseln spezifische deutsche Denkmuster.</p>
@@ -828,7 +856,9 @@ var satzbauData = [
     valid: [['die', 'Wortwahl', 'beeinflusst', 'direkt', 'unsere', 'Wahrnehmung', 'der', 'Realität', ',', 'wie', 'zahlreiche', 'psychologische', 'Experimente', 'belegt', 'haben']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "📚 the linguistics", "artikel": "die", "de": "Linguistik", "plural": "–"}, {"id": 2, "type": "n", "en": "🔄 the metaphor", "artikel": "die", "de": "Metapher", "plural": "Metaphern"}, {"id": 3, "type": "n", "en": "🎯 the choice of words", "artikel": "die", "de": "Wortwahl", "plural": "–"}, {"id": 4, "type": "n", "en": "🧠 the thought pattern", "artikel": "das", "de": "Denkmuster", "plural": "Denkmuster"}, {"id": 5, "type": "n", "en": "🌍 the language", "artikel": "die", "de": "Sprache", "plural": "Sprachen"}, {"id": 6, "type": "n", "en": "👁️ the perception", "artikel": "die", "de": "Wahrnehmung", "plural": "Wahrnehmungen"}, {"id": 7, "type": "n", "en": "💬 the discourse", "artikel": "der", "de": "Diskurs", "plural": "Diskurse"}, {"id": 8, "type": "n", "en": "🎯 the manipulation", "artikel": "die", "de": "Manipulation", "plural": "Manipulationen"}, {"id": 9, "type": "n", "en": "🌎 the worldview", "artikel": "die", "de": "Weltsicht", "plural": "Weltsichten"}, {"id": 10, "type": "n", "en": "📜 the term, expression", "artikel": "der", "de": "Begriff", "plural": "Begriffe"}, {"id": 11, "type": "adj", "en": "📚 linguistic", "artikel": "", "de": "linguistisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "🔄 metaphorical", "artikel": "", "de": "metaphorisch", "plural": "–"}, {"id": 13, "type": "v", "en": "🎯 to characterize, shape", "artikel": "", "de": "prägen", "plural": "–"}, {"id": 14, "type": "v", "en": "👁️ to perceive", "artikel": "", "de": "wahrnehmen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "📚 the linguistics", "artikel": "die", "de": "Linguistik", "plural": "–"}, {"id": 2, "type": "n", "en": "🔄 the metaphor", "artikel": "die", "de": "Metapher", "plural": "Metaphern"}, {"id": 3, "type": "n", "en": "🎯 the choice of words", "artikel": "die", "de": "Wortwahl", "plural": "–"}, {"id": 4, "type": "n", "en": "🧠 the thought pattern", "artikel": "das", "de": "Denkmuster", "plural": "Denkmuster"}, {"id": 5, "type": "n", "en": "🌍 the language", "artikel": "die", "de": "Sprache", "plural": "Sprachen"}, {"id": 6, "type": "n", "en": "👁️ the perception", "artikel": "die", "de": "Wahrnehmung", "plural": "Wahrnehmungen"}, {"id": 7, "type": "n", "en": "💬 the discourse", "artikel": "der", "de": "Diskurs", "plural": "Diskurse"}, {"id": 8, "type": "n", "en": "🎯 the manipulation", "artikel": "die", "de": "Manipulation", "plural": "Manipulationen"}, {"id": 9, "type": "n", "en": "🌎 the worldview", "artikel": "die", "de": "Weltsicht", "plural": "Weltsichten"}, {"id": 10, "type": "n", "en": "📜 the term, expression", "artikel": "der", "de": "Begriff", "plural": "Begriffe"}, {"id": 11, "type": "adj", "en": "📚 linguistic", "artikel": "", "de": "linguistisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "🔄 metaphorical", "artikel": "", "de": "metaphorisch", "plural": "–"}, {"id": 13, "type": "v", "en": "🎯 to characterize, shape", "artikel": "", "de": "prägen", "plural": "–"}, {"id": 14, "type": "v", "en": "👁️ to perceive", "artikel": "", "de": "wahrnehmen", "plural": "–"}
+ ,{"id": "rw54", "type": "p", "en": "💬 to have the last word", "de": "das letzte Wort haben", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3064SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1778,6 +1808,7 @@ var SP_DATA = [
   ],
   "loesung": "wahrnehmen"
  }
+ ,{"cue": "💬 to have the last word", "luecke": "", "ok": ["letzt|wort"], "loesung": "das letzte Wort haben (die endgültige Entscheidung treffen; im Streit zuletzt sprechen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1951,6 +1982,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 54, "grundform": "das letzte Wort haben", "bedeutung": "die endgültige Entscheidung treffen; im Streit zuletzt sprechen", "bild": "", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "In dieser Frage hat der Vorstand das letzte Wort."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

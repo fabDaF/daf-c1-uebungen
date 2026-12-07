@@ -645,6 +645,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,8 +738,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 8848 Meter — der höchste Punkt der Erde und sein Preis</div>
       <div class="section-sub">Eine alpinistische Hintergrundanalyse zu einem Berg, der seit 1953 zum Symbol menschlicher Grenzerfahrung geworden ist — und seit den 1990er Jahren auch zum Symbol für ihre Kommerzialisierung.</div>
-      <div class="lese-text">
-        <p>‚Because it\u2019s there.‘ — Auf die Frage, warum jemand den Mount Everest besteigen wolle, gab der britische Bergsteiger George Mallory 1923 diese drei Worte zur Antwort. Wenig später, am 8. Juni 1924, verschwand er beim dritten Britischen Everest-Versuch knapp unter dem Gipfel — sein Leichnam wurde erst 1999 gefunden, ohne dass je geklärt werden konnte, ob er den Gipfel erreichte. Diese eine Geste — der unbedingte Wille, das Unmögliche zu versuchen — ist seit fast hundert Jahren das Leitmotiv des Höhenbergsteigens am höchsten Berg der Erde.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
+        <p>‚Because it’s there.‘ — Auf die Frage, warum jemand den Mount Everest besteigen wolle, gab der britische Bergsteiger George Mallory 1923 diese drei Worte zur Antwort. Wenig später, am 8. Juni 1924, verschwand er beim dritten britischen Everest-Versuch knapp unter dem Gipfel — sein Leichnam wurde erst 1999 gefunden. Ob er den Gipfel erreichte? In dieser Frage <span class="idiom" data-nr="35" tabindex="0" role="button">tappt</span> man bis heute <span class="idiom idiom-ende" data-nr="35" tabindex="0" role="button">im Dunkeln</span>. Diese eine Geste — der unbedingte Wille, das Unmögliche zu versuchen — ist seit fast hundert Jahren das Leitmotiv des Höhenbergsteigens am höchsten Berg der Erde.</p>
 
         <h3>Die Erstbesteigung 1953</h3>
         <p>Den ersten Menschen, die nachweislich oben standen, gelang das Unternehmen am 29. Mai 1953: der neuseeländische Imker Edmund <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Hillary</span> und der nepalesische Sherpa Tenzing <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Norgay</span>. Sie standen knapp 15 Minuten auf dem Gipfel, machten ein Foto Tenzings (Hillary fotografierte; ein Foto Hillarys auf dem Gipfel existiert nicht), und stiegen ab. Der Triumph wurde am 2. Juni 1953 in London veröffentlicht — am Tag der Krönung Königin Elisabeths II. Nicht zufällig: Eine britisch organisierte Expedition als Geburtsgeschenk an die neue Königin.</p>
@@ -730,10 +758,10 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Wer von Everest spricht, muss von den <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sherpas</span> sprechen. Die Sherpa sind eine ethnische Gruppe aus dem nepalesisch-tibetischen Grenzgebiet, traditionell auf Hochgebirge spezialisiert; ihre Akklimatisierungsfähigkeit (genetisch belegt) ist außergewöhnlich. Praktisch jede Everest-Expedition seit 1953 ist nur durch Sherpa-Arbeit möglich: Sie verlegen Fixseile, transportieren Lasten, retten Klienten. Sie sterben statistisch deutlich öfter als die zahlenden Bergsteiger — ein Khumbu-Lawinen-Unglück 2014 forderte 16 Sherpas auf einen Schlag. Die ethische Frage, wie viel Risiko Sherpas für vergleichsweise geringe Bezahlung auf sich nehmen, gehört zu den unbequemsten Begleitfragen der modernen Everest-Industrie.</p>
 
         <h3>2026: Wer steigt heute?</h3>
-        <p>Stand April 2026 sind insgesamt etwa 12 000 Menschen erfolgreich auf dem Everest gewesen; etwa 340 sind dabei oder beim Abstieg gestorben (die genaue Zahl variiert je nach Statistik). Die jüngste erfolgreiche Besteigerin war 13 Jahre alt; der älteste 80. Eine Frau ohne Beine. Mehrere blinde Bergsteiger. Die Diagnose, der Everest sei kein Berg mehr, sondern ein Eventpark, ist aus mancher Perspektive richtig — aus anderer falsch. Wer die richtige Saison erwischt, das richtige Wetter, die richtige körperliche Verfassung mitbringt und die finanziellen Mittel dazu, kann heute den Gipfel erreichen. Was er auf dem Gipfel findet, ist allerdings nicht mehr ‚because it\u2019s there‘ — sondern ein wartender Reihenplatz und eine seltsame Mischung aus Triumph und Banalität.</p>
+        <p>Stand April 2026 sind insgesamt etwa 12 000 Menschen erfolgreich auf dem Everest gewesen; etwa 340 sind dabei oder beim Abstieg gestorben (die genaue Zahl variiert je nach Statistik). Die jüngste erfolgreiche Besteigerin war 13 Jahre alt; der älteste 80. Eine Frau ohne Beine. Mehrere blinde Bergsteiger. Die Diagnose, der Everest sei kein Berg mehr, sondern ein Eventpark, ist aus mancher Perspektive richtig — aus anderer falsch. Wer die richtige Saison erwischt, das richtige Wetter, die richtige körperliche Verfassung mitbringt und die finanziellen Mittel dazu, kann heute den Gipfel erreichen. Was er auf dem Gipfel findet, ist allerdings nicht mehr ‚because it’s there‘ — sondern ein wartender Reihenplatz und eine seltsame Mischung aus Triumph und Banalität.</p>
 
         <h3>Bilanz: Eine Grenzerfahrung mit Kleingedrucktem</h3>
-        <p>Der Mount Everest bleibt der höchste Punkt unserer Welt. Er bleibt damit für eine bestimmte Sorte Mensch eine Sehnsuchtsadresse. Die Geschichte, die er erzählt — von Mallorys ‚because it\u2019s there‘ über Hillarys triumphalen 1953-Foto bis zu den 2019er Hillary-Step-Staus —, ist die Geschichte der Erweiterung menschlicher Möglichkeiten und ihrer gleichzeitigen Banalisierung. Wer sich heute fragt, warum jemand auf den Everest will, sollte nicht nur Mallorys Antwort hören, sondern auch das, was 73 Jahre Everest-Geschichte hinzugefügt haben: eine Antwort, die mit Verantwortung, Demut, Respekt vor den Sherpas und vor dem Berg selbst zu tun hat. Wer das nicht mitbringt, sollte nicht auf den Berg steigen — auch nicht für 90 000 Dollar.</p>
+        <p>Der Mount Everest bleibt der höchste Punkt unserer Welt. Er bleibt damit für eine bestimmte Sorte Mensch eine Sehnsuchtsadresse. Die Geschichte, die er erzählt — von Mallorys ‚because it’s there‘ über Hillarys triumphalen 1953-Foto bis zu den 2019er Hillary-Step-Staus —, ist die Geschichte der Erweiterung menschlicher Möglichkeiten und ihrer gleichzeitigen Banalisierung. Wer sich heute fragt, warum jemand auf den Everest will, sollte nicht nur Mallorys Antwort hören, sondern auch das, was 73 Jahre Everest-Geschichte hinzugefügt haben: eine Antwort, die mit Verantwortung, Demut, Respekt vor den Sherpas und vor dem Berg selbst zu tun hat. Wer das nicht mitbringt, sollte nicht auf den Berg steigen — auch nicht für 90 000 Dollar.</p>
       </div>
     </div>
   </div>
@@ -881,9 +909,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
       </div>
 
       <div class="schreib-aufgabe-karte">
-        <span class="schreib-aufgabe-nr">4</span><span class="schreib-aufgabe-titel">Mallorys ‚because it\u2019s there‘</span>
+        <span class="schreib-aufgabe-nr">4</span><span class="schreib-aufgabe-titel">Mallorys ‚because it’s there‘</span>
         <div class="schreib-aufgabe-frage">‚Weil er da ist.‘ — Mallorys berühmte Begründung von 1923. Findest du diese Antwort heute noch tragfähig — oder müsste eine moderne Bergsteigerin etwas Differenzierteres sagen, wenn sie ehrlich auf die Frage ‚Warum?‘ antwortet? Vier bis fünf Sätze.</div>
-        <textarea class="schreib-mini-textarea" data-aufgabe="4" data-titel="Mallorys ‚because it\u2019s there‘"></textarea>
+        <textarea class="schreib-mini-textarea" data-aufgabe="4" data-titel="Mallorys ‚because it’s there‘"></textarea>
         <div class="schreib-mini-footer">
           <span class="schreib-mini-meta">Wörter: <strong class="wc-4">0</strong> <span class="schreib-mini-status" id="status-4"></span></span>
           <button class="schreib-mini-btn" id="send-4" onclick="schreibSendenEinzeln(4)">📨 An Frank senden</button>
@@ -1113,6 +1141,7 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to risk one\u2019s life",                          artikel:"",    de:"riskieren",             plural:"" },
   { id:13, type:"adj", en:"breathtaking / impressive",                 artikel:"",    de:"atemberaubend",         plural:"" },
   { id:14, type:"adj", en:"experienced (mountaineer)",                  artikel:"",    de:"erfahren",              plural:"" }
+ ,{"id": "rw35", "type": "p", "en": "💬 to be in the dark", "de": "im Dunkeln tappen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2424,6 +2453,7 @@ var SP_DATA = [
   ],
   "loesung": "erfahren"
  }
+ ,{"cue": "💬 to be in the dark", "luecke": "", "ok": ["tapp|dunkeln", "getappt|dunkeln"], "loesung": "im Dunkeln tappen (etwas nicht wissen, keine Spur haben)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2597,6 +2627,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 35, "grundform": "im Dunkeln tappen", "bedeutung": "etwas nicht wissen, keine Spur haben", "bild": "Man tastet sich im Dunkeln vorwärts, ohne etwas zu sehen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Polizei tappt noch im Dunkeln."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

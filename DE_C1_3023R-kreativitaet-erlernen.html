@@ -576,6 +576,39 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+
+
+
+
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,7 +652,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Vier-Stufen-Modell bis zum Flow — Eine Wissenschaft der Kreativität</div>
       <div class="section-sub">Eine kognitions- und kulturwissenschaftliche Hintergrundanalyse zur Kreativität als Fähigkeit, die erlernbar ist.</div>
-      <div class="lese-text"><p>Kann <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Kreativität</span> erlernt werden? Bis vor 70 Jahren war die Antwort eindeutig: nein. Kreativität galt als göttliche Gabe, als <em>Genie-Funke</em>, mit dem die einen geboren werden und die anderen nicht. Diese Annahme wurde am 5. September 1950 in Pennsylvania widerlegt. Auf dem Jahreskongress der American Psychological Association hielt der Psychologe Joy Paul Guilford einen Vortrag mit dem schlichten Titel <em>Creativity</em>. Er forderte, Kreativität als messbare und erforschbare kognitive Fähigkeit zu untersuchen. Der Vortrag begründete ein neues Forschungsfeld: Die Wissenschaft der Kreativität. Heute, drei Generationen später, wissen wir: Kreativität ist erlernbar — wenn man die Methoden kennt.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Kann <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Kreativität</span> erlernt werden? Bis vor 70 Jahren war die Antwort eindeutig: nein. Kreativität galt als göttliche Gabe, als <em>Genie-Funke</em>, mit dem die einen geboren werden und die anderen nicht. Diese Annahme wurde am 5. September 1950 in Pennsylvania widerlegt. Auf dem Jahreskongress der American Psychological Association hielt der Psychologe Joy Paul Guilford einen Vortrag mit dem schlichten Titel <em>Creativity</em>. Er forderte, Kreativität als messbare und erforschbare kognitive Fähigkeit zu untersuchen. Der Vortrag begründete ein neues Forschungsfeld: Die Wissenschaft der Kreativität. Heute, drei Generationen später, wissen wir: Kreativität ist erlernbar — wenn man die Methoden kennt.</p>
 
 <h3>Wallas und die vier Phasen 1926</h3>
 <p>Lange vor Guilford hatte der englische Sozialwissenschaftler Graham Wallas in seinem Buch <em>The Art of Thought</em> (1926) ein Modell des kreativen Prozesses formuliert, das bis heute Standard ist. Er identifizierte vier Phasen. Erstens die Vorbereitung — bewusstes Sammeln von Informationen, Erlernen der Grundlagen eines Problems, Recherche. Zweitens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Inkubation</span> — das Problem ruht; das Unbewusste verbindet, kombiniert, prüft. Drittens die Erleuchtung (<em>Aha</em>-Moment) — der entscheidende Einfall taucht spontan auf, oft während Routinetätigkeiten wie Duschen oder Spazierengehen. Viertens die Verifikation — die Idee wird kritisch geprüft, ausgearbeitet, getestet. Sio und Ormerod (Liverpool 2009) haben in einer Meta-Analyse von 117 Studien empirisch bestätigt: Inkubation wirkt — Probleme, an denen man pausiert, werden besser gelöst als solche, an denen man dauergeht.</p>
@@ -628,7 +662,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Guilford brachte 1950 mit der Unterscheidung von <em>konvergentem</em> und <em>divergentem</em> Denken eine entscheidende Differenzierung. Konvergentes Denken sucht eine richtige Antwort — wie ein klassischer Schultest. Divergentes Denken sucht möglichst viele mögliche Antworten — wie eine Brainstorming-Aufgabe. Die klassische Test-Aufgabe: Nenne in 3 Minuten möglichst viele Verwendungen für einen Ziegelstein. Wer 30 Verwendungen findet — vom Hausbau über das Bügeleisen-Stützen bis zum Kunstwerk — denkt divergenter als wer 5 Verwendungen findet. Ellis Paul Torrance entwickelte 1966 daraus den TTCT-Test (Torrance Tests of Creative Thinking) — bis heute der wichtigste Kreativitätstest, eingesetzt in Schulpsychologie, Personalauswahl und Forschung.</p>
 
 <h3>Die <em>Vier-P</em>-Theorie und der Kontext</h3>
-<p>Mel Rhodes formulierte 1961 in einem Aufsatz <em>An Analysis of Creativity</em> die Vier-P-Theorie der Kreativitätsforschung — Person, Process, Product, Press. Person: Welche Persönlichkeitsmerkmale fördern Kreativität? Process: Wie verläuft kreatives Denken? Product: Was zeichnet ein kreatives Werk aus? Press: Welche Umwelt unterstützt oder hemmt Kreativität? Die letzte Dimension — die Umwelt — ist die meistunterschätzte. Studien des Center for Creative Leadership in Greensboro zeigen seit den 1990ern: Kreative Hochleistung entsteht selten in Isolation, fast immer in Communities mit Diversität, psychologischer Sicherheit und Zeit für Spiel.</p>
+<p>Mel Rhodes formulierte 1961 in einem Aufsatz <em>An Analysis of Creativity</em> die Vier-P-Theorie der Kreativitätsforschung — Person, Process, Product, Press. Person: Welche Persönlichkeitsmerkmale fördern Kreativität? Process: Wie verläuft kreatives Denken? Product: Was zeichnet ein kreatives Werk aus? Press: Welche Umwelt unterstützt oder hemmt Kreativität? Die letzte Dimension — die Umwelt — ist die meistunterschätzte; in der Praxis <span class="idiom" data-nr="89" tabindex="0" role="button">fällt</span> sie oft <span class="idiom idiom-ende" data-nr="89" tabindex="0" role="button">unter den Tisch</span>. Studien des Center for Creative Leadership in Greensboro zeigen seit den 1990ern: Kreative Hochleistung entsteht selten in Isolation, fast immer in Communities mit Diversität, psychologischer Sicherheit und Zeit für Spiel.</p>
 
 <h3>Csíkszentmihályis <em>Flow</em></h3>
 <p>Eine zweite Säule moderner Kreativitätsforschung ist das Konzept des <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Flow</span>. Der ungarisch-amerikanische Psychologe Mihály Csíkszentmihályi (1934-2021) interviewte ab 1965 Schachspieler, Bergsteiger, Maler, Tänzer und Komponisten — und identifizierte 1975 ein psychisches Phänomen, das alle teilten: völlige Konzentration auf eine Aufgabe, Verschmelzung von Handlung und Bewusstsein, verzerrtes Zeitgefühl, intrinsische Belohnung. Er nannte es Flow. Vier Bedingungen bringen ihn hervor: klare Ziele, sofortige Rückmeldung, Balance zwischen Anforderung und Können (eine Anforderung leicht über dem Niveau), Konzentrationsmöglichkeit ohne Ablenkung. Smartphones — mit ihrer permanenten Unterbrechung — sind die größte Flow-Killer-Erfindung des 21. Jahrhunderts. Cal Newports Buch <em>Deep Work</em> (2016) hat Csíkszentmihályis Erkenntnisse für Berufstätige übersetzt.</p>
@@ -646,7 +680,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Eine neue Frage stellt 2026 die KI. Generative Modelle wie GPT-4, Claude, Gemini erzeugen seit 2023 Bilder, Texte, Musik in beeindruckender Qualität. Verändert das die Definition menschlicher Kreativität? Die Antwort der Forschung ist differenziert. Boden (Sussex 2018) unterscheidet drei Arten von Kreativität: <em>kombinatorische</em> (Neukombination Bekannter), <em>explorative</em> (Erweiterung bestehender Stile), <em>transformative</em> (Erfindung neuer Stile). KI ist heute exzellent kombinatorisch und partiell explorativ — transformative Kreativität bleibt menschlich. Die Wirkung auf Kreativberufe ist 2025-2026 ambivalent: Werbeagenturen entlassen Texter, Universitäten entwickeln neue Bewertungsmaßstäbe, Studenten experimentieren mit Mensch-KI-Co-Creativity. Klar ist: Kreativität wird zur Schlüsselqualifikation des 21. Jahrhunderts — und sie ist demokratisierbar.</p>
 
 <h3>Bilanz</h3>
-<p>Kreativität ist nicht göttliche Gabe, sondern menschliche Fähigkeit. Sie hat einen Prozess (Wallas), Methoden (Brainstorming, divergentes Denken), Bedingungen (Flow, growth mindset), Verstärker (Inkubation, deliberate practice). Wer 2026 kreativer werden möchte, kann es lernen — durch tägliche Übung, durch Methode, durch psychologische Sicherheit, durch Auseinandersetzung mit kreativen Vorbildern. Die wichtigste Botschaft der Forschung der letzten 75 Jahre lautet: Jeder Mensch ist kreativer als er denkt. Die Aufgabe ist, diese Kreativität zu schützen und zu pflegen — von der Kindheit, in der sie selbstverständlich da ist, bis ins Alter, in dem sie oft erst wieder erkannt wird. Wer Kreativität erlernen will, beginnt nicht mit dem nächsten Großprojekt, sondern mit zehn Minuten täglicher freier Übung. Der Rest entwickelt sich.</p></div>
+<p>Kreativität ist nicht göttliche Gabe, sondern menschliche Fähigkeit. Sie hat einen Prozess (Wallas), Methoden (Brainstorming, divergentes Denken), Bedingungen (Flow, growth mindset), Verstärker (Inkubation, deliberate practice). Wer 2026 kreativer werden möchte, kann es lernen — durch tägliche Übung, durch Methode, durch psychologische Sicherheit, durch Auseinandersetzung mit kreativen Vorbildern. Die wichtigste Botschaft der Forschung der letzten 75 Jahre lautet: Jeder Mensch ist kreativer als er denkt. Die Aufgabe ist, diese Kreativität zu schützen und zu pflegen — von der Kindheit, in der sie selbstverständlich da ist, bis ins Alter, in dem sie oft erst wieder erkannt wird. Wer Kreativität erlernen will, muss <span class="idiom idiom-ende" data-nr="34" tabindex="0" role="button">am Ball bleiben</span> — und beginnt nicht mit dem nächsten Großprojekt, sondern mit zehn Minuten täglicher freier Übung. Der Rest entwickelt sich.</p></div>
     </div>
   </div>
 
@@ -828,7 +862,10 @@ var satzbauData = [
     valid: [['Carol', 'Dwecks', 'Mindset-Theorie', 'erschien', '2006', ',', 'als', 'sie', 'das', 'dynamische', 'Selbstbild', 'einem', 'breiten', 'Publikum', 'erklärte']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "💡 the creativity", "artikel": "die", "de": "Kreativität", "plural": "–"}, {"id": 2, "type": "n", "en": "✨ the inspiration", "artikel": "die", "de": "Inspiration", "plural": "Inspirationen"}, {"id": 3, "type": "n", "en": "🌊 the flow", "artikel": "der", "de": "Flow", "plural": "–"}, {"id": 4, "type": "n", "en": "🧠 the divergent thinking", "artikel": "das", "de": "divergente Denken", "plural": "–"}, {"id": 5, "type": "n", "en": "🥚 the incubation", "artikel": "die", "de": "Inkubation", "plural": "Inkubationen"}, {"id": 6, "type": "n", "en": "💭 the brainstorming", "artikel": "das", "de": "Brainstorming", "plural": "–"}, {"id": 7, "type": "n", "en": "🌱 the growth mindset", "artikel": "das", "de": "Wachstumsdenken", "plural": "–"}, {"id": 8, "type": "n", "en": "🎨 the originality", "artikel": "die", "de": "Originalität", "plural": "–"}, {"id": 9, "type": "n", "en": "🧩 the ability", "artikel": "die", "de": "Fähigkeit", "plural": "Fähigkeiten"}, {"id": 10, "type": "n", "en": "🌟 the talent", "artikel": "das", "de": "Talent", "plural": "Talente"}, {"id": 11, "type": "adj", "en": "🌟 original", "artikel": "", "de": "originell", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌱 inventive", "artikel": "", "de": "erfinderisch", "plural": "–"}, {"id": 13, "type": "v", "en": "🎭 to create", "artikel": "", "de": "erschaffen", "plural": "–"}, {"id": 14, "type": "v", "en": "🌿 to unfold", "artikel": "", "de": "entfalten", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "💡 the creativity", "artikel": "die", "de": "Kreativität", "plural": "–"}, {"id": 2, "type": "n", "en": "✨ the inspiration", "artikel": "die", "de": "Inspiration", "plural": "Inspirationen"}, {"id": 3, "type": "n", "en": "🌊 the flow", "artikel": "der", "de": "Flow", "plural": "–"}, {"id": 4, "type": "n", "en": "🧠 the divergent thinking", "artikel": "das", "de": "divergente Denken", "plural": "–"}, {"id": 5, "type": "n", "en": "🥚 the incubation", "artikel": "die", "de": "Inkubation", "plural": "Inkubationen"}, {"id": 6, "type": "n", "en": "💭 the brainstorming", "artikel": "das", "de": "Brainstorming", "plural": "–"}, {"id": 7, "type": "n", "en": "🌱 the growth mindset", "artikel": "das", "de": "Wachstumsdenken", "plural": "–"}, {"id": 8, "type": "n", "en": "🎨 the originality", "artikel": "die", "de": "Originalität", "plural": "–"}, {"id": 9, "type": "n", "en": "🧩 the ability", "artikel": "die", "de": "Fähigkeit", "plural": "Fähigkeiten"}, {"id": 10, "type": "n", "en": "🌟 the talent", "artikel": "das", "de": "Talent", "plural": "Talente"}, {"id": 11, "type": "adj", "en": "🌟 original", "artikel": "", "de": "originell", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌱 inventive", "artikel": "", "de": "erfinderisch", "plural": "–"}, {"id": 13, "type": "v", "en": "🎭 to create", "artikel": "", "de": "erschaffen", "plural": "–"}, {"id": 14, "type": "v", "en": "🌿 to unfold", "artikel": "", "de": "entfalten", "plural": "–"}
+ ,{"id": "rw34", "type": "p", "en": "💬 to stay on the ball", "de": "am Ball bleiben", "plural": ""} /*RW*/
+ ,{"id": "rw89", "type": "p", "en": "💬 to fall by the wayside", "de": "unter den Tisch fallen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3023RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1778,6 +1815,8 @@ var SP_DATA = [
   ],
   "loesung": "entfalten"
  }
+ ,{"cue": "💬 to stay on the ball", "luecke": "", "ok": ["bleib|ball", "blieb|ball", "geblieben|ball"], "loesung": "am Ball bleiben (weitermachen, nicht aufgeben)"} /*RW*/
+ ,{"cue": "💬 to fall by the wayside", "luecke": "", "ok": ["fall|tisch", "fiel|tisch", "gefallen|tisch"], "loesung": "unter den Tisch fallen (vergessen oder nicht beachtet werden)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1951,6 +1990,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 34, "grundform": "am Ball bleiben", "bedeutung": "weitermachen, nicht aufgeben", "bild": "Wie im Fußball: Wer am Ball bleibt, bleibt im Spiel.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Beim Deutschlernen ist es wichtig, am Ball zu bleiben."}, {"nr": 89, "grundform": "unter den Tisch fallen", "bedeutung": "vergessen oder nicht beachtet werden", "bild": "Was unter den Tisch fällt, sieht niemand mehr.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Bei der Planung ist das Budget für Weiterbildung unter den Tisch gefallen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

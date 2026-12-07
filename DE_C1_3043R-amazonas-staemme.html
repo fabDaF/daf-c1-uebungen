@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,34 +647,35 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Stuckert-Foto bis zum FUNAI-Schutz — Eine Geschichte der unkontaktierten Völker</div>
       <div class="section-sub">Eine ethnologische und politische Hintergrundanalyse zu indigenen Völkern in freiwilliger Isolation und ihrem Schutz.</div>
-      <div class="lese-text"><p>Im April 2016 flog der brasilianische Fotograf Ricardo Stuckert mit einem Helikopter über den Regenwald nahe der Grenze von Brasilien und Peru. Er hatte eine Umleitung wegen eines Gewitters gemacht. Als er nach unten blickte, sah er etwas, was kaum ein Mensch der westlichen Welt je gesehen hatte: eine Gruppe von Männern mit Körperbemalung und <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Lendenschurz</span>, bewaffnet mit Holzwaffen, die ihn von unten anstarrten. Stuckerts Fotos der Gruppe — vermutlich aus dem Stamm der Mashco-Piro oder einer ähnlichen Ethnie — gingen als Schlagzeile um die Welt: <em>Fotograf macht Bilder von verlorenem Amazonasstamm</em>. Sie weckten ein Bewusstsein für ein Phänomen, das die meisten Menschen für ausgestorben hielten — die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">indigenen Völker</span> in freiwilliger Isolation.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Im Dezember 2016 flog der brasilianische Fotograf Ricardo Stuckert mit einem Helikopter über den Regenwald nahe der Grenze von Brasilien und Peru. Er hatte eine Umleitung wegen eines Gewitters gemacht. Als er nach unten blickte, sah er etwas, was kaum ein Mensch der westlichen Welt je gesehen hatte: eine Gruppe von Männern mit Körperbemalung und <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Lendenschurz</span>, bewaffnet mit Holzwaffen, die ihn von unten anstarrten. Stuckerts Fotos der Gruppe — vermutlich aus dem Stamm der Mashco-Piro oder einer ähnlichen Ethnie — gingen als Schlagzeile um die Welt: <em>Fotograf macht Bilder von verlorenem Amazonasstamm</em>. Sie weckten ein Bewusstsein für ein Phänomen, das die meisten Menschen für ausgestorben hielten — die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">indigenen Völker</span> in freiwilliger Isolation.</p>
 
 <h3>Die Größenordnung</h3>
-<p>Es gibt 2026 nach Schätzungen der UN und der brasilianischen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">FUNAI</span> 100-200 Gruppen weltweit, die in freiwilliger <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Isolation</span> leben — die meisten im Amazonas-Becken (Brasilien, Peru, Bolivien, Kolumbien, Venezuela), einige in West-Papua (Indonesien) und auf den Andamanen (Indien). Im brasilianischen Amazonas allein registrierte die FUNAI 2024 etwa 114 unkontaktierte Gruppen mit insgesamt geschätzten 6 000 bis 8 000 Menschen. Die Mehrheit dieser Gruppen hat in vergangenen Jahrhunderten Kontakt gehabt — durch Sklaverei, Mission, Kautschuk-Boom des 19. Jahrhunderts — und sich danach bewusst zurückgezogen. Ihre <em>Wahl</em> der Isolation ist also kein Naturzustand, sondern eine politische Entscheidung.</p>
+<p>Es gibt 2026 nach Schätzungen der UN und der brasilianischen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">FUNAI</span> 100-200 Gruppen weltweit, die in freiwilliger <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Isolation</span> leben — die meisten im Amazonas-Becken (Brasilien, Peru, Bolivien, Kolumbien, Venezuela), einige in West-Papua (Indonesien) und auf den Andamanen (Indien). Im brasilianischen Amazonas allein registrierte die FUNAI 2024 etwa 114 unkontaktierte Gruppen mit insgesamt geschätzten 6 000 bis 8 000 Menschen. Die Mehrheit dieser Gruppen hat in vergangenen Jahrhunderten Kontakt gehabt — durch Sklaverei, Mission, Kautschuk-Boom des 19. Jahrhunderts — und danach der Außenwelt bewusst <span class="idiom idiom-ende" data-nr="82" tabindex="0" role="button">den Rücken gekehrt</span>. Ihre <em>Wahl</em> der Isolation ist also kein Naturzustand, sondern eine politische Entscheidung.</p>
 
 <h3>Der demographische Genozid 1492-1900</h3>
 <p>Die Geschichte indigener Völker Amerikas seit 1492 ist eine der größten Bevölkerungs-Katastrophen der Menschheitsgeschichte. Vor Kolumbus lebten in Amerika geschätzt 50-100 Millionen Menschen — die exakten Zahlen sind umstritten. Bis 1600 starben 80-90 Prozent von ihnen — durch Krankheiten (Pocken, Masern, Influenza), Sklavenarbeit, Kriege, Verdrängung. Die Amazonas-Region war verhältnismäßig spät betroffen — der Gummi-Boom 1880-1920 brachte tausende Kautschuk-Sammler in den Regenwald, die mit Gewalt indigene Arbeitskräfte rekrutierten und ganze Stämme auslöschten. Diese Erfahrungen sind in der kollektiven Erinnerung der heute isolierten Gruppen präsent — daher ihre Vorsicht.</p>
 
 <h3>FUNAI und die <em>No-Contact</em>-Politik 1987</h3>
-<p>Die FUNAI (Fundação Nacional dos Povos Indígenas, früher Fundação Nacional do Índio) wurde 1967 gegründet als Nachfolgerin des umstrittenen <em>Serviço de Proteção aos Índios</em> (gegründet 1910). Bis 1987 versuchte die FUNAI aktiv, isolierte Gruppen zu kontaktieren und zu integrieren — eine Politik, die häufig zu Massensterben durch Krankheiten führte. 1987 wechselte sie zur <em>No-Contact-Politik</em>: Isolierte Gruppen werden nicht mehr aktiv aufgesucht, ihre Territorien werden überwacht und vor Eindringlingen geschützt; Kontakt findet nur statt, wenn die Gruppe ihn initiiert. Diese Politik ist international Standard geworden — Peru, Kolumbien, Ecuador haben ähnliche Schutzregelungen.</p>
+<p>Die FUNAI (Fundação Nacional dos Povos Indígenas, früher Fundação Nacional do Índio) wurde 1967 gegründet als Nachfolgerin des umstrittenen <em>Serviço de Proteção aos Índios</em> (gegründet 1910). Bis 1987 versuchte die FUNAI aktiv, isolierte Gruppen zu kontaktieren und zu integrieren — eine Politik, die häufig zu Massensterben durch Krankheiten führte. 1987 <span class="idiom" data-nr="49" tabindex="0" role="button">warf</span> sie diesen Kurs <span class="idiom idiom-ende" data-nr="49" tabindex="0" role="button">über den Haufen</span> und wechselte zur <em>No-Contact-Politik</em>: Isolierte Gruppen werden nicht mehr aktiv aufgesucht, ihre Territorien werden überwacht und vor Eindringlingen geschützt; Kontakt findet nur statt, wenn die Gruppe ihn initiiert. Diese Politik ist international Standard geworden — Peru, Kolumbien, Ecuador haben ähnliche Schutzregelungen.</p>
 
 <h3>Die Bedrohung durch <em>Goldgräber</em> und Holzfäller</h3>
 <p>Trotz Schutzgesetzen sind isolierte Gruppen 2026 stärker bedroht denn je. Die Hauptbedrohung sind <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Goldgräber</span> (<em>garimpeiros</em>), illegale Holzfäller, Kokablatt-Bauern und Drogenhändler. Im brasilianischen Yanomami-Territorium (9,7 Millionen Hektar zwischen Brasilien und Venezuela) drangen unter der Bolsonaro-Regierung 2019-2022 etwa 20 000 garimpeiros ein. Die Folgen waren katastrophal: Quecksilbervergiftung der Flüsse, Malaria-Epidemien, gewaltsame Übergriffe, Entwaldung. Der UN-Sonderberichterstatter sprach 2023 von <em>kultureller Auslöschung</em>. Lula da Silva ordnete im Februar 2023 eine Notstandsmission an: 2 000 Soldaten und Polizisten räumten das Yanomami-Territorium binnen sechs Monaten von garimpeiros. Doch viele kehrten zurück — der Goldpreis (über 90 Euro pro Gramm 2025) macht den illegalen Bergbau weiterhin lukrativ.</p>
 
 <h3>Die Mashco-Piro und die <em>Tampaqui</em>-Frage</h3>
-<p>Eine besondere Geschichte erzählt der Mashco-Piro-Stamm in Peru. Diese Gruppe — etwa 800 Menschen — lebt in der Manu-Region, einem Naturschutzgebiet. Seit etwa 2010 zeigen sich vereinzelt Mashco-Piro an Flussufern und bitten Touristen oder peruanische Holzfäller um Macheten, Lebensmittel, Werkzeuge. Die peruanische Regierung steht vor einem Dilemma: Sollen Hilfsgüter abgegeben werden? Das könnte Krankheiten übertragen. Sollen sie nicht abgegeben werden? Das könnte zur Hungernot führen. Survival International und andere NGOs raten zu strengster Distanz; lokale Behörden sind weniger eindeutig. Im Mai 2024 starben drei Mashco-Piro nach einem Kontakt mit Holzfällern an einer banalen Erkältung. Der Vorfall wurde international diskutiert — er zeigt: Auch das Wohlmeinende kann tödlich sein.</p>
+<p>Eine besondere Geschichte erzählt der Mashco-Piro-Stamm in Peru. Diese Gruppe — etwa 800 Menschen — lebt in der Manu-Region, einem Naturschutzgebiet. Seit etwa 2010 zeigen sich vereinzelt Mashco-Piro an Flussufern und bitten Touristen oder peruanische Holzfäller um Macheten, Lebensmittel, Werkzeuge. Die peruanische Regierung steht vor einem Dilemma: Sollen Hilfsgüter abgegeben werden? Das könnte Krankheiten übertragen. Sollen sie nicht abgegeben werden? Das könnte zur Hungersnot führen. Survival International und andere NGOs raten zu strengster Distanz; lokale Behörden sind weniger eindeutig. Ende Juni 2024 tauchten rund 50 Mashco-Piro am Flussufer nahe dem Yine-Dorf Monte Salvado auf und baten um Nahrung — nur wenige Kilometer von Holzfällercamps entfernt. Der Vorfall wurde international diskutiert — er zeigt, wie dünn der Schutz isolierter Völker ist.</p>
 
 <h3>Krankheiten und der <em>Impfstoff</em>-Mangel</h3>
 <p>Das größte Risiko für isolierte Stämme sind Krankheiten. Sie haben keine Immunität gegen Erkrankungen, die in der industrialisierten Welt harmlos sind: Influenza, Masern, Mumps, Schnupfen. Eine einzige Erkältung kann ganze Dörfer auslöschen. Die FUNAI hält an der Strategie fest, keine prophylaktischen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Impfstoff</span>e an isolierte Gruppen zu verabreichen — der Kontakt selbst ist das Risiko. Wenn Gruppen jedoch von sich aus auftauchen oder durch Eindringlinge gefährdet werden, schickt die FUNAI medizinisches Personal. Auch das ist umstritten: Der erste Kontakt selbst kann Krankheiten übertragen, gegen die der Impfstoff nicht schützt.</p>
 
 <h3>Die UN-Erklärung 2007 und die Selbstbestimmung</h3>
-<p>Am 13. September 2007 verabschiedete die UN-Generalversammlung die <em>UN-Erklärung über die Rechte der indigenen Völker</em>. 144 Staaten stimmten zu, vier dagegen (USA, Kanada, Australien, Neuseeland — alle vier haben später unterzeichnet), elf enthielten sich. Die Erklärung gewährt indigenen Völkern das Recht auf Selbstbestimmung, Land, Sprache, Kultur, freiwillige Isolation. Sie ist nicht rechtlich bindend, aber sie hat normative Wirkung — viele Gerichte berufen sich darauf. In Lateinamerika sind Indigenen-Rechte teilweise in Verfassungen verankert (Bolivien 2009, Ecuador 2008). In Deutschland erkennt die Bundesregierung die Rechte explizit seit 2007 an und berücksichtigt sie in der Entwicklungspolitik mit Lateinamerika.</p>
+<p>Am 13. September 2007 verabschiedete die UN-Generalversammlung die <em>UN-Erklärung über die Rechte der indigenen Völker</em>. 144 Staaten stimmten zu, vier dagegen (USA, Kanada, Australien, Neuseeland — alle vier haben ihr später zugestimmt), elf enthielten sich. Die Erklärung gewährt indigenen Völkern das Recht auf Selbstbestimmung, Land, Sprache, Kultur, freiwillige Isolation. Sie ist nicht rechtlich bindend, aber sie hat normative Wirkung — viele Gerichte berufen sich darauf. In Lateinamerika sind Indigenen-Rechte teilweise in Verfassungen verankert (Bolivien 2009, Ecuador 2008). In Deutschland erkennt die Bundesregierung die Rechte explizit seit 2007 an und berücksichtigt sie in der Entwicklungspolitik mit Lateinamerika.</p>
 
 <h3>Sprachen-Sterben</h3>
-<p>Eine zweite tragische Dimension: Sprachensterben. Linguisten zählen 2026 etwa 7 000 Sprachen weltweit, davon stirbt alle zwei Wochen eine aus. Etwa 200 Sprachen sterben pro Jahr — mit ihnen unwiederbringlich Wissen über Pflanzen, Heilmittel, Geschichte, kosmologische Vorstellungen. UNESCOs <em>Atlas of the World&apos;s Languages in Danger</em> dokumentiert seit 1996 die bedrohten Sprachen. In Brasilien sind 80 Prozent der 274 indigenen Sprachen akut bedroht; im Amazonas-Becken werden jährlich Sprachen mit weniger als 100 Sprechern <em>für tot erklärt</em>. Programme wie das Living Tongues Institute (Oregon, USA, gegründet 2005) und Endangered Languages Documentation Programme (London, gegründet 2002) versuchen, sprachliche Vielfalt zu retten — durch Aufzeichnung, Wörterbücher, Schulprogramme.</p>
+<p>Eine zweite tragische Dimension: Sprachensterben. Linguisten zählen 2026 etwa 7 000 Sprachen weltweit, davon stirbt alle zwei Wochen eine aus. Etwa 25 Sprachen sterben pro Jahr — mit ihnen unwiederbringlich Wissen über Pflanzen, Heilmittel, Geschichte, kosmologische Vorstellungen. UNESCOs <em>Atlas of the World&apos;s Languages in Danger</em> dokumentiert seit 1996 die bedrohten Sprachen. In Brasilien sind 80 Prozent der 274 indigenen Sprachen akut bedroht; im Amazonas-Becken werden jährlich Sprachen mit weniger als 100 Sprechern <em>für tot erklärt</em>. Programme wie das Living Tongues Institute (Oregon, USA, gegründet 2005) und Endangered Languages Documentation Programme (London, gegründet 2002) versuchen, sprachliche Vielfalt zu retten — durch Aufzeichnung, Wörterbücher, Schulprogramme.</p>
 
 <h3>Bilanz</h3>
-<p>Die unkontaktierten Stämme des Amazonas sind 2026 die letzten Menschen, die in einer Welt leben, in der die globale Industriegesellschaft praktisch nicht existiert. Sie sind keine <em>edlen Wilden</em> — sie sind politisch handelnde Menschen, die sich bewusst gegen die Globalisierung entschieden haben. Ihre <em>Verlorenheit</em> ist ein westliches Konstrukt; aus ihrer Sicht ist es die übrige Menschheit, die <em>verloren</em> wirkt. Wer sie schützen will, muss zwei Prinzipien beachten: Distanz wahren, Territorium sichern. Wer sich an ihnen erfreut, muss ihre Rechte respektieren. In einer Welt, in der jede Quadratmeter der Erde fotokartiert ist, sind sie ein Rest des Unbekannten — und genau deshalb so kostbar. Ihr Überleben hängt nicht von ihrer eigenen Stärke ab — sondern von der Bereitschaft der globalen Mehrheit, sie in Ruhe zu lassen.</p></div>
+<p>Die unkontaktierten Stämme des Amazonas sind 2026 die letzten Menschen, die in einer Welt leben, in der die globale Industriegesellschaft praktisch nicht existiert. Sie sind keine <em>edlen Wilden</em> — sie sind politisch handelnde Menschen, die sich bewusst gegen die Globalisierung entschieden haben. Ihre <em>Verlorenheit</em> ist ein westliches Konstrukt; aus ihrer Sicht ist es die übrige Menschheit, die <em>verloren</em> wirkt. Wer sie schützen will, muss zwei Prinzipien beachten: Distanz wahren, Territorium sichern. Wer sich an ihnen erfreut, muss ihre Rechte respektieren. In einer Welt, in der jeder Quadratmeter der Erde fotokartiert ist, sind sie ein Rest des Unbekannten — und genau deshalb so kostbar. Ihr Überleben hängt nicht von ihrer eigenen Stärke ab — sondern von der Bereitschaft der globalen Mehrheit, sie in Ruhe zu lassen.</p></div>
     </div>
   </div>
 
@@ -830,7 +859,10 @@ var satzbauData = [
     valid: [['Lula', 'wies', '2023', 'tausende', 'Goldgräber', 'aus', 'dem', 'Reservat', ',', 'nachdem', 'die', 'Lage', 'dramatisch', 'eskaliert', 'war']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌎 the indigenous peoples", "artikel": "die", "de": "indigenen Völker", "plural": "indigenen Völker"}, {"id": 2, "type": "n", "en": "🌳 the tribe", "artikel": "der", "de": "Stamm", "plural": "Stämme"}, {"id": 3, "type": "n", "en": "👘 the loincloth", "artikel": "der", "de": "Lendenschurz", "plural": "Lendenschürze"}, {"id": 4, "type": "n", "en": "🏝️ the isolation", "artikel": "die", "de": "Isolation", "plural": "Isolationen"}, {"id": 5, "type": "n", "en": "⚠️ the intruder", "artikel": "der", "de": "Eindringling", "plural": "Eindringlinge"}, {"id": 6, "type": "n", "en": "💉 the vaccine", "artikel": "der", "de": "Impfstoff", "plural": "Impfstoffe"}, {"id": 7, "type": "n", "en": "⛏️ the gold prospector", "artikel": "der", "de": "Goldgräber", "plural": "Goldgräber"}, {"id": 8, "type": "n", "en": "🌍 the territory", "artikel": "das", "de": "Territorium", "plural": "Territorien"}, {"id": 9, "type": "n", "en": "💊 the corruption", "artikel": "die", "de": "Korruption", "plural": "–"}, {"id": 10, "type": "n", "en": "🚷 the drug dealer", "artikel": "der", "de": "Drogenhändler", "plural": "Drogenhändler"}, {"id": 11, "type": "adj", "en": "🏠 native", "artikel": "", "de": "heimisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "⚠️ unexpected", "artikel": "", "de": "unerwartet", "plural": "–"}, {"id": 13, "type": "v", "en": "👀 to peer", "artikel": "", "de": "spähen", "plural": "–"}, {"id": 14, "type": "v", "en": "💼 to smuggle", "artikel": "", "de": "schmuggeln", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌎 the indigenous peoples", "artikel": "die", "de": "indigenen Völker", "plural": "indigenen Völker"}, {"id": 2, "type": "n", "en": "🌳 the tribe", "artikel": "der", "de": "Stamm", "plural": "Stämme"}, {"id": 3, "type": "n", "en": "👘 the loincloth", "artikel": "der", "de": "Lendenschurz", "plural": "Lendenschürze"}, {"id": 4, "type": "n", "en": "🏝️ the isolation", "artikel": "die", "de": "Isolation", "plural": "Isolationen"}, {"id": 5, "type": "n", "en": "⚠️ the intruder", "artikel": "der", "de": "Eindringling", "plural": "Eindringlinge"}, {"id": 6, "type": "n", "en": "💉 the vaccine", "artikel": "der", "de": "Impfstoff", "plural": "Impfstoffe"}, {"id": 7, "type": "n", "en": "⛏️ the gold prospector", "artikel": "der", "de": "Goldgräber", "plural": "Goldgräber"}, {"id": 8, "type": "n", "en": "🌍 the territory", "artikel": "das", "de": "Territorium", "plural": "Territorien"}, {"id": 9, "type": "n", "en": "💊 the corruption", "artikel": "die", "de": "Korruption", "plural": "–"}, {"id": 10, "type": "n", "en": "🚷 the drug dealer", "artikel": "der", "de": "Drogenhändler", "plural": "Drogenhändler"}, {"id": 11, "type": "adj", "en": "🏠 native", "artikel": "", "de": "heimisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "⚠️ unexpected", "artikel": "", "de": "unerwartet", "plural": "–"}, {"id": 13, "type": "v", "en": "👀 to peer", "artikel": "", "de": "spähen", "plural": "–"}, {"id": 14, "type": "v", "en": "💼 to smuggle", "artikel": "", "de": "schmuggeln", "plural": "–"}
+ ,{"id": "rw49", "type": "p", "en": "💬 to scrap a plan", "de": "über den Haufen werfen", "plural": ""} /*RW*/
+ ,{"id": "rw82", "type": "p", "en": "💬 to turn one's back on", "de": "den Rücken kehren", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3043RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1780,6 +1812,8 @@ var SP_DATA = [
   ],
   "loesung": "schmuggeln"
  }
+ ,{"cue": "💬 to scrap a plan", "luecke": "", "ok": ["haufen"], "loesung": "über den Haufen werfen (einen Plan plötzlich ganz ändern oder aufgeben)"} /*RW*/
+ ,{"cue": "💬 to turn one's back on", "luecke": "", "ok": ["kehr|rücken", "gekehrt|rücken"], "loesung": "den Rücken kehren (sich von jemandem oder etwas abwenden, weggehen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1953,6 +1987,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 49, "grundform": "etw. über den Haufen werfen", "bedeutung": "einen Plan plötzlich ganz ändern oder aufgeben", "bild": "Man wirft alles auf einen Haufen durcheinander.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Pandemie hat alle unsere Pläne über den Haufen geworfen."}, {"nr": 82, "grundform": "jm./etw. den Rücken kehren", "bedeutung": "sich von jemandem oder etwas abwenden, weggehen", "bild": "Man dreht sich um und zeigt nur noch den Rücken.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Viele junge Leute kehren dem Dorf den Rücken."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

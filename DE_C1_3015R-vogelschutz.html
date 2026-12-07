@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,28 +646,29 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Wandertaubenschock zur Vogelampel — Eine Geschichte des Vogelschutzes</div>
       <div class="section-sub">Eine ökologische und naturschutzpolitische Hintergrundanalyse zu Vogelpopulationen, Bedrohungen und Lösungsansätzen.</div>
-      <div class="lese-text"><p>Im Jahr 1813 berichtete der amerikanische Naturforscher John James Audubon, dass ein Zug Wandertauben über Kentucky den Himmel drei Tage lang verfinstere — drei Milliarden Vögel in einem Schwarm. Hundert Jahre später, am 1. September 1914, starb in Cincinnati Zoo die letzte Wandertaube; die Spezies, die einst die häufigste Vogelart Nordamerikas war, war ausgerottet — durch industrielle Bejagung. Diese Vernichtung markiert den Beginn dessen, was der Atmosphären-Chemiker Paul Crutzen im Jahr 2000 als <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Anthropozän</span> popularisierte: Eine Epoche, in der menschliche Aktivität die geologischen Prozesse der Erde übertrifft.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Im Jahr 1813 berichtete der amerikanische Naturforscher John James Audubon, dass ein Zug Wandertauben über Kentucky den Himmel drei Tage lang verfinstere — drei Milliarden Vögel in einem Schwarm. Hundert Jahre später, am 1. September 1914, starb im Cincinnati Zoo die letzte Wandertaube; die Spezies, die einst die häufigste Vogelart Nordamerikas war, war ausgerottet — durch industrielle Bejagung. Diese Vernichtung markiert den Beginn dessen, was der Atmosphären-Chemiker Paul Crutzen im Jahr 2000 als <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Anthropozän</span> popularisierte: Eine Epoche, in der menschliche Aktivität die geologischen Prozesse der Erde übertrifft.</p>
 
 <h3>Der Schock des stillen Frühlings</h3>
-<p>Mehr als ein halbes Jahrhundert später war Vogel-Schutz ein Nischen-Thema; das änderte sich 1962 mit Rachel Carsons <em>Silent Spring</em>. Die amerikanische Meeres-Biologin dokumentierte, wie das Insektizid DDT durch die Nahrungskette auf Greifvögel übersprang und ihre Eierschalen so dünn machte, dass die Brut zerquetscht wurde. Adler, Falke und Pelikan standen kurz vor der Ausrottung; in den USA wurde DDT 1972 verboten, in der EU 1986. Die Bestände erholten sich — der Wanderfalke gilt heute wieder als nicht-bedroht. <em>Silent Spring</em> begründete die moderne Umweltbewegung; das Buch hat sich bis 2024 in über 30 Sprachen über zehn Millionen Mal verkauft.</p>
+<p>Mehr als ein halbes Jahrhundert später war Vogel-Schutz ein Nischen-Thema; das änderte sich 1962 mit Rachel Carsons <em>Silent Spring</em>. Die amerikanische Meeres-Biologin dokumentierte, wie das Insektizid DDT durch die Nahrungskette auf Greifvögel übersprang und ihre Eierschalen so dünn machte, dass die Brut zerquetscht wurde. Adler, Falke und Pelikan standen kurz vor der Ausrottung; in den USA wurde DDT 1972 verboten, in der Europäischen Gemeinschaft Ende der 1970er-Jahre. Die Bestände erholten sich — der Wanderfalke gilt heute wieder als nicht-bedroht. <em>Silent Spring</em> begründete die moderne Umweltbewegung; das Buch hat sich bis 2024 in über 30 Sprachen über zehn Millionen Mal verkauft.</p>
 
 <h3>Die EU-Vogelschutzrichtlinie 1979</h3>
-<p>Die politische Antwort auf Carsons Schock war institutionell. Die EU-Vogelschutzrichtlinie vom 2. April 1979 (Richtlinie 79/409/EWG) ist das älteste Naturschutzgesetz der EU; sie verpflichtet die Mitgliedsstaaten zur Ausweisung von <em>Special Protection Areas</em> (SPAs). 1992 wurde sie durch die Flora-Fauna-Habitat-Richtlinie ergänzt; aus beiden zusammen entstand das paneuropäische Schutzgebietsnetz Natura 2000. Es umfasst 2026 rund 27 000 Schutzgebiete und 18 Prozent der EU-Landfläche — das größte koordinierte Naturschutzprojekt der Welt. In Deutschland sind etwa 4 600 dieser Gebiete ausgewiesen, darunter ikonische Areale wie das Wattenmeer (UNESCO-Welterbe seit 2009), die Vorpommersche Boddenlandschaft und der Allgäuer Hochalpen-Nationalpark.</p>
+<p>Die politische Antwort auf Carsons Schock war institutionell. Die EU-Vogelschutzrichtlinie vom 2. April 1979 (Richtlinie 79/409/EWG) ist das älteste Naturschutzgesetz der EU; sie verpflichtet die Mitgliedsstaaten zur Ausweisung von <em>Special Protection Areas</em> (SPAs). 1992 wurde sie durch die Flora-Fauna-Habitat-Richtlinie ergänzt; aus beiden zusammen entstand das paneuropäische Schutzgebietsnetz Natura 2000. Es umfasst 2026 rund 27 000 Schutzgebiete und 18 Prozent der EU-Landfläche — das größte koordinierte Naturschutzprojekt der Welt. In Deutschland sind etwa 4 600 dieser Gebiete ausgewiesen, darunter ikonische Areale wie das Wattenmeer (UNESCO-Welterbe seit 2009), die Vorpommersche Boddenlandschaft und das Naturschutzgebiet Allgäuer Hochalpen.</p>
 
 <h3>Die heutigen Bedrohungen</h3>
 <p>Trotzdem gehen die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Brutvogel</span>-Bestände weiter zurück. Der State of Europe&apos;s Birds Bericht 2023 zählt seit 1980 einen Verlust von 600 Millionen Brutvögeln in Europa — fast jeder vierte Vogel weniger als vor 40 Jahren. Die Hauptursachen: erstens die intensive Landwirtschaft. Mit der Zunahme von Pestizid-Einsatz, Monokulturen und der Beseitigung von Hecken haben Feldlerche, Kiebitz und Rebhuhn 50 bis 80 Prozent ihrer Bestände eingebüßt. Zweitens der Klimawandel: Brutgebiete verschieben sich nordwärts, manche Arten finden ihre traditionellen Rastplätze nicht mehr. Drittens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Glasfront</span>-Problematik: Vögel sehen Spiegelungen von Himmel oder Bäumen und kollidieren — laut einer Studie von Loss und Kollegen 2014 sterben in Nordamerika allein jährlich 100 bis 1000 Millionen Vögel an Glasflächen. In Deutschland sind es schätzungsweise 100 Millionen.</p>
 
 <h3>Wandernde Arten und politische Grenzen</h3>
-<p>Eine besondere Herausforderung sind <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Zugvögel</span>. Der Weißstorch zieht zwischen Mitteleuropa und Afrika südlich der Sahara — eine Reise von 10 000 Kilometern, durch ein Dutzend Länder. Wenn nur ein Glied der Kette versagt — etwa Strommastenkollisionen in Ägypten, Pestizide in der Sahel-Zone, Bejagung in Libanon — bricht die Population zusammen. Das African-Eurasian Migratory Waterbird Agreement (AEWA) von 1995 koordiniert seit 2002 den Schutz von 254 Wasservogelarten in 117 Ländern. Trotzdem: Die Bestände vieler Singvogel-Zieher (Nachtigall, Steinschmätzer, Kuckuck) gehen weiter zurück.</p>
+<p>Eine besondere Herausforderung sind <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Zugvögel</span>. Der Weißstorch zieht zwischen Mitteleuropa und Afrika südlich der Sahara — eine Reise von 10 000 Kilometern, durch ein Dutzend Länder. Wenn nur ein Glied der Kette versagt — etwa Strommastenkollisionen in Ägypten, Pestizide in der Sahel-Zone, Bejagung im Libanon — bricht die Population zusammen. Das African-Eurasian Migratory Waterbird Agreement (AEWA) von 1995 koordiniert seit 2002 den Schutz von 254 Wasservogelarten in 117 Ländern. Trotzdem: Die Bestände vieler Singvogel-Zieher (Nachtigall, Steinschmätzer, Kuckuck) gehen weiter zurück.</p>
 
 <h3>Solaranlagen und Windkraft</h3>
 <p>Ironie der Energiewende: Die erneuerbaren Energien, die das Klima retten sollen, gefährden Vögel. Solar-Großanlagen mit Konzentrator-Spiegeln (Concentrated Solar Power) erzeugen am Brennpunkt 500 bis 1000 Grad Celsius — Vögel, die hindurchfliegen, verbrennen. In der Ivanpah-Solaranlage (Mojave-Wüste, USA, in Betrieb seit 2014) sterben jährlich 6 000 Vögel. Windkraftanlagen kosten in Deutschland jährlich rund 100 000 Vögeln das Leben — gegenüber 100 Millionen Glasfronten-Toten ein vergleichsweise kleines Problem, aber lokal kritisch für seltene Arten wie den Rotmilan. Die Lösung: standortsensible Planung, Repowering (alte durch neue Anlagen ersetzen) und nachts abgeschaltete Rotoren während der Zugzeit.</p>
 
 <h3>Bürgerwissenschaft und Vogel-Apps</h3>
-<p>Eine neue Säule des Vogelschutzes ist die Bürgerwissenschaft. Die App <em>Birdnet</em> (Cornell Lab of Ornithology, seit 2018) erkennt Vogelstimmen über das Smartphone-Mikrofon und meldet sie an eine zentrale Datenbank. <em>eBird</em>, ebenfalls aus Cornell, sammelt seit 2002 Beobachtungsmeldungen von Hobby-Ornithologen und ist 2026 mit über einer Milliarde Datensätzen die größte biologische Datenbank der Welt. In Deutschland leistet <em>NaturaList</em> und der NABU-Atlas Ähnliches. Diese Daten sind nicht spielerisches Beiwerk: Sie informieren Politik, Stadtplanung und Naturschutz mit nahezu Echtzeit-Auflösung.</p>
+<p>Eine neue Säule des Vogelschutzes ist die Bürgerwissenschaft. Die App <em>Birdnet</em> (Cornell Lab of Ornithology, seit 2018) erkennt Vogelstimmen über das Smartphone-Mikrofon und meldet sie an eine zentrale Datenbank. <em>eBird</em>, ebenfalls aus Cornell, sammelt seit 2002 Beobachtungsmeldungen von Hobby-Ornithologen und ist 2026 mit über einer Milliarde Datensätzen die größte biologische Datenbank der Welt. In Deutschland leisten <em>NaturaList</em> und der NABU-Atlas Ähnliches. Diese Daten sind nicht spielerisches Beiwerk: Sie informieren Politik, Stadtplanung und Naturschutz mit nahezu Echtzeit-Auflösung.</p>
 
 <h3>Bilanz</h3>
-<p>Vögel sind Indikatoren — wo es ihnen gut geht, ist die Umwelt im Lot; wo sie verschwinden, kollabiert ein Ökosystem. Die Erfolge des Vogelschutzes seit den 1970ern (Wanderfalke, Seeadler, Weißstorch in einigen Regionen) zeigen: Politische Steuerung wirkt. Die Verluste seit 1980 (Feldlerche, Kiebitz, viele Singvögel) zeigen: Es reicht nicht. 2026 stehen Naturschützer zwischen zwei Aufgaben — die alten Erfolge zu sichern und den schleichenden Rückgang in Agrarlandschaften zu stoppen. Wer am Morgen Vögel hört, hört etwas, das in den nächsten Jahrzehnten leiser werden wird, wenn nicht jetzt entschlossener gehandelt wird. Der Schutz der Vögel ist nicht Naturromantik — er ist Selbstschutz.</p></div>
+<p>Vögel sind Indikatoren — wo es ihnen gut geht, ist die Umwelt im Lot; wo sie verschwinden, kollabiert ein Ökosystem. Die Erfolge des Vogelschutzes seit den 1970ern (Wanderfalke, Seeadler, Weißstorch in einigen Regionen) zeigen: Politische Steuerung wirkt. Die Verluste seit 1980 (Feldlerche, Kiebitz, viele Singvögel) zeigen: Es reicht nicht. 2026 müssen Naturschützer zwei Aufgaben <span class="idiom idiom-ende" data-nr="38" tabindex="0" role="button">unter einen Hut bringen</span> — die alten Erfolge zu sichern und den schleichenden Rückgang in Agrarlandschaften zu stoppen. Wer am Morgen Vögel hört, hört etwas, das in den nächsten Jahrzehnten leiser werden wird, wenn nicht jetzt entschlossener gehandelt wird. Der Schutz der Vögel ist nicht Naturromantik — er ist Selbstschutz.</p></div>
     </div>
   </div>
 
@@ -827,7 +855,9 @@ var satzbauData = [
     valid: [['der', 'Wanderfalke', 'hat', 'sich', 'seit', 'dem', 'DDT-Verbot', 'wieder', 'erholt', ',', 'was', 'Naturschützern', 'weltweit', 'Hoffnung', 'macht']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌍 the Anthropocene", "artikel": "das", "de": "Anthropozän", "plural": "–"}, {"id": 2, "type": "n", "en": "🐦 the migratory bird", "artikel": "der", "de": "Zugvogel", "plural": "Zugvögel"}, {"id": 3, "type": "n", "en": "🪺 the breeding bird", "artikel": "der", "de": "Brutvogel", "plural": "Brutvögel"}, {"id": 4, "type": "n", "en": "🏠 the habitat", "artikel": "der", "de": "Lebensraum", "plural": "Lebensräume"}, {"id": 5, "type": "n", "en": "🛡️ the species protection", "artikel": "der", "de": "Artenschutz", "plural": "–"}, {"id": 6, "type": "n", "en": "🦅 the bird of prey", "artikel": "der", "de": "Greifvogel", "plural": "Greifvögel"}, {"id": 7, "type": "n", "en": "🌳 the moor", "artikel": "das", "de": "Moor", "plural": "Moore"}, {"id": 8, "type": "n", "en": "🪞 the glass facade", "artikel": "die", "de": "Glasfront", "plural": "Glasfronten"}, {"id": 9, "type": "n", "en": "💀 the pesticide", "artikel": "das", "de": "Pestizid", "plural": "Pestizide"}, {"id": 10, "type": "n", "en": "🪶 the species", "artikel": "die", "de": "Art", "plural": "Arten"}, {"id": 11, "type": "adj", "en": "⚠️ devastating", "artikel": "", "de": "verheerend", "plural": "–"}, {"id": 12, "type": "adj", "en": "🥺 vulnerable", "artikel": "", "de": "verletzlich", "plural": "–"}, {"id": 13, "type": "v", "en": "📉 to decline", "artikel": "", "de": "zurückgehen", "plural": "–"}, {"id": 14, "type": "v", "en": "🩹 to limit", "artikel": "", "de": "eingrenzen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌍 the Anthropocene", "artikel": "das", "de": "Anthropozän", "plural": "–"}, {"id": 2, "type": "n", "en": "🐦 the migratory bird", "artikel": "der", "de": "Zugvogel", "plural": "Zugvögel"}, {"id": 3, "type": "n", "en": "🪺 the breeding bird", "artikel": "der", "de": "Brutvogel", "plural": "Brutvögel"}, {"id": 4, "type": "n", "en": "🏠 the habitat", "artikel": "der", "de": "Lebensraum", "plural": "Lebensräume"}, {"id": 5, "type": "n", "en": "🛡️ the species protection", "artikel": "der", "de": "Artenschutz", "plural": "–"}, {"id": 6, "type": "n", "en": "🦅 the bird of prey", "artikel": "der", "de": "Greifvogel", "plural": "Greifvögel"}, {"id": 7, "type": "n", "en": "🌳 the moor", "artikel": "das", "de": "Moor", "plural": "Moore"}, {"id": 8, "type": "n", "en": "🪞 the glass facade", "artikel": "die", "de": "Glasfront", "plural": "Glasfronten"}, {"id": 9, "type": "n", "en": "💀 the pesticide", "artikel": "das", "de": "Pestizid", "plural": "Pestizide"}, {"id": 10, "type": "n", "en": "🪶 the species", "artikel": "die", "de": "Art", "plural": "Arten"}, {"id": 11, "type": "adj", "en": "⚠️ devastating", "artikel": "", "de": "verheerend", "plural": "–"}, {"id": 12, "type": "adj", "en": "🥺 vulnerable", "artikel": "", "de": "verletzlich", "plural": "–"}, {"id": 13, "type": "v", "en": "📉 to decline", "artikel": "", "de": "zurückgehen", "plural": "–"}, {"id": 14, "type": "v", "en": "🩹 to limit", "artikel": "", "de": "eingrenzen", "plural": "–"}
+ ,{"id": "rw38", "type": "p", "en": "💬 to juggle / reconcile", "de": "unter einen Hut bringen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3015RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1777,6 +1807,7 @@ var SP_DATA = [
   ],
   "loesung": "eingrenzen"
  }
+ ,{"cue": "💬 to juggle / reconcile", "luecke": "", "ok": ["hut|unter"], "loesung": "unter einen Hut bringen (verschiedene Dinge miteinander vereinbaren)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1950,6 +1981,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 38, "grundform": "etw. unter einen Hut bringen", "bedeutung": "verschiedene Dinge miteinander vereinbaren", "bild": "Mehrere Köpfe sollen unter einen einzigen Hut passen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Familie und Beruf unter einen Hut zu bringen, ist nicht leicht."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

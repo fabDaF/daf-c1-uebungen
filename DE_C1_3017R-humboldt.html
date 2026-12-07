@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,28 +646,29 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Tegeler Schloss zum Chimborazo — Eine Wissenschaftsgeschichte des Universalgelehrten</div>
       <div class="section-sub">Eine biografisch-wissenschaftshistorische Hintergrundanalyse zu Humboldt, seiner Zeit und seinem Erbe.</div>
-      <div class="lese-text"><p>Am 14. September 1769 wurde im Berliner Schloss Tegel ein Kind geboren, das die Wissenschaftsgeschichte verändern sollte. Friedrich Wilhelm Heinrich Alexander von Humboldt — bekannt als Alexander von Humboldt — hatte 89 Jahre seines Lebens, ein Erbe von 90 000 Talern und einen unstillbaren Wissensdurst, um die Welt anders sehen zu lehren. Während die Aufklärung das Wissen in Disziplinen zerlegte, fügte Humboldt es wieder zusammen — er war der letzte große <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Universalgelehrte</span>, dessen Forschungsfelder Botanik, Geologie, Mineralogie, Klimatologie, Geomagnetismus, Astronomie, Anthropologie, Linguistik und Naturphilosophie umfassten.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Am 14. September 1769 wurde in Berlin ein Kind geboren, das die Wissenschaftsgeschichte verändern sollte. Friedrich Wilhelm Heinrich Alexander von Humboldt — bekannt als Alexander von Humboldt — hatte 89 Jahre seines Lebens, ein Erbe von 90 000 Talern und einen unstillbaren Wissensdurst, um die Welt anders sehen zu lehren. Während die Aufklärung das Wissen in Disziplinen zerlegte, fügte Humboldt es wieder zusammen — er war der letzte große <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Universalgelehrte</span>, dessen Forschungsfelder Botanik, Geologie, Mineralogie, Klimatologie, Geomagnetismus, Astronomie, Anthropologie, Linguistik und Naturphilosophie umfassten.</p>
 
 <h3>Die preußische Jugend und Goethes Schatten</h3>
-<p>Humboldt entstammte dem niederen Adel; sein Vater war Major der preußischen Armee, seine Mutter die Tochter eines wohlhabenden Hugenotten. Mit Wilhelm — seinem berühmten älteren Bruder — wurde er von Privatlehrern erzogen; einer davon, Joachim Heinrich Campe, war Aufklärer und Humanist. Alexander studierte ab 1787 in Frankfurt, dann in Göttingen und Hamburg, schließlich an der Bergakademie Freiberg in Sachsen, der damals führenden geowissenschaftlichen Hochschule. 1794 lernte er in Jena Goethe und Schiller kennen — Goethe war fast 50, Humboldt 25; die Freundschaft hielt 30 Jahre lang und prägte beide. Goethes Farbenlehre und seine <em>Metamorphose der Pflanzen</em> wirken in Humboldts Holismus nach; Humboldt wiederum lieferte Goethe naturwissenschaftliche Daten.</p>
+<p>Humboldt entstammte dem niederen Adel; sein Vater war Major der preußischen Armee, seine Mutter die Tochter eines wohlhabenden Hugenotten. Mit Wilhelm — seinem berühmten älteren Bruder — wurde er von Privatlehrern erzogen; einer davon, Joachim Heinrich Campe, war Aufklärer und Humanist. Alexander studierte ab 1787 in Frankfurt, dann in Göttingen und Hamburg, schließlich an der Bergakademie Freiberg in Sachsen, der damals führenden geowissenschaftlichen Hochschule. 1794 lernte er in Jena Goethe und Schiller kennen — Goethe war Mitte vierzig, Humboldt Mitte zwanzig; die Freundschaft hielt bis zu Goethes Tod 1832 und prägte beide. Goethes Farbenlehre und seine <em>Metamorphose der Pflanzen</em> wirken in Humboldts Holismus nach; Humboldt wiederum lieferte Goethe naturwissenschaftliche Daten.</p>
 
 <h3>Die <em>Forschungsreise</em> 1799-1804</h3>
-<p>Mit dem Tod der Mutter 1796 fiel Humboldt das Erbe zu, das er für eine Privat-Expedition nutzen wollte. Nach mehrjährigen Vorbereitungen brach er 1799 mit dem französischen Botaniker Aimé Bonpland von La Coruña in Spanien auf — fünf Jahre lang sollten sie Südamerika, Mexiko und Kuba bereisen. Sie erkundeten den Orinoco-Amazonas-Wasserweg, kletterten am Chimborazo (Ecuador) bis 5 917 m hoch — Weltrekord für 30 Jahre —, durchquerten die Anden, sammelten 60 000 Pflanzenexemplare, dokumentierten Erdbeben, Sternpositionen, Erdmagnetfelder, Erdaussichten der spanischen Kolonialwirtschaft. Humboldt hatte die modernsten Messinstrumente der Zeit dabei: Sextant, Barometer, Magnetometer, Theodolit. Im Mai 1804 endete die Reise mit einem Besuch bei US-Präsident Thomas Jefferson in Washington — drei Wochen Diskussion über Sklaverei, Verfassung, Geographie.</p>
+<p>Mit dem Tod der Mutter 1796 fiel Humboldt das Erbe zu, das er für eine Privat-Expedition nutzen wollte. Nach mehrjährigen Vorbereitungen brach er 1799 mit dem französischen Botaniker Aimé Bonpland von La Coruña in Spanien auf — fünf Jahre lang sollten sie Südamerika, Mexiko und Kuba bereisen. Sie erkundeten den Orinoco-Amazonas-Wasserweg, kletterten am Chimborazo (Ecuador) bis 5 917 m hoch — Weltrekord für 30 Jahre —, durchquerten die Anden, sammelten 60 000 Pflanzenexemplare, dokumentierten Erdbeben, Sternpositionen, Erdmagnetfelder, Daten der spanischen Kolonialwirtschaft. Humboldt hatte die modernsten Messinstrumente der Zeit dabei: Sextant, Barometer, Magnetometer, Theodolit. Im Mai 1804 endete die Reise mit einem Besuch bei US-Präsident Thomas Jefferson in Washington — drei Wochen Diskussion über Sklaverei, Verfassung, Geographie.</p>
 
 <h3>Die Erfindung der Klimakarte</h3>
 <p>Sein wichtigstes wissenschaftliches Vermächtnis ist die räumliche Wissenschaftsdarstellung. 1807 zeichnete er das berühmte <em>Naturgemälde der Anden</em>, sein <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Klimadiagramm</span>: Auf einem Querschnitt durch den Chimborazo trug er Pflanzen, Tiere, Temperatur, Luftdruck, Höhe gegeneinander auf. Es war die erste systematische Darstellung der Vegetationszonen mit der Höhe — ein Bild, das die ökologische Wissenschaft begründete. Zehn Jahre später, 1817, erfand er die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Isotherme</span> — die Verbindungslinie aller Orte gleicher Durchschnittstemperatur. Dieses Werkzeug ist 2026 noch in jedem Wetter-Atlas zu finden. Sein Konzept der <em>Isobaren</em> (gleicher Luftdruck) und <em>Isohypse</em> (gleiche Höhe) folgte derselben Logik.</p>
 
 <h3>Der <em>Humboldtstrom</em> und die Tropenmedizin</h3>
-<p>An der Pazifikküste vor Peru beobachtete Humboldt 1802 eine kalte Meeresströmung, die antarktisches Wasser nordwärts transportiert. Er erkannte: Diese Kalte erzeugt das aride Klima der peruanischen Küste — und gleichzeitig den weltgrößten Fischreichtum (Sardelle, Anchoveta). Heute heißt die Strömung <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Humboldtstrom</span>; sie versorgt 18 Prozent der globalen Meeresfischerei. Zur Tropenmedizin trug er bei, als er bei den indigenen Quechua die Heilkraft der Cinchona-Rinde gegen Malaria dokumentierte — Quecksilber-Verbindungen mit Chinin als Wirkstoff. Das Chinin wurde im 19. Jahrhundert die wichtigste Malaria-Therapie und ist Grundlage moderner Anti-Malaria-Mittel.</p>
+<p>An der Pazifikküste vor Peru beobachtete Humboldt 1802 eine kalte Meeresströmung, die antarktisches Wasser nordwärts transportiert. Er erkannte: Diese Kälte erzeugt das aride Klima der peruanischen Küste — und gleichzeitig den weltgrößten Fischreichtum (Sardelle, Anchoveta). Heute heißt die Strömung <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Humboldtstrom</span>; sie versorgt 18 Prozent der globalen Meeresfischerei. Zur Tropenmedizin trug er bei, als er bei den indigenen Quechua die Heilkraft der Cinchona-Rinde gegen Malaria dokumentierte — mit dem Alkaloid Chinin als Wirkstoff. Das Chinin wurde im 19. Jahrhundert die wichtigste Malaria-Therapie und ist Grundlage moderner Anti-Malaria-Mittel.</p>
 
 <h3><em>Kosmos</em> — das letzte große Werk</h3>
-<p>Nach der Reise lebte Humboldt 23 Jahre in Paris, wo er die wissenschaftliche Auswertung in 30 Bänden, 9 000 Seiten und 1 000 Tafeln publizierte (1807-1839, gemeinsam mit Bonpland). Er war 1827 nach Berlin zurückgekehrt; 1829 unternahm er auf Einladung des russischen Zaren Nikolaus I. eine zweite große Reise — Sibirien, Ural, Altai, Kasachstan, in 100 Tagen 14 500 km. Sein Lebenswerk fasste er ab 1845 im fünfbändigen <em>Kosmos</em> zusammen — <em>Entwurf einer physischen Weltbeschreibung</em>. Das Werk wurde in 11 Sprachen übersetzt; allein die deutsche Erstauflage verkaufte 80 000 Exemplare. Humboldt starb am 6. Mai 1859 in Berlin, drei Monate vor der Veröffentlichung von Darwins <em>On the Origin of Species</em>.</p>
+<p>Nach der Reise lebte Humboldt 23 Jahre in Paris, wo er die wissenschaftliche Auswertung in 30 Bänden, 9 000 Seiten und 1 000 Tafeln publizierte (1807-1839, gemeinsam mit Bonpland). Er war 1827 nach Berlin zurückgekehrt; 1829 unternahm er auf Einladung des russischen Zaren Nikolaus I. eine zweite große Reise — Sibirien, Ural, Altai, Kasachstan, in rund einem halben Jahr etwa 15 000 km. Sein Lebenswerk fasste er ab 1845 im fünfbändigen <em>Kosmos</em> zusammen — <em>Entwurf einer physischen Weltbeschreibung</em>. Das Werk wurde in 11 Sprachen übersetzt; allein die deutsche Erstauflage verkaufte 80 000 Exemplare. Humboldt starb am 6. Mai 1859 in Berlin, ein halbes Jahr vor der Veröffentlichung von Darwins <em>On the Origin of Species</em>.</p>
 
 <h3>Darwin, Bolívar und die globale Wirkung</h3>
-<p>Wer Humboldt las, dachte über die Erde anders. Der junge Charles Darwin trug seine sieben Bände <em>Personal Narrative</em> auf der Beagle 1831-1836 mit; er schrieb später, ohne Humboldt hätte er die Galápagos-Inseln nicht so analysiert, wie er es tat. Simón Bolívar, der Befreier Lateinamerikas, hatte Humboldt 1804 in Paris kennengelernt — er sah in den Beobachtungen des Preußen ein Programm für eine eigenständige Wissenschaft Südamerikas. Goethe nannte Humboldt einen <em>Brunnen mit vielen Röhren</em>; Lord Byron erwähnt ihn im <em>Don Juan</em>; in Manhattan, San Francisco, Quito, Buenos Aires, Lima, Mexiko-Stadt stehen Humboldt-Statuen. Der Name <em>Humboldt</em> erscheint in 11 Pflanzenarten, 13 Tierarten, einem Strom, einem Mondkrater, einem Fluss in Nevada, einem Park in San Francisco, einer Universität in Berlin (von Wilhelm 1810 gegründet) und einem Schule in Costa Rica.</p>
+<p>Wer Humboldt las, dachte über die Erde anders. Der junge Charles Darwin trug seine sieben Bände <em>Personal Narrative</em> auf der Beagle 1831-1836 mit; er schrieb später, ohne Humboldt hätte er die Galápagos-Inseln nicht so analysiert, wie er es tat. Simón Bolívar, der Befreier Lateinamerikas, hatte Humboldt 1804 in Paris kennengelernt — er sah in den Beobachtungen des Preußen ein Programm für eine eigenständige Wissenschaft Südamerikas. Goethe nannte Humboldt einen <em>Brunnen mit vielen Röhren</em>; Lord Byron erwähnt ihn im <em>Don Juan</em>; in Manhattan, San Francisco, Quito, Buenos Aires, Lima, Mexiko-Stadt stehen Humboldt-Statuen. Der Name <em>Humboldt</em> erscheint in 11 Pflanzenarten, 13 Tierarten, einem Strom, einem Mondkrater, einem Fluss in Nevada, einem Park in San Francisco, einer Universität in Berlin (von Wilhelm 1810 gegründet) und einer Schule in Costa Rica.</p>
 
 <h3>Die Wiederentdeckung — 21. Jahrhundert</h3>
-<p>Im 20. Jahrhundert war Humboldts Ruhm ramponiert; die Welt hatte ihren Blick auf Spezialisten gerichtet, nicht auf Polyhistoren. Eine Wiederentdeckung kam 2015 mit Andrea Wulfs <em>The Invention of Nature</em> — ein Bestseller in zehn Sprachen, der argumentiert: Humboldt war der erste, der die Erde als zusammenhängendes lebendiges System verstand. Damit war er der intellektuelle Vorläufer des modernen Klimadiskurses, der Umweltbewegung, der Ökologie. Wenn die Vereinten Nationen heute von <em>planetary boundaries</em> sprechen, von <em>Earth System Science</em>, vom <em>Anthropozän</em> — sie nutzen Humboldts Sprache.</p>
+<p>Im 20. Jahrhundert <span class="idiom" data-nr="66" tabindex="0" role="button">verschwand</span> Humboldt weitgehend <span class="idiom idiom-ende" data-nr="66" tabindex="0" role="button">von der Bildfläche</span>; die Welt hatte ihren Blick auf Spezialisten gerichtet, nicht auf Polyhistoren. Eine Wiederentdeckung kam 2015 mit Andrea Wulfs <em>The Invention of Nature</em> — ein Bestseller in zehn Sprachen, der argumentiert: Humboldt war der erste, der die Erde als zusammenhängendes lebendiges System verstand. Damit war er der intellektuelle Vorläufer des modernen Klimadiskurses, der Umweltbewegung, der Ökologie. Wenn die Vereinten Nationen heute von <em>planetary boundaries</em> sprechen, von <em>Earth System Science</em>, vom <em>Anthropozän</em> — sie nutzen Humboldts Sprache.</p>
 
 <h3>Bilanz</h3>
 <p>Alexander von Humboldt war nicht nur ein Wissenschaftler — er war ein Programm. Sein Programm besagte: Die Welt zu verstehen, heißt sie als Ganzes zu sehen, nicht als Summe getrennter Teile. Diese Idee gewann 2026, mit Klimakrise, Biodiversitätsverlust und ökonomischer Globalisierung, neue Aktualität. Wer sich heute mit der Erde befassen will — als Wissenschaftler, als Politiker, als Bürger — kann bei Humboldt anfangen. Sein 250. Geburtstag 2019 wurde in Berlin, Mexiko-Stadt, Quito, Lima und Caracas mit Ausstellungen begangen; das Humboldt-Forum im wiederaufgebauten Berliner Schloss eröffnete 2021 als zentraler Ort dieses Erbes. Humboldt war der erste Klimaforscher — und er bleibt einer der wichtigsten.</p></div>
@@ -829,7 +857,9 @@ var satzbauData = [
     valid: [['sein', 'Bruder', 'Wilhelm', 'gründete', '1810', 'die', 'Berliner', 'Universität', ',', 'die', 'heute', 'Humboldts', 'Namen', 'trägt']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🎓 the polymath", "artikel": "der", "de": "Universalgelehrte", "plural": "Universalgelehrte"}, {"id": 2, "type": "n", "en": "🧭 the research expedition", "artikel": "die", "de": "Forschungsreise", "plural": "Forschungsreisen"}, {"id": 3, "type": "n", "en": "🌿 the botany", "artikel": "die", "de": "Botanik", "plural": "–"}, {"id": 4, "type": "n", "en": "🌋 the volcano", "artikel": "der", "de": "Vulkan", "plural": "Vulkane"}, {"id": 5, "type": "n", "en": "🌡️ the isotherm", "artikel": "die", "de": "Isotherme", "plural": "Isothermen"}, {"id": 6, "type": "n", "en": "🌊 the current", "artikel": "die", "de": "Strömung", "plural": "Strömungen"}, {"id": 7, "type": "n", "en": "📈 the data set", "artikel": "der", "de": "Datensatz", "plural": "Datensätze"}, {"id": 8, "type": "n", "en": "🦅 the species", "artikel": "die", "de": "Spezies", "plural": "Spezies"}, {"id": 9, "type": "n", "en": "🤝 the contribution", "artikel": "der", "de": "Beitrag", "plural": "Beiträge"}, {"id": 10, "type": "n", "en": "🌍 the recognition", "artikel": "die", "de": "Anerkennung", "plural": "–"}, {"id": 11, "type": "adj", "en": "📚 well-known", "artikel": "", "de": "namhaft", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌟 significant", "artikel": "", "de": "bedeutend", "plural": "–"}, {"id": 13, "type": "v", "en": "🔍 to discover", "artikel": "", "de": "entdecken", "plural": "–"}, {"id": 14, "type": "v", "en": "📊 to evaluate / analyse", "artikel": "", "de": "auswerten", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🎓 the polymath", "artikel": "der", "de": "Universalgelehrte", "plural": "Universalgelehrte"}, {"id": 2, "type": "n", "en": "🧭 the research expedition", "artikel": "die", "de": "Forschungsreise", "plural": "Forschungsreisen"}, {"id": 3, "type": "n", "en": "🌿 the botany", "artikel": "die", "de": "Botanik", "plural": "–"}, {"id": 4, "type": "n", "en": "🌋 the volcano", "artikel": "der", "de": "Vulkan", "plural": "Vulkane"}, {"id": 5, "type": "n", "en": "🌡️ the isotherm", "artikel": "die", "de": "Isotherme", "plural": "Isothermen"}, {"id": 6, "type": "n", "en": "🌊 the current", "artikel": "die", "de": "Strömung", "plural": "Strömungen"}, {"id": 7, "type": "n", "en": "📈 the data set", "artikel": "der", "de": "Datensatz", "plural": "Datensätze"}, {"id": 8, "type": "n", "en": "🦅 the species", "artikel": "die", "de": "Spezies", "plural": "Spezies"}, {"id": 9, "type": "n", "en": "🤝 the contribution", "artikel": "der", "de": "Beitrag", "plural": "Beiträge"}, {"id": 10, "type": "n", "en": "🌍 the recognition", "artikel": "die", "de": "Anerkennung", "plural": "–"}, {"id": 11, "type": "adj", "en": "📚 well-known", "artikel": "", "de": "namhaft", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌟 significant", "artikel": "", "de": "bedeutend", "plural": "–"}, {"id": 13, "type": "v", "en": "🔍 to discover", "artikel": "", "de": "entdecken", "plural": "–"}, {"id": 14, "type": "v", "en": "📊 to evaluate / analyse", "artikel": "", "de": "auswerten", "plural": "–"}
+ ,{"id": "rw66", "type": "p", "en": "💬 to vanish from the scene", "de": "von der Bildfläche verschwinden", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3017RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1779,6 +1809,7 @@ var SP_DATA = [
   ],
   "loesung": "auswerten"
  }
+ ,{"cue": "💬 to vanish from the scene", "luecke": "", "ok": ["bildfläche"], "loesung": "von der Bildfläche verschwinden (plötzlich nicht mehr da sein; nicht mehr gesehen werden)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1952,6 +1983,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 66, "grundform": "von der Bildfläche verschwinden", "bedeutung": "plötzlich nicht mehr da sein; nicht mehr gesehen werden", "bild": "Die Bildfläche ist der sichtbare Bereich eines Bildes, z. B. einer Kinoleinwand.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Nach dem Skandal ist der Manager von der Bildfläche verschwunden."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

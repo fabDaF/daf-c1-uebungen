@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -620,7 +647,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Blumenkohl zum verzauberten Webstuhl — eine Reise durch das menschliche Gehirn</div>
       <div class="section-sub">Eine neurowissenschaftliche Hintergrundanalyse zu Anatomie, Funktion und Plastizität des komplexesten Organs.</div>
-      <div class="lese-text"><p>Es wiegt etwa 1,4 Kilogramm und ist nicht viel größer als ein Blumenkohl. Doch dieses Organ — das menschliche <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Gehirn</span> — ist die komplexeste Struktur im uns bekannten Universum. Es enthält rund 86 Milliarden <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Neuronen</span>, die durch etwa 100 Billionen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Synapsen</span> miteinander verbunden sind — mehr Verknüpfungen, als die Milchstraße Sterne hat. Und obwohl die Hirnforschung seit über 200 Jahren intensiv arbeitet, kennen wir die meisten seiner Geheimnisse noch nicht. Dieser Text gibt einen Überblick über das, was die moderne Neurowissenschaft bisher herausgefunden hat — und über die hartnäckigen Mythen, die sie längst widerlegt.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Es wiegt etwa 1,4 Kilogramm und ist nicht viel größer als ein Blumenkohl. Doch dieses Organ — das menschliche <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Gehirn</span> — ist die komplexeste Struktur im uns bekannten Universum. Es enthält rund 86 Milliarden <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Neuronen</span>, die durch etwa 100 Billionen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Synapsen</span> miteinander verbunden sind — mehr Verknüpfungen, als die Milchstraße Sterne hat. Und obwohl die Hirnforschung seit über 200 Jahren intensiv arbeitet, kennen wir die meisten seiner Geheimnisse noch nicht. Dieser Text gibt einen Überblick über das, was die moderne Neurowissenschaft bisher herausgefunden hat — und über die hartnäckigen Mythen, die sie längst widerlegt.</p>
 
 <h3>Anatomie — vier Hauptbereiche</h3>
 <p>Das Gehirn lässt sich grob in vier Areale unterteilen. Das <em>Großhirn</em> (Cerebrum) macht 80 Prozent der Hirnmasse aus und ist Sitz der bewussten Wahrnehmung, des Denkens und der Sprache. Es ist in zwei Hemisphären aufgeteilt, verbunden durch den <em>Balken</em> (Corpus callosum) mit etwa 200 Millionen Nervenfasern. Würde man die zerfurchte Großhirnrinde glätten, hätte sie die Größe einer Tageszeitung — etwa 2.000 Quadratzentimeter. Das <em>Kleinhirn</em> (Cerebellum) sitzt unter dem Großhirn und steuert Gleichgewicht, Feinmotorik und Bewegungs­koordination — wer Klavier spielt oder eine Sprache lernt, trainiert vor allem sein Kleinhirn. Das <em>Zwischenhirn</em> mit Thalamus und Hypothalamus ist die Schaltstelle für sensorische Signale und Hormone. Der <em>Hirnstamm</em> schließlich kontrolliert die elementaren Funktionen: Atmung, Herzschlag, Blutdruck, Schluckreflex.</p>
@@ -635,7 +663,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Wenn dein Herz zu rasen beginnt, weil im Augenwinkel ein Schatten sich bewegt — bevor du überhaupt bewusst registriert hast, dass es nur ein Vorhang war —, hat deine <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Amygdala</span> reagiert. Diese mandelförmige Struktur (vom griechischen <em>amygdale</em> = Mandel) im Temporallappen verarbeitet Furcht und emotionales Erleben. Joseph LeDoux (NYU) hat seit 1986 gezeigt, dass die Amygdala über einen direkten Pfad vom Sehnerv aktiviert wird — schneller, als der Cortex Bewusstsein vom Reiz erlangen kann. Bei Patienten mit beidseitiger Amygdala-Schädigung — etwa der berühmten <em>S.M.</em> mit Urbach-Wiethe-Syndrom — fehlt die Furcht völlig. Sie schlafen mit Schlangen, nähern sich Räubern unbekümmert, durchlaufen Albträume ohne Erschrecken. Die Amygdala ist überlebensnotwendig.</p>
 
 <h3>Die Mythen — 10 Prozent und linke vs. rechte Hirnhälfte</h3>
-<p>Über das Gehirn kursieren hartnäckige Falschannahmen. Der erste ist der <em>10-Prozent-Mythos</em> — wir nutzten angeblich nur 10 Prozent unseres Gehirns, der Rest läge brach. Dieser Mythos lässt sich bis 1907 zurückverfolgen (psychologisches Buch von William Walker Atkinson), wurde 1929 von einer Carnegie-Werbung verstärkt und 2014 vom Hollywood-Film <em>Lucy</em> mit Scarlett Johansson popularisiert. Die Wahrheit: fMRT-Studien zeigen, dass im Laufe eines normalen Tages praktisch jede Hirnregion aktiv ist. Der zweite Mythos: <em>Linke Hirnhälfte = logisch, rechte = kreativ</em>. Diese Vereinfachung geht auf die Split-Brain-Studien von Roger Sperry (Caltech, Nobelpreis 1981) zurück, die zwar zeigten, dass Sprache überwiegend links lokalisiert ist, aber nicht, dass Persönlichkeitstypen sich auf eine Seite reduzieren lassen. Aktuelle Studien (Nielsen et al., Utah, 2013) zeigen: Kreative Menschen aktivieren beide Hemisphären gleichermaßen.</p>
+<p>Über das Gehirn kursieren hartnäckige Falschannahmen. Die erste ist der <em>10-Prozent-Mythos</em> — wir nutzten angeblich nur 10 Prozent unseres Gehirns, der Rest läge brach. Dieser Mythos geht vermutlich auf eine Bemerkung des Psychologen William James (1907) zurück, wurde 1929 durch eine Anzeige sowie 1936 durch das Vorwort zu Dale Carnegies Bestseller verbreitet und 2014 vom Hollywood-Film <em>Lucy</em> mit Scarlett Johansson popularisiert. Die Wahrheit: fMRT-Studien zeigen, dass im Laufe eines normalen Tages praktisch jede Hirnregion aktiv ist. Der zweite Mythos: <em>Linke Hirnhälfte = logisch, rechte = kreativ</em>. Diese Vereinfachung geht auf die Split-Brain-Studien von Roger Sperry (Caltech, Nobelpreis 1981) zurück, die zwar zeigten, dass Sprache überwiegend links lokalisiert ist, aber nicht, dass Persönlichkeitstypen sich auf eine Seite reduzieren lassen. Aktuelle Studien (Nielsen et al., Utah, 2013) zeigen: Kreative Menschen aktivieren beide Hemisphären gleichermaßen.</p>
 
 <h3>Plastizität — das Gehirn verändert sich</h3>
 <p>Lange galt das erwachsene Gehirn als unveränderlich. Heute wissen wir das Gegenteil: das Gehirn ist <em>plastisch</em>. Wer eine neue Sprache lernt, baut neue Synapsen. Wer ein Instrument übt, verstärkt Verbindungen im motorischen Cortex. Eleanor Maguire (UCL) zeigte 2000, dass Londoner Taxifahrer einen messbar vergrößerten posterioren Hippocampus haben — sie müssen die 25.000 Straßen ihrer Stadt auswendig lernen, was Jahre dauert. Auch nach Schlaganfällen können benachbarte Hirnregionen Funktionen übernehmen — die Grundlage der modernen Rehabilitation. Plastizität bleibt das ganze Leben erhalten, auch wenn sie im Alter nachlässt.</p>
@@ -644,7 +672,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Im Schlaf — vor allem im REM-Schlaf, der jede Nacht etwa 90 Minuten dauert — konsolidiert das Gehirn das am Tag Gelernte. Forschungen von Matthew Walker (UC Berkeley) seit 2003 zeigen: Wer nach dem Lernen ausreichend schläft, behält das Gelernte 30 bis 40 Prozent besser als wer kürzer schläft. Der Hippocampus spielt im Schlaf alte Erinnerungen ab und transferiert sie in den Cortex. Träume sind Nebenprodukte dieses Prozesses — eine Art mentaler Bauarbeiten, die der Wachzustand dann nicht mehr zu Gesicht bekommt. Walkers Buch <em>Why We Sleep</em> (2017) wurde ein Bestseller und prägte die Schlaf-Wissenschaft der 2020er.</p>
 
 <h3>Bilanz</h3>
-<p>Das menschliche Gehirn ist ein Wunderwerk — und zugleich noch immer ein Rätsel. Wir wissen, wo Erinnerungen entstehen (Hippocampus), wo Furcht residiert (Amygdala), wo Vernunft regiert (präfrontaler Cortex), und wir wissen, dass es plastisch ist und sich ein Leben lang verändert. Wir wissen aber nicht, wie genau aus elektrischen Signalen Bewusstsein entsteht — das sogenannte <em>harte Problem</em> der Bewusstseins­forschung, von David Chalmers 1995 formuliert, ist bis heute ungelöst. Der Neurologe Sherrington formulierte 1937: <em>Das Gehirn ist ein verzauberter Webstuhl.</em> Diese Metapher gilt noch immer. Wer es im 21. Jahrhundert versteht, lernt zugleich Demut: was an uns am erstaunlichsten ist, kennen wir am wenigsten.</p></div>
+<p>Das menschliche Gehirn ist ein Wunderwerk — und zugleich noch immer ein Rätsel. Wir wissen, wo Erinnerungen entstehen (Hippocampus), wo Furcht residiert (Amygdala), wo Vernunft regiert (präfrontaler Cortex), und wir wissen, dass es plastisch ist und sich ein Leben lang verändert. Wie genau aus elektrischen Signalen Bewusstsein entsteht, darüber <span class="idiom" data-nr="35" tabindex="0" role="button">tappen</span> wir aber noch <span class="idiom idiom-ende" data-nr="35" tabindex="0" role="button">im Dunkeln</span> — das sogenannte <em>harte Problem</em> der Bewusstseins­forschung, von David Chalmers 1995 formuliert, ist bis heute ungelöst. Der Neurologe Sherrington formulierte 1937: <em>Das Gehirn ist ein verzauberter Webstuhl.</em> Diese Metapher gilt noch immer. Wer es im 21. Jahrhundert versteht, lernt zugleich Demut: was an uns am erstaunlichsten ist, kennen wir am wenigsten.</p></div>
     </div>
   </div>
 
@@ -830,7 +858,9 @@ var satzbauData = [
     valid: [['im', 'Schlaf', 'konsolidiert', 'das', 'Gehirn', 'die', 'Erinnerungen', 'des', 'Tages', ',', 'damit', 'wir', 'das', 'Gelernte', 'dauerhaft', 'behalten']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🧠 the brain", "artikel": "das", "de": "Gehirn", "plural": "Gehirne"}, {"id": 2, "type": "n", "en": "⚡ the neuron", "artikel": "das", "de": "Neuron", "plural": "Neuronen"}, {"id": 3, "type": "n", "en": "🔌 the synapse", "artikel": "die", "de": "Synapse", "plural": "Synapsen"}, {"id": 4, "type": "n", "en": "🧬 the hippocampus", "artikel": "der", "de": "Hippocampus", "plural": "Hippocampi"}, {"id": 5, "type": "n", "en": "😨 the amygdala", "artikel": "die", "de": "Amygdala", "plural": "Amygdalae"}, {"id": 6, "type": "n", "en": "🎯 the prefrontal cortex", "artikel": "der", "de": "präfrontale Cortex", "plural": "–"}, {"id": 7, "type": "n", "en": "📚 the memory", "artikel": "das", "de": "Gedächtnis", "plural": "–"}, {"id": 8, "type": "n", "en": "🧠 the cerebellum", "artikel": "das", "de": "Kleinhirn", "plural": "–"}, {"id": 9, "type": "n", "en": "💭 the thought", "artikel": "der", "de": "Gedanke", "plural": "Gedanken"}, {"id": 10, "type": "n", "en": "🔄 the plasticity", "artikel": "die", "de": "Plastizität", "plural": "–"}, {"id": 11, "type": "adj", "en": "🧠 neuronal", "artikel": "", "de": "neuronal", "plural": "–"}, {"id": 12, "type": "adj", "en": "🔄 plastic, malleable", "artikel": "", "de": "plastisch", "plural": "–"}, {"id": 13, "type": "v", "en": "💭 to think", "artikel": "", "de": "denken", "plural": "–"}, {"id": 14, "type": "v", "en": "📚 to remember", "artikel": "", "de": "sich erinnern", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🧠 the brain", "artikel": "das", "de": "Gehirn", "plural": "Gehirne"}, {"id": 2, "type": "n", "en": "⚡ the neuron", "artikel": "das", "de": "Neuron", "plural": "Neuronen"}, {"id": 3, "type": "n", "en": "🔌 the synapse", "artikel": "die", "de": "Synapse", "plural": "Synapsen"}, {"id": 4, "type": "n", "en": "🧬 the hippocampus", "artikel": "der", "de": "Hippocampus", "plural": "Hippocampi"}, {"id": 5, "type": "n", "en": "😨 the amygdala", "artikel": "die", "de": "Amygdala", "plural": "Amygdalae"}, {"id": 6, "type": "n", "en": "🎯 the prefrontal cortex", "artikel": "der", "de": "präfrontale Cortex", "plural": "–"}, {"id": 7, "type": "n", "en": "📚 the memory", "artikel": "das", "de": "Gedächtnis", "plural": "–"}, {"id": 8, "type": "n", "en": "🧠 the cerebellum", "artikel": "das", "de": "Kleinhirn", "plural": "–"}, {"id": 9, "type": "n", "en": "💭 the thought", "artikel": "der", "de": "Gedanke", "plural": "Gedanken"}, {"id": 10, "type": "n", "en": "🔄 the plasticity", "artikel": "die", "de": "Plastizität", "plural": "–"}, {"id": 11, "type": "adj", "en": "🧠 neuronal", "artikel": "", "de": "neuronal", "plural": "–"}, {"id": 12, "type": "adj", "en": "🔄 plastic, malleable", "artikel": "", "de": "plastisch", "plural": "–"}, {"id": 13, "type": "v", "en": "💭 to think", "artikel": "", "de": "denken", "plural": "–"}, {"id": 14, "type": "v", "en": "📚 to remember", "artikel": "", "de": "sich erinnern", "plural": "–"}
+ ,{"id": "rw35", "type": "p", "en": "💬 to be in the dark", "de": "im Dunkeln tappen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3063RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1780,6 +1810,7 @@ var SP_DATA = [
   ],
   "loesung": "sich erinnern"
  }
+ ,{"cue": "💬 to be in the dark", "luecke": "", "ok": ["tapp|dunkeln", "getappt|dunkeln"], "loesung": "im Dunkeln tappen (etwas nicht wissen, keine Spur haben)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1953,6 +1984,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 35, "grundform": "im Dunkeln tappen", "bedeutung": "etwas nicht wissen, keine Spur haben", "bild": "Man tastet sich im Dunkeln vorwärts, ohne etwas zu sehen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Polizei tappt noch im Dunkeln."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

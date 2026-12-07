@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -620,7 +647,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Strand Magazine zu Saramago — H.G. Wells und das Land der Blinden</div>
       <div class="section-sub">Eine literatur- und kulturwissenschaftliche Hintergrundanalyse zu einer 120 Jahre alten Allegorie.</div>
-      <div class="lese-text"><p>1904 erschien in der Londoner Zeitschrift <em>The Strand Magazine</em> eine kurze <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Erzählung</span>, die ein altes Sprichwort literarisch durchspielte: <em>Im Land der Blinden ist der Einäugige König.</em> Was wäre, wenn ein Sehender — eine Welt der Blinden betritt? Wäre er König? Oder Außenseiter? Oder eine Bedrohung? Der englische Autor Herbert George Wells erzählte davon eine Geschichte, die seither als Klassiker der Weltliteratur gilt. Sie heißt <em>The Country of the Blind</em>, deutsch <em>Das Land der Blinden</em>, und sie ist nicht nur eine spannende Abenteuer­erzählung, sondern auch eine philosophische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Allegorie</span> über Wahrnehmung, Macht und Andersartigkeit.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>1904 erschien in der Londoner Zeitschrift <em>The Strand Magazine</em> eine kurze <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Erzählung</span>, die ein altes Sprichwort literarisch durchspielte: <em>Im Land der Blinden ist der Einäugige König.</em> Was wäre, wenn ein Sehender — eine Welt der Blinden betritt? Wäre er König? Oder Außenseiter? Oder eine Bedrohung? Der englische Autor Herbert George Wells erzählte davon eine Geschichte, die seither als Klassiker der Weltliteratur gilt. Sie heißt <em>The Country of the Blind</em>, deutsch <em>Das Land der Blinden</em>, und sie ist nicht nur eine spannende Abenteuer­erzählung, sondern auch eine philosophische <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Allegorie</span> über Wahrnehmung, Macht und Andersartigkeit.</p>
 
 <h3>Der Autor — H.G. Wells (1866–1946)</h3>
 <p>Herbert George Wells, geboren am 21. September 1866 in Bromley, Kent, gehört neben Jules Verne zu den Vätern der modernen Science-Fiction. Er war Sohn eines Cricketspielers und einer Hausangestellten, durchlief eine harte Kindheit, studierte Biologie bei Thomas Huxley (jenem <em>Darwins Bulldogge</em>, der 1860 in Oxford die Evolutionsdebatte gewann) und wurde schließlich Schriftsteller. Seine Hauptwerke — <em>Die Zeitmaschine</em> (1895), <em>Die Insel des Dr. Moreau</em> (1896), <em>Der Unsichtbare</em> (1897), <em>Krieg der Welten</em> (1898) — schufen viele Topoi, die seither die Gattung prägen: Zeitreise, Genmanipulation, Unsichtbarkeit, Marsianer-Invasion. Wells war auch politischer Vordenker, Vorkämpfer für eine sozialistische Weltgesellschaft und für die Welt­bürger­schaft. Er starb am 13. August 1946 in London.</p>
@@ -632,13 +660,13 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Die Blinden begreifen Nunez nicht als überlegen, sondern als gestört. Sie haben ihre Welt perfekt nach ihren Sinneskanälen organisiert: Häuser ohne Fenster, klare akustische Wege, präzise Tasthandwerke, ein Zeitsystem nach Temperatur und Wind. Wer von <em>Sehen</em> spricht, redet in ihren Augen wahnhaft. Nunez wird vom <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Außenseiter</span> zum Patienten; sein <em>Defekt</em> — die seltsamen Augen — soll operativ entfernt werden, um ihn zu heilen. Als Nunez sich in eine junge Frau verliebt und sie heiraten will, fordern die Dorfältesten als Bedingung die Blendung. Wells' Geschichte fragt: Wer ist der Behinderte, wenn die Mehrheit anders sieht?</p>
 
 <h3>Die zwei Fassungen — 1904 und 1939</h3>
-<p>Die Originalfassung von 1904 endet mehrdeutig. Nunez flieht in der Nacht der Operation, klettert die Berghänge hinauf und ist ein letztes Mal allein mit dem Sternenhimmel — die Geschichte schließt offen. 1939, kurz vor Ausbruch des Zweiten Weltkriegs, schrieb Wells eine zweite, dramatischere Version. Hier rutscht das Tal durch ein Erdbeben in eine Schlucht; Nunez, der gerade auf dem Berg ist, kann fliehen, doch das Tal — die Blinde Gemeinschaft mitsamt seiner geliebten Medina — geht unter. Die Pointe der zweiten Fassung ist düster: Es ist ein Sieg des Sehens, aber er ist mit dem Verlust einer ganzen Welt erkauft. Wells' Pessimismus 1939 ist verständlich — Faschismus und Krieg waren die historische Lage.</p>
+<p>Die Originalfassung von 1904 endet mehrdeutig. Nunez flieht in der Nacht der Operation, klettert die Berghänge hinauf und ist ein letztes Mal allein mit dem Sternenhimmel — die Geschichte schließt offen. 1939, kurz vor Ausbruch des Zweiten Weltkriegs, schrieb Wells eine zweite, dramatischere Version. Hier rutscht das Tal durch ein Erdbeben in eine Schlucht; Nunez, der gerade auf dem Berg ist, kann fliehen, doch das Tal — die blinde Gemeinschaft — geht unter; nur seine geliebte Medina-saroté kann er mit sich retten. Die Pointe der zweiten Fassung ist düster: Es ist ein Sieg des Sehens, aber er ist mit dem Verlust einer ganzen Welt erkauft. Wells' Pessimismus 1939 ist verständlich — Faschismus und Krieg waren die historische Lage.</p>
 
 <h3>Allegorische Lesarten</h3>
-<p>Die Erzählung ist hochgradig allegorisch und wurde unterschiedlich gedeutet. Eine erste Lesart: Wahrnehmungstheorie. Wer eine Mehrheits­erfahrung nicht teilt, gilt nicht als überlegen, sondern als gestört. Die Geschichte illustriert, was Sapir-Whorf erst zwei Jahrzehnte später formulierten: Sprache und Wahrnehmungs­konventionen prägen das, was als <em>real</em> gilt. Eine zweite Lesart: Behinderung. Was ist Behinderung, was Norm? Die <em>Disability Studies</em> seit den 1980ern lesen Wells als Beleg dafür, dass Behinderung gesellschaftlich konstruiert ist — nicht das körperliche Merkmal definiert sie, sondern die Mehrheits­umgebung. Eine dritte Lesart: Macht. Wer die Mehrheit ist, definiert die Norm. Diese Lesart ist von Foucault bis zu modernen Identitäts­diskursen aufgegriffen worden.</p>
+<p>Die Erzählung ist hochgradig allegorisch und wurde unterschiedlich gedeutet. Eine erste Lesart: Wahrnehmungstheorie. Wer <span class="idiom idiom-ende" data-nr="75" tabindex="0" role="button">aus dem Rahmen fällt</span>, weil er eine Mehrheits­erfahrung nicht teilt, gilt nicht als überlegen, sondern als gestört. Die Geschichte illustriert, was Sapir und Whorf erst zwei Jahrzehnte später formulierten: Sprache und Wahrnehmungs­konventionen prägen das, was als <em>real</em> gilt. Eine zweite Lesart: Behinderung. Was ist Behinderung, was Norm? Die <em>Disability Studies</em> seit den 1980ern lesen Wells als Beleg dafür, dass Behinderung gesellschaftlich konstruiert ist — nicht das körperliche Merkmal definiert sie, sondern die Mehrheits­umgebung. Eine dritte Lesart: Macht. Wer die Mehrheit ist, definiert die Norm. Diese Lesart ist von Foucault bis zu modernen Identitäts­diskursen aufgegriffen worden.</p>
 
 <h3>Adaptionen und Wirkung</h3>
-<p>Die Erzählung wurde mehrfach verfilmt — eine BBC-Produktion 1959, eine spanische Verfilmung 1971, ein französisches Hörspiel mit Jean-Louis Trintignant 1985. Auch literarisch wirkt sie nach: Jose Saramagos <em>Die Stadt der Blinden</em> (1995, Nobelpreis für Literatur 1998) erzählt eine inverse Variante — eine Welt der Sehenden wird epidemisch blind. Saramago kannte Wells und verbeugte sich literarisch vor ihm. <em>Das Land der Blinden</em> ist auch in der Behindertenrechts­bewegung kanonisch — die Internationale Konvention der Rechte von Menschen mit Behinderungen (UN, 2006) verweist auf Wells als frühen Sensibilisator. Im Schulunterricht wird die Erzählung in den Lehrplänen vieler Länder als Standardlektüre geführt.</p>
+<p>Die Erzählung wurde mehrfach verfilmt — eine BBC-Produktion 1959, eine spanische Verfilmung 1971, ein französisches Hörspiel mit Jean-Louis Trintignant 1985. Auch literarisch wirkt sie nach: José Saramagos <em>Die Stadt der Blinden</em> (1995, Nobelpreis für Literatur 1998) erzählt eine inverse Variante — eine Welt der Sehenden wird epidemisch blind. Saramago kannte Wells und verbeugte sich literarisch vor ihm. <em>Das Land der Blinden</em> ist auch in der Behindertenrechts­bewegung kanonisch. Im Schulunterricht wird die Erzählung in den Lehrplänen vieler Länder als Standardlektüre geführt.</p>
 
 <h3>Das berühmte <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Sprichwort</span></h3>
 <p>Der Satz <em>Im Land der Blinden ist der Einäugige König</em> ist deutlich älter als Wells' Erzählung. Die früheste Belegstelle ist Erasmus von Rotterdam in seinen <em>Adagia</em> von 1500 — er führte das Sprichwort als lateinisches <em>In regione caecorum rex est luscus</em> auf antike Quellen zurück. Im Deutschen ist es seit Sebastian Franck 1541 belegt. Die Ironie der Erzählung liegt darin, dass das Sprichwort in der konkreten Anwendung scheitert. Wer eine Mehrheit zu seiner Norm macht, lässt die Minderheit alt aussehen — auch wenn diese Minderheit aus theoretischer Sicht <em>überlegen</em> ist. Die Erzählung dekonstruiert ihre eigene Vorlage. Das ist große Literatur.</p>
@@ -827,7 +855,9 @@ var satzbauData = [
     valid: [['das', 'bekannte', 'Sprichwort', 'stammt', 'ursprünglich', 'von', 'Erasmus', 'von', 'Rotterdam', ',', 'der', 'es', 'auf', 'Latein', 'formuliert', 'hatte']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "📖 the narrative", "artikel": "die", "de": "Erzählung", "plural": "Erzählungen"}, {"id": 2, "type": "n", "en": "📜 the proverb", "artikel": "das", "de": "Sprichwort", "plural": "Sprichwörter"}, {"id": 3, "type": "n", "en": "🎭 the allegory", "artikel": "die", "de": "Allegorie", "plural": "Allegorien"}, {"id": 4, "type": "n", "en": "🔍 the perception", "artikel": "die", "de": "Wahrnehmung", "plural": "Wahrnehmungen"}, {"id": 5, "type": "n", "en": "👤 the outsider", "artikel": "der", "de": "Außenseiter", "plural": "Außenseiter"}, {"id": 6, "type": "n", "en": "🚫 the taboo", "artikel": "das", "de": "Tabu", "plural": "Tabus"}, {"id": 7, "type": "n", "en": "🌑 the dystopia", "artikel": "die", "de": "Dystopie", "plural": "Dystopien"}, {"id": 8, "type": "n", "en": "👁️ the eye", "artikel": "das", "de": "Auge", "plural": "Augen"}, {"id": 9, "type": "n", "en": "🌳 the valley", "artikel": "das", "de": "Tal", "plural": "Täler"}, {"id": 10, "type": "n", "en": "👨‍🦯 the blind person", "artikel": "der", "de": "Blinde", "plural": "Blinden"}, {"id": 11, "type": "adj", "en": "🎭 allegorical", "artikel": "", "de": "allegorisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "👤 isolated", "artikel": "", "de": "abgelegen", "plural": "–"}, {"id": 13, "type": "v", "en": "🔍 to perceive", "artikel": "", "de": "wahrnehmen", "plural": "–"}, {"id": 14, "type": "v", "en": "🎭 to interpret", "artikel": "", "de": "interpretieren", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "📖 the narrative", "artikel": "die", "de": "Erzählung", "plural": "Erzählungen"}, {"id": 2, "type": "n", "en": "📜 the proverb", "artikel": "das", "de": "Sprichwort", "plural": "Sprichwörter"}, {"id": 3, "type": "n", "en": "🎭 the allegory", "artikel": "die", "de": "Allegorie", "plural": "Allegorien"}, {"id": 4, "type": "n", "en": "🔍 the perception", "artikel": "die", "de": "Wahrnehmung", "plural": "Wahrnehmungen"}, {"id": 5, "type": "n", "en": "👤 the outsider", "artikel": "der", "de": "Außenseiter", "plural": "Außenseiter"}, {"id": 6, "type": "n", "en": "🚫 the taboo", "artikel": "das", "de": "Tabu", "plural": "Tabus"}, {"id": 7, "type": "n", "en": "🌑 the dystopia", "artikel": "die", "de": "Dystopie", "plural": "Dystopien"}, {"id": 8, "type": "n", "en": "👁️ the eye", "artikel": "das", "de": "Auge", "plural": "Augen"}, {"id": 9, "type": "n", "en": "🌳 the valley", "artikel": "das", "de": "Tal", "plural": "Täler"}, {"id": 10, "type": "n", "en": "👨‍🦯 the blind person", "artikel": "der", "de": "Blinde", "plural": "Blinden"}, {"id": 11, "type": "adj", "en": "🎭 allegorical", "artikel": "", "de": "allegorisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "👤 isolated", "artikel": "", "de": "abgelegen", "plural": "–"}, {"id": 13, "type": "v", "en": "🔍 to perceive", "artikel": "", "de": "wahrnehmen", "plural": "–"}, {"id": 14, "type": "v", "en": "🎭 to interpret", "artikel": "", "de": "interpretieren", "plural": "–"}
+ ,{"id": "rw75", "type": "p", "en": "💬 to stand out, be unusual", "de": "aus dem Rahmen fallen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3067RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1777,6 +1807,7 @@ var SP_DATA = [
   ],
   "loesung": "interpretieren"
  }
+ ,{"cue": "💬 to stand out, be unusual", "luecke": "", "ok": ["rahmen"], "loesung": "aus dem Rahmen fallen (ungewöhnlich sein, nicht ins Bild passen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1950,6 +1981,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 75, "grundform": "aus dem Rahmen fallen", "bedeutung": "ungewöhnlich sein, nicht ins Bild passen", "bild": "Ein Bild, das nicht in seinen Rahmen passt.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Sein Vorschlag fällt völlig aus dem Rahmen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

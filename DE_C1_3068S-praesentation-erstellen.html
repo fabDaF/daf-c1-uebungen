@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -620,22 +647,23 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Von Aristoteles über Steve Jobs zu TED — die Kunst der modernen Präsentation</div>
       <div class="section-sub">Eine kommunikationswissenschaftliche Hintergrundanalyse zu Vortragstechnik und Bühnen­präsenz.</div>
-      <div class="lese-text"><p>Wer im 21. Jahrhundert beruflich vorankommen will, kommt am Vortrag nicht vorbei. Eine Diplomarbeit verteidigen, ein Projektergebnis präsentieren, eine Kundenpräsentation halten, einen Wissenschafts­vortrag, einen TED-Talk, eine Hochzeits­rede — die Anlässe sind zahlreich. Die meisten Menschen halten in ihrem Berufs­leben hunderte von <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Präsentationen</span>. Trotzdem klagen Zuhörer regelmäßig über schlechte Vorträge — zu lang, zu langweilig, zu textlastig, zu nervös. Die gute Nachricht: Eine wirklich gute Präsentation lässt sich erlernen. Sie folgt erkennbaren Regeln, die seit Aristoteles entwickelt und von Steve Jobs perfektioniert wurden. Wer sie kennt, kann sich abheben.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wer im 21. Jahrhundert beruflich vorankommen will, kommt am Vortrag nicht vorbei. Eine Diplomarbeit verteidigen, ein Projektergebnis präsentieren, eine Kundenpräsentation halten, einen Wissenschafts­vortrag, einen TED-Talk, eine Hochzeits­rede — die Anlässe sind zahlreich. Die meisten Menschen halten in ihrem Berufs­leben hunderte von <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Präsentationen</span>. Trotzdem klagen Zuhörer regelmäßig über schlechte Vorträge — zu lang, zu langweilig, zu textlastig, zu nervös. Die gute Nachricht: Eine wirklich gute Präsentation lässt sich erlernen. Sie folgt erkennbaren Regeln, die seit Aristoteles entwickelt und von Steve Jobs perfektioniert wurden. Wer sie kennt, kann sich abheben.</p>
 
 <h3>Die antiken Wurzeln — Aristoteles bis Quintilian</h3>
 <p>Die Theorie des öffentlichen Vortrags ist über zweitausend Jahre alt. Aristoteles formulierte im 4. Jh. v. Chr. die <em>Rhetorik</em> mit ihren drei Säulen Ethos, Pathos, Logos. Cicero präzisierte 55 v. Chr. in <em>De Oratore</em> die fünf Phasen jeder Rede: <em>inventio</em> (Stoffsammlung), <em>dispositio</em> (Anordnung), <em>elocutio</em> (sprachliche Form), <em>memoria</em> (Auswendiglernen), <em>actio</em> (Vortrag mit Stimme und Gestik). Quintilian schließlich gab in <em>Institutio Oratoria</em> (95 n. Chr.) das Standardwerk der römischen Rhetorik­ausbildung — zwölf Bücher, jährlich an den Schulen der Antike gelesen, im 19. Jahrhundert noch Pflichtlektüre an deutschen Gymnasien. Wer heute eine gute Präsentation halten will, folgt unbewusst diesen 2000 Jahre alten Strukturen.</p>
 
 <h3>Die 10/20/30-Regel — Guy Kawasaki</h3>
-<p>Eine moderne Faustformel formulierte 2005 der Silicon-Valley-Investor Guy Kawasaki, ehemaliger Apple-Marketing-Manager: Die <em>10/20/30-Regel</em>. Eine Präsentation sollte maximal <em>10 Folien</em>, in <em>20 Minuten</em> und mit <em>Schriftgröße 30 Punkt</em> bestehen. Mehr Folien überfordern, längere Zeit ermüdet, kleinere Schrift wird nicht gelesen. Kawasaki entwickelte die Regel, weil er als Investor täglich Pitches anhörte und feststellte: Die schlechtesten Präsentationen waren stets die, die zu viel wollten. Die Regel hat sich als Daumenregel in Wirtschaft und Bildung weltweit durchgesetzt — auch wenn es Ausnahmen gibt (Forschungsvorträge dauern oft länger).</p>
+<p>Eine moderne Faustformel formulierte 2005 der Silicon-Valley-Investor Guy Kawasaki, ehemaliger Apple-Marketing-Manager: Die <em>10/20/30-Regel</em>. Eine Präsentation sollte aus höchstens <em>10 Folien</em> bestehen, nicht länger als <em>20 Minuten</em> dauern und keine Schrift unter 30 Punkt verwenden. Mehr Folien überfordern, längere Zeit ermüdet, kleinere Schrift wird nicht gelesen. Kawasaki entwickelte die Regel, weil er als Investor täglich Pitches anhörte und feststellte: Die schlechtesten Präsentationen waren stets die, die zu viel wollten. Die Regel hat sich als Daumenregel in Wirtschaft und Bildung weltweit durchgesetzt — auch wenn es Ausnahmen gibt (Forschungsvorträge dauern oft länger).</p>
 
 <h3>TED Talks — die 18-Minuten-Formel</h3>
 <p>1984 gründeten Richard Saul Wurman und Harry Marks in Monterey die <em>TED Conference</em> — Technology, Entertainment, Design. Seit 2006 sind die <em>TED Talks</em> kostenlos online verfügbar; bis 2026 wurden sie über 5 Milliarden Mal angesehen. Die Formel ist streng: maximal 18 Minuten, eine zentrale Idee, klare Struktur, persönliche Geschichten als Aufhänger, visuelle Folien als Ergänzung — nicht als Hauptelement. Studien (Carmine Gallo <em>Talk Like TED</em> 2014) analysieren die 500 erfolgreichsten Talks: Sie nutzen zu 65% die <em>Hero's Journey</em> als narratives Muster, halten 70% Augenkontakt mit dem <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Publikum</span> und sprechen 165 Wörter pro Minute — dem optimalen Tempo für Verständnis. Die Magic-Number 18 Minuten basiert auf neurokognitiven Befunden: nach dieser Zeit sinkt die Aufmerksamkeits­spanne dramatisch.</p>
 
 <h3>Steve Jobs — der Maßstab</h3>
-<p>Als modernste Vortragslegende gilt Steve Jobs. Seine iPhone-Keynote vom 9. Januar 2007 in San Francisco — 80 Minuten, in denen er die Welt der Smartphones revolutionierte — wird in Wirtschaftsschulen weltweit als Lehrbeispiel analysiert. Carmine Gallo (Bestseller­autor) destilliert in <em>The Presentation Secrets of Steve Jobs</em> (2009) die Formel: <em>Plant ein Storyboard, gibt eine Schlagzeile, baut spannende Visuals, verwendet Drei-er-Listen, erzählt Geschichten, übt obsessiv</em>. Jobs übte jede große Keynote nach Berichten der Apple-Mitarbeiter über 50 Stunden lang. Seine Ansage <em>One more thing…</em> ist seit 2007 ein Markenzeichen — Spannungs­bogen am Ende statt am Anfang.</p>
+<p>Als modernste Vortragslegende gilt Steve Jobs. Seine iPhone-Keynote vom 9. Januar 2007 in San Francisco — 80 Minuten, in denen er die Welt der Smartphones revolutionierte — wird in Wirtschaftsschulen weltweit als Lehrbeispiel analysiert. Carmine Gallo (Bestseller­autor) destilliert in <em>The Presentation Secrets of Steve Jobs</em> (2009) die Formel: <em>Plant ein Storyboard, gibt eine Schlagzeile, baut spannende Visuals, verwendet Drei-er-Listen, erzählt Geschichten, übt obsessiv</em>. Jobs übte jede große Keynote nach Berichten der Apple-Mitarbeiter über 50 Stunden lang. Seine Ansage <em>One more thing…</em> ist seit den späten 1990ern ein Markenzeichen — Spannungs­bogen am Ende statt am Anfang.</p>
 
 <h3>PowerPoint und seine Tücken — Tufte vs. Microsoft</h3>
-<p>Microsoft PowerPoint dominiert den Präsentations­markt seit 1990 — heute werden weltweit etwa 30 Millionen PowerPoint-<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Folien</span> pro Tag erstellt. Doch der Yale-Statistiker Edward Tufte veröffentlichte 2003 die polemische Schrift <em>The Cognitive Style of PowerPoint</em>, in der er das Programm scharf kritisierte: Die vorgegebenen Templates förderten Bullet-Point-Denken, oberflächliche Argumentation, zu wenig Daten pro Folie. Sein berühmtestes Beispiel: die NASA-Präsentation am 28. Januar 2003, in der die Risiken der Columbia-Hitze­schild-Beschädigung in einer komplizierten PowerPoint-Folie versteckt waren — die Crew starb am 1. Februar bei der Wieder­einführung. Tufte behauptete: PowerPoint hatte eine Mitschuld. Sein Bestseller hat das Bewusstsein für klare, daten­basierte Visualisierung gefördert.</p>
+<p>Microsoft PowerPoint dominiert den Präsentations­markt seit 1990 — heute werden weltweit etwa 30 Millionen PowerPoint-<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Folien</span> pro Tag erstellt. Doch der Yale-Statistiker Edward Tufte veröffentlichte 2003 die polemische Schrift <em>The Cognitive Style of PowerPoint</em>, in der er das Programm scharf kritisierte: Die vorgegebenen Templates förderten Bullet-Point-Denken, oberflächliche Argumentation, zu wenig Daten pro Folie. Sein berühmtestes Beispiel: die NASA-Präsentation am 28. Januar 2003, in der die Risiken der Columbia-Hitze­schild-Beschädigung in einer komplizierten PowerPoint-Folie versteckt waren und so <span class="idiom idiom-ende" data-nr="89" tabindex="0" role="button">unter den Tisch fielen</span> — die Crew starb am 1. Februar beim Wiedereintritt. Tufte behauptete: PowerPoint hatte eine Mitschuld. Sein Bestseller hat das Bewusstsein für klare, daten­basierte Visualisierung gefördert.</p>
 
 <h3>Körpersprache und Augenkontakt</h3>
 <p>Albert Mehrabian (UCLA) veröffentlichte 1971 die berühmte 7-38-55-Regel: Bei der Wirkung einer Botschaft entfallen <em>nur 7 Prozent</em> auf die Wörter, <em>38 Prozent</em> auf den Tonfall und <em>55 Prozent</em> auf die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Körpersprache</span>. Die Regel wurde oft missverstanden — sie gilt nur für emotionsbeladene Aussagen, nicht für sachliche. Doch der Kern stimmt: Körpersprache zählt. <em>Augenkontakt</em> ist dabei das wichtigste Element. Er signalisiert Selbstsicherheit, Präsenz und Respekt vor dem Publikum. Erfahrene Redner wechseln den Augenkontakt etwa alle drei Sekunden zwischen verschiedenen Personen oder Sektionen des Saales — das schafft das Gefühl, jeder werde persönlich angesprochen. <em>Power Posing</em> nach Amy Cuddy (Harvard, 2010) — eine raumgreifende, aufrechte Haltung — kann das eigene Selbstvertrauen messbar erhöhen.</p>
@@ -831,7 +859,9 @@ var satzbauData = [
     valid: [['weniger', 'Folien', 'und', 'eine', 'klarere', 'Struktur', 'wirken', 'professioneller', ',', 'als', 'das', 'Publikum', 'mit', 'Text', 'zu', 'überfrachten']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🎤 the presentation", "artikel": "die", "de": "Präsentation", "plural": "Präsentationen"}, {"id": 2, "type": "n", "en": "📊 the slide", "artikel": "die", "de": "Folie", "plural": "Folien"}, {"id": 3, "type": "n", "en": "🎯 the lecture, talk", "artikel": "der", "de": "Vortrag", "plural": "Vorträge"}, {"id": 4, "type": "n", "en": "👥 the audience", "artikel": "das", "de": "Publikum", "plural": "–"}, {"id": 5, "type": "n", "en": "🧍 the body language", "artikel": "die", "de": "Körpersprache", "plural": "–"}, {"id": 6, "type": "n", "en": "👀 the eye contact", "artikel": "der", "de": "Augenkontakt", "plural": "–"}, {"id": 7, "type": "n", "en": "📋 the structure, outline", "artikel": "die", "de": "Gliederung", "plural": "Gliederungen"}, {"id": 8, "type": "n", "en": "📊 the visualization", "artikel": "die", "de": "Visualisierung", "plural": "Visualisierungen"}, {"id": 9, "type": "n", "en": "💬 the introduction", "artikel": "die", "de": "Einleitung", "plural": "Einleitungen"}, {"id": 10, "type": "n", "en": "😰 the stage fright", "artikel": "das", "de": "Lampenfieber", "plural": "–"}, {"id": 11, "type": "adj", "en": "🎯 captivating", "artikel": "", "de": "fesselnd", "plural": "–"}, {"id": 12, "type": "adj", "en": "👑 sovereign, composed", "artikel": "", "de": "souverän", "plural": "–"}, {"id": 13, "type": "v", "en": "🎤 to present", "artikel": "", "de": "präsentieren", "plural": "–"}, {"id": 14, "type": "v", "en": "🎯 to captivate", "artikel": "", "de": "fesseln", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🎤 the presentation", "artikel": "die", "de": "Präsentation", "plural": "Präsentationen"}, {"id": 2, "type": "n", "en": "📊 the slide", "artikel": "die", "de": "Folie", "plural": "Folien"}, {"id": 3, "type": "n", "en": "🎯 the lecture, talk", "artikel": "der", "de": "Vortrag", "plural": "Vorträge"}, {"id": 4, "type": "n", "en": "👥 the audience", "artikel": "das", "de": "Publikum", "plural": "–"}, {"id": 5, "type": "n", "en": "🧍 the body language", "artikel": "die", "de": "Körpersprache", "plural": "–"}, {"id": 6, "type": "n", "en": "👀 the eye contact", "artikel": "der", "de": "Augenkontakt", "plural": "–"}, {"id": 7, "type": "n", "en": "📋 the structure, outline", "artikel": "die", "de": "Gliederung", "plural": "Gliederungen"}, {"id": 8, "type": "n", "en": "📊 the visualization", "artikel": "die", "de": "Visualisierung", "plural": "Visualisierungen"}, {"id": 9, "type": "n", "en": "💬 the introduction", "artikel": "die", "de": "Einleitung", "plural": "Einleitungen"}, {"id": 10, "type": "n", "en": "😰 the stage fright", "artikel": "das", "de": "Lampenfieber", "plural": "–"}, {"id": 11, "type": "adj", "en": "🎯 captivating", "artikel": "", "de": "fesselnd", "plural": "–"}, {"id": 12, "type": "adj", "en": "👑 sovereign, composed", "artikel": "", "de": "souverän", "plural": "–"}, {"id": 13, "type": "v", "en": "🎤 to present", "artikel": "", "de": "präsentieren", "plural": "–"}, {"id": 14, "type": "v", "en": "🎯 to captivate", "artikel": "", "de": "fesseln", "plural": "–"}
+ ,{"id": "rw89", "type": "p", "en": "💬 to fall by the wayside", "de": "unter den Tisch fallen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3068SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1773,6 +1803,7 @@ var SP_DATA = [
   ],
   "loesung": "präsentieren"
  }
+ ,{"cue": "💬 to fall by the wayside", "luecke": "", "ok": ["fall|tisch", "fiel|tisch", "gefallen|tisch"], "loesung": "unter den Tisch fallen (vergessen oder nicht beachtet werden)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1946,6 +1977,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 89, "grundform": "unter den Tisch fallen", "bedeutung": "vergessen oder nicht beachtet werden", "bild": "Was unter den Tisch fällt, sieht niemand mehr.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Bei der Planung ist das Budget für Weiterbildung unter den Tisch gefallen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

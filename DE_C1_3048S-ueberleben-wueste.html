@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,13 +646,14 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Mauro-Prosperi-Drama 1994 bis zur Bear-Grylls-Ära — Eine Geschichte des Wüstenüberlebens</div>
       <div class="section-sub">Eine survival- und sportgeschichtliche Hintergrundanalyse zum Wüstenmarathon, Wassermangel und Überlebenstraining.</div>
-      <div class="lese-text"><p>Im April 1994 startete der italienische Polizeioffizier <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mauro Prosperi</span> beim Marathon des Sables — einem 250-km-Etappenlauf durch die marokkanische Sahara. Er hatte sich monatelang vorbereitet, war 39 Jahre alt, ehemaliger Olympia-Pentathlet (Seoul 1984), in besten körperlichen Form. Am vierten Tag jedoch traf er auf einen massiven Sandsturm — die Streckenmarkierungen waren in Sekunden weggeblasen. Er rannte weiter, dachte, er sei noch auf Kurs. Tatsächlich verirrte er sich tagelang in die falsche Richtung. Über die nächsten neun Tage erlebte Prosperi eines der dramatischsten Survival-Szenarien der modernen Sport-Geschichte.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Im April 1994 startete der italienische Polizeioffizier <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mauro Prosperi</span> beim Marathon des Sables — einem 250-km-Etappenlauf durch die marokkanische Sahara. Er hatte sich monatelang vorbereitet, war 38 Jahre alt, ehemaliger Moderner Fünfkämpfer, in bester körperlicher Form. Am vierten Tag jedoch traf er auf einen massiven Sandsturm — die Streckenmarkierungen waren in Sekunden weggeblasen. Er rannte weiter, dachte, er sei noch auf Kurs. Tatsächlich verirrte er sich tagelang in die falsche Richtung. Über die nächsten neun Tage erlebte Prosperi eines der dramatischsten Survival-Szenarien der modernen Sport-Geschichte.</p>
 
 <h3>Der Marathon des Sables 1986-2026</h3>
-<p>Der Marathon des Sables wurde 1986 vom französischen Konzert-Promoter Patrick Bauer gegründet. Bauer war 1984 zu Fuß durch die marokkanische Sahara gelaufen — 350 km, allein, ohne Vorräte. Die Erfahrung inspirierte ihn zu einem extremem Etappenrennen. 1986 starteten 23 Pioniere; heute, 2026, nehmen jährlich rund 1 200 Läufer aus 50 Nationen teil. Sechs Tage, 250 km, eigene Verpflegung im Rucksack (etwa 8-12 kg), Wasser-Rationen werden vom Veranstalter ausgegeben. Tagestemperaturen erreichen 50 °C, nachts kühlt es bis 5 °C ab. Bisher gab es vier Todesfälle (1994, 1996, 2007, 2021), alle durch Herzversagen oder Hitzschlag — aber kein Todesfall durch Verirren wie bei Prosperi 1994. Der Lauf gilt als härteste Outdoor-Leistung im Reichweite gewöhnlicher Sportler.</p>
+<p>Der Marathon des Sables wurde 1986 vom französischen Konzert-Promoter Patrick Bauer gegründet. Bauer war 1984 zu Fuß durch die marokkanische Sahara gelaufen — 350 km, allein, ohne Vorräte. Die Erfahrung inspirierte ihn zu einem extremen Etappenrennen. 1986 starteten 23 Pioniere; heute, 2026, nehmen jährlich rund 1 200 Läufer aus 50 Nationen teil. Sechs Tage, 250 km, eigene Verpflegung im Rucksack (etwa 8-12 kg), Wasser-Rationen werden vom Veranstalter ausgegeben. Tagestemperaturen erreichen 50 °C, nachts kühlt es bis 5 °C ab. Bisher gab es vier Todesfälle (1994, 1996, 2007, 2021), alle durch Herzversagen oder Hitzschlag — aber kein Todesfall durch Verirren wie bei Prosperi 1994. Der Lauf gilt als härteste Outdoor-Leistung in Reichweite gewöhnlicher Sportler.</p>
 
 <h3>Prosperis neun Tage</h3>
-<p>Nach dem Sandsturm rannte Prosperi noch zwei Stunden weiter, dann verstand er: er war verloren. In seiner <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Hilflosigkeit</span> traf er eine entscheidende Wahl: Statt zu warten (was die meisten Survival-Trainer empfehlen), entschied er sich, weiter zu marschieren. Das war eine glückliche Entscheidung — die Suchaktion suchte ihn auf der falschen Seite des Sturms. Am dritten Tag erreichte er eine verlassene muslimische Moschee, wo er Schutz vor der Sonne fand. Er trank seinen eigenen Urin (Lehrbücher raten davon ab — es beschleunigt die Dehydrierung —, aber Prosperis Körper hatte sich angepasst). Er aß zwei Fledermäuse, die er in der Moschee fing, sowie tote Insekten, die er fand. Am fünften Tag versuchte er, sich aufzugeben — er schnitt sich die Pulsadern, doch die Dehydrierung hatte sein Blut so verdickt, dass es kaum heraustrat. Er nahm das als Zeichen und beschloss weiterzukämpfen.</p>
+<p>Nach dem Sandsturm rannte Prosperi noch zwei Stunden weiter, dann verstand er: er war verloren. In seiner <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Hilflosigkeit</span> traf er eine entscheidende Wahl: Statt zu warten (was die meisten Survival-Trainer empfehlen), entschied er sich, <span class="idiom idiom-ende" data-nr="10" tabindex="0" role="button">auf eigene Faust</span> weiterzumarschieren. Das war eine glückliche Entscheidung — die Suchaktion suchte ihn auf der falschen Seite des Sturms. Am dritten Tag erreichte er eine verlassene Moschee, wo er Schutz vor der Sonne fand. Er trank seinen eigenen Urin (Lehrbücher raten davon ab — es beschleunigt die Dehydrierung —, aber Prosperis Körper hatte sich angepasst). Er aß zwei Fledermäuse, die er in der Moschee fing, sowie tote Insekten, die er fand. Am fünften Tag versuchte er, sich das Leben zu nehmen — er schnitt sich die Pulsadern, doch die Dehydrierung hatte sein Blut so verdickt, dass es kaum heraustrat. Er nahm das als Zeichen und beschloss weiterzukämpfen.</p>
 
 <h3>Die Rettung am 9. Tag</h3>
 <p>Am neunten Tag, etwa 280 km vom Startpunkt entfernt — über die algerische Grenze hinweg —, fand ihn eine Tuareg-Familie. Sie gaben ihm Ziegenmilch, brachten ihn zum nächsten Dorf, dann zu einem militärischen Posten. Prosperi hatte 18 kg Körpergewicht verloren — fast 25 Prozent seiner Masse. Seine Augen waren so von der Sonne geschädigt, dass er noch Monate später kaum lesen konnte. Seine Leberwerte waren kritisch. Doch er überlebte. Zwei Jahre später, 1996, trat er erneut beim Marathon des Sables an — und beendete ihn diesmal regulär. Sein Buch <em>Lost in the Wild</em> (italienisch <em>Sopravvissuto</em>, 2014) wurde Bestseller; ein Film mit Adam Driver in der Hauptrolle ist seit 2024 in Vorbereitung.</p>
@@ -637,10 +665,10 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Eine zentrale Bedrohung in der Wüste ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Dehydrierung</span>. Der Mensch besteht zu 60 Prozent aus Wasser; bei Verlust von 1-2 Prozent fühlt man Durst; bei 5 Prozent Schwindel, Kopfschmerzen, verminderte Leistungsfähigkeit; bei 10 Prozent akute Lebensgefahr (Verwirrung, Kreislaufversagen); bei 15 Prozent meist Tod. In der Sahara verliert ein erwachsener Mensch durch Schwitzen 1-2 Liter pro Stunde — bei 50 °C sogar mehr. Ohne Trinken bedeutet das: nach 4-5 Stunden 5 Prozent Verlust, nach 12 Stunden 10 Prozent. Daher die Faustregel: In der Wüste 4-6 Liter Wasser pro Tag; bei körperlicher Anstrengung 8-10 Liter. Prosperi überlebte mit minimaler Wasserzufuhr durch Eigenurin, Kondenstau, Insektenflüssigkeit — eine biologische Sensation, die seine Forscher fasziniert.</p>
 
 <h3>Die Sahara als Mythos und Realität</h3>
-<p>Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Wüste</span> Sahara ist mit 9 Millionen Quadratkilometern die größte heiße Wüste der Welt — größer als die USA. Sie umfasst Marokko, Algerien, Tunesien, Libyen, Ägypten, Sudan, Tschad, Niger, Mali, Mauretanien. Vor 6 000 Jahren war sie grün — savannenartig mit Flüssen, Seen, Vegetation. Felszeichnungen aus dem Tassili n&apos;Ajjer (Algerien, UNESCO-Welterbe seit 1982) zeigen Giraffen, Elefanten, Krokodile in einer Region, die heute brüllend trocken ist. Klimaforscher datieren das Austrocknen auf 4 000-3 000 v. Chr. — eine der einflussreichsten Klimakatastrophen der Menschheitsgeschichte; sie zwang die Bevölkerung in das Niltal und löste damit die ägyptische Hochkultur aus.</p>
+<p>Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Wüste</span> Sahara ist mit 9 Millionen Quadratkilometern die größte heiße Wüste der Welt — fast so groß wie die USA. Sie umfasst Marokko, Algerien, Tunesien, Libyen, Ägypten, Sudan, Tschad, Niger, Mali, Mauretanien. Vor 6 000 Jahren war sie grün — savannenartig mit Flüssen, Seen, Vegetation. Felszeichnungen aus dem Tassili n&apos;Ajjer (Algerien, UNESCO-Welterbe seit 1982) zeigen Giraffen, Elefanten, Krokodile in einer Region, die heute brüllend trocken ist. Klimaforscher datieren das Austrocknen auf 4 000-3 000 v. Chr. — eine der einflussreichsten Klimakatastrophen der Menschheitsgeschichte; sie zwang die Bevölkerung in das Niltal und löste damit die ägyptische Hochkultur aus.</p>
 
 <h3>Survival-Branche seit 1978</h3>
-<p>Survival-Training ist 2026 eine etablierte Industrie. Tom Brown gründete 1978 in New Jersey die erste Survival-Schule (Tracker School). In Deutschland kam die Survival-Welle erst Anfang der 2000er — mit Lars Konareks <em>Wildnis-Schule</em> in der Lüneburger Heide (seit 2008). Auch das deutsche Bundesheer hat seit 2010 Survival-Trainings für Soldaten. International prägte Bear Grylls (britischer Ex-SAS-Soldat) ab 2006 mit der Sendung <em>Man vs. Wild</em> (Discovery Channel) das Bild des Outdoor-Helden. Seine Übertreibungen — er sprang in Krokodil-Wasser, aß Insekten, trank Eigenurin — wurden teilweise inszeniert, was 2008 einen TV-Skandal auslöste. Doch das Genre boomt — Netflix produziert seit 2023 Survival-Reality-Shows wie <em>Alone</em> mit Millionenpublikum.</p>
+<p>Survival-Training ist 2026 eine etablierte Industrie. Tom Brown gründete 1978 in New Jersey die erste Survival-Schule (Tracker School). In Deutschland kam die Survival-Welle erst Anfang der 2000er — mit Lars Konareks <em>Wildnis-Schule</em> in der Lüneburger Heide (seit 2008). Auch die Bundeswehr bietet Survival-Trainings für Soldaten an. International prägte Bear Grylls (britischer Ex-SAS-Soldat) ab 2006 mit der Sendung <em>Man vs. Wild</em> (Discovery Channel) das Bild des Outdoor-Helden. Seine Übertreibungen — er sprang in Krokodil-Wasser, aß Insekten, trank Eigenurin — wurden teilweise inszeniert, was 2007 einen TV-Skandal auslöste. Doch das Genre boomt — Survival-Reality-Shows wie <em>Alone</em> (History Channel, seit 2015) erreichen ein Millionenpublikum.</p>
 
 <h3>GPS und die digitale Sicherheit</h3>
 <p>2026 sind <em>Lost-in-the-Wild</em>-Geschichten wie Prosperis seltener — dank GPS. Geräte wie Garmin inReach Mini, Spot Gen4, ZOLEO ermöglichen Notrufe und Positions-Übermittlungen via Iridium-Satellitennetz, weltweit, von jedem Punkt der Erde, bei jeder Wetterlage. Beim Marathon des Sables ist seit 1995 ein Tracker-Gerät Pflicht. Prosperis Drama wäre 2026 vermutlich nach 24 Stunden zu Ende gewesen. Doch die Technologie hat auch Nebenwirkungen — sie kann ein falsches Sicherheitsgefühl erzeugen. Wer 2026 in die Wüste geht, sollte trotzdem analoge Survival-Skills haben, falls Batterien versagen, falls das Gerät beschädigt wird, falls Wasser nicht zufließt.</p>
@@ -829,7 +857,9 @@ var satzbauData = [
     valid: [['Prosperi', 'wog', 'nach', 'der', 'Tortur', 'achtzehn', 'Kilo', 'weniger', ',', 'obwohl', 'er', 'nur', 'wenige', 'Tage', 'vermisst', 'war']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🏜️ the desert", "artikel": "die", "de": "Wüste", "plural": "Wüsten"}, {"id": 2, "type": "n", "en": "🏃 the Marathon des Sables", "artikel": "der", "de": "Marathon des Sables", "plural": "–"}, {"id": 3, "type": "n", "en": "😰 the helplessness", "artikel": "die", "de": "Hilflosigkeit", "plural": "–"}, {"id": 4, "type": "n", "en": "💧 the dehydration", "artikel": "die", "de": "Dehydrierung", "plural": "–"}, {"id": 5, "type": "n", "en": "🌪️ the sandstorm", "artikel": "der", "de": "Sandsturm", "plural": "Sandstürme"}, {"id": 6, "type": "n", "en": "📯 the emergency whistle", "artikel": "die", "de": "Notfall-Pfeife", "plural": "Notfall-Pfeifen"}, {"id": 7, "type": "n", "en": "🎓 the survival school", "artikel": "die", "de": "Survival-Schule", "plural": "Survival-Schulen"}, {"id": 8, "type": "n", "en": "😨 the ordeal", "artikel": "die", "de": "Tortur", "plural": "Torturen"}, {"id": 9, "type": "n", "en": "🚨 the orientation", "artikel": "die", "de": "Orientierung", "plural": "–"}, {"id": 10, "type": "n", "en": "💪 the survival", "artikel": "das", "de": "Überleben", "plural": "–"}, {"id": 11, "type": "adj", "en": "⚠️ life-threatening", "artikel": "", "de": "lebensgefährlich", "plural": "–"}, {"id": 12, "type": "adj", "en": "😱 frightening", "artikel": "", "de": "beängstigend", "plural": "–"}, {"id": 13, "type": "v", "en": "🧭 to lose one's way", "artikel": "", "de": "sich verlaufen", "plural": "–"}, {"id": 14, "type": "v", "en": "🌊 to retreat", "artikel": "", "de": "sich zurückziehen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🏜️ the desert", "artikel": "die", "de": "Wüste", "plural": "Wüsten"}, {"id": 2, "type": "n", "en": "🏃 the Marathon des Sables", "artikel": "der", "de": "Marathon des Sables", "plural": "–"}, {"id": 3, "type": "n", "en": "😰 the helplessness", "artikel": "die", "de": "Hilflosigkeit", "plural": "–"}, {"id": 4, "type": "n", "en": "💧 the dehydration", "artikel": "die", "de": "Dehydrierung", "plural": "–"}, {"id": 5, "type": "n", "en": "🌪️ the sandstorm", "artikel": "der", "de": "Sandsturm", "plural": "Sandstürme"}, {"id": 6, "type": "n", "en": "📯 the emergency whistle", "artikel": "die", "de": "Notfall-Pfeife", "plural": "Notfall-Pfeifen"}, {"id": 7, "type": "n", "en": "🎓 the survival school", "artikel": "die", "de": "Survival-Schule", "plural": "Survival-Schulen"}, {"id": 8, "type": "n", "en": "😨 the ordeal", "artikel": "die", "de": "Tortur", "plural": "Torturen"}, {"id": 9, "type": "n", "en": "🚨 the orientation", "artikel": "die", "de": "Orientierung", "plural": "–"}, {"id": 10, "type": "n", "en": "💪 the survival", "artikel": "das", "de": "Überleben", "plural": "–"}, {"id": 11, "type": "adj", "en": "⚠️ life-threatening", "artikel": "", "de": "lebensgefährlich", "plural": "–"}, {"id": 12, "type": "adj", "en": "😱 frightening", "artikel": "", "de": "beängstigend", "plural": "–"}, {"id": 13, "type": "v", "en": "🧭 to lose one's way", "artikel": "", "de": "sich verlaufen", "plural": "–"}, {"id": 14, "type": "v", "en": "🌊 to retreat", "artikel": "", "de": "sich zurückziehen", "plural": "–"}
+ ,{"id": "rw10", "type": "p", "en": "💬 on one's own initiative", "de": "auf eigene Faust", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3048SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1779,6 +1809,7 @@ var SP_DATA = [
   ],
   "loesung": "sich zurückziehen"
  }
+ ,{"cue": "💬 on one's own initiative", "luecke": "", "ok": ["eigen|faust"], "loesung": "auf eigene Faust (etwas allein, ohne Hilfe oder Erlaubnis tun)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1952,6 +1983,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 10, "grundform": "etw. auf eigene Faust tun", "bedeutung": "etwas allein, ohne Hilfe oder Erlaubnis tun", "bild": "Man handelt nur mit der eigenen Hand.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Wir haben Portugal auf eigene Faust bereist."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

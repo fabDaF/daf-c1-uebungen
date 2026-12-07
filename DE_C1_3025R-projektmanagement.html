@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,7 +647,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Manhattan-Projekt zu Scrum — Eine Geschichte des Projektmanagements</div>
       <div class="section-sub">Eine wirtschafts- und organisationshistorische Hintergrundanalyse zu Methoden und Frameworks des Projektmanagements.</div>
-      <div class="lese-text"><p><span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Projektmanagement</span> ist 2026 nicht mehr Spezialdisziplin der Großindustrie — es ist eine Schlüsselqualifikation jedes Wissensarbeiters. Wer 2026 in einer Marketingagentur, einer Behörde, einem IT-Unternehmen oder einer Forschungseinrichtung arbeitet, organisiert Aufgaben in Sprints, schreibt Stand-up-Notizen, plant in Roadmaps. Die Begriffe — Sprint, Backlog, Stakeholder, Deliverable — sind aus der Software-Welt in die Allgemeinsprache der Berufstätigen übergegangen. Doch wie ist diese Methodik historisch entstanden, und welche unterschiedlichen Schulen kämpfen heute um die Vorherrschaft?</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p><span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Projektmanagement</span> ist 2026 nicht mehr Spezialdisziplin der Großindustrie — es ist eine Schlüsselqualifikation jedes Wissensarbeiters. Wer 2026 in einer Marketingagentur, einer Behörde, einem IT-Unternehmen oder einer Forschungseinrichtung arbeitet, organisiert Aufgaben in Sprints, schreibt Stand-up-Notizen, plant in Roadmaps. Die Begriffe — Sprint, Backlog, Stakeholder, Deliverable — sind aus der Software-Welt in die Allgemeinsprache der Berufstätigen übergegangen. Doch wie ist diese Methodik historisch entstanden, und welche unterschiedlichen Schulen kämpfen heute um die Vorherrschaft?</p>
 
 <h3>Henry Gantt und die Bethlehem Steel</h3>
 <p>Die Geburt der modernen Projektplanung lässt sich auf das Jahr 1910 datieren. Der amerikanische Maschinenbau-Ingenieur Henry Gantt, ein Schüler des Taylorismus-Begründers Frederick Taylor, entwickelte für die Bethlehem Steel Company in Pennsylvania ein neues Werkzeug: das Balkendiagramm. Die Achsen zeigen Zeit und Aufgaben; jede Aufgabe ist als Balken visualisiert; Abhängigkeiten zwischen den Aufgaben sind durch Pfeile markiert. Das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Gantt-Diagramm</span> ist 2026 noch in jeder ernsthaften Projektmanagement-Software zu finden — ob in Microsoft Project, in Asana, in Jira, in Notion. Es überdauerte zwei Weltkriege, drei industrielle Revolutionen und die Digitalisierung — ein bemerkenswerter Weltrekord für ein Diagramm aus der Stahlindustrie der Belle Époque.</p>
@@ -628,19 +657,19 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Die Großprojekt-Methodik im modernen Sinne entstand mit dem Manhattan-Projekt — der amerikanischen Anstrengung, vor Hitlers Deutschland eine Atombombe zu bauen. Von 1942 bis 1946 waren 130 000 Menschen, 30 Standorte und ein Budget von 2 Milliarden US-Dollar (entspricht 35 Milliarden 2026) involviert. Der Manager des Projekts, General Leslie Groves, koordinierte Wissenschaftler (Robert Oppenheimer in Los Alamos), Ingenieure (Bauindustrie in Hanford), Geheimdienste, Zulieferer. Aus dieser Erfahrung entstanden Methoden zur Aufgaben-Zerlegung, zum Risiko-Management, zur Kommunikation in Großorganisationen. Das Apollo-Programm der NASA (1961-72), unter James Webb und Wernher von Braun, baute auf diesen Methoden auf — und führte sie in die zivile Industrie über.</p>
 
 <h3>CPM und PERT — die mathematische Wende</h3>
-<p>1957 entwickelten DuPont Corporation und Remington Rand parallel zwei mathematische Methoden zur Projektplanung. CPM (Critical Path Method) bei DuPont identifizierte den <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Kritische Pfad</span> — die Aktivitäts-Kette, die den Endtermin festlegt. PERT (Program Evaluation and Review Technique) bei der US-Navy für das Polaris-Raketenprogramm rechnet zusätzlich mit Wahrscheinlichkeitsverteilungen. Beide Methoden sind heute Standard jeder Projektplanungssoftware. Die Faustregel: 80 Prozent aller Projekte verzögern sich, weil Aufgaben auf dem kritischen Pfad nicht rechtzeitig fertig werden — das Management der kritischen Aufgaben ist deshalb der entscheidende Hebel.</p>
+<p>1957/58 entstanden parallel zwei mathematische Methoden zur Projektplanung. CPM (Critical Path Method) bei DuPont identifizierte den <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">kritischen Pfad</span> — die Aktivitäts-Kette, die den Endtermin festlegt. PERT (Program Evaluation and Review Technique) bei der US-Navy für das Polaris-Raketenprogramm rechnet zusätzlich mit Wahrscheinlichkeitsverteilungen. Beide Methoden sind heute Standard jeder Projektplanungssoftware. Die Faustregel: 80 Prozent aller Projekte verzögern sich, weil Aufgaben auf dem kritischen Pfad nicht rechtzeitig fertig werden — das Management der kritischen Aufgaben ist deshalb der entscheidende Hebel.</p>
 
 <h3>PMI und der globale Standard</h3>
-<p>1969 wurde in Newtown Square, Pennsylvania, das Project Management Institute (PMI) gegründet. Es zählt 2026 etwa 700 000 Mitglieder weltweit und vergibt das wichtigste Berufszertifikat: das PMP (Project Management Professional). Das <em>PMBOK</em> (Project Management Body of Knowledge), das PMI-Standardwerk, definiert fünf Prozessgruppen (Initiierung, Planung, Ausführung, Überwachung, Abschluss) und 49 Prozesse in zehn Wissensgebieten. In Deutschland ergänzt die GPM (Gesellschaft für Projektmanagement) seit 1979 das nationale Standardwerk und vergibt IPMA-Zertifikate. Eine deutsche Besonderheit: Die DIN 69901 normiert seit 1987 Begriffe und Verfahren — sie definiert insbesondere <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Lastenheft</span> und <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Pflichtenheft</span> als kanonische Dokumente.</p>
+<p>1969 wurde in Newtown Square, Pennsylvania, das Project Management Institute (PMI) gegründet. Es zählt 2026 etwa 700 000 Mitglieder weltweit und vergibt das wichtigste Berufszertifikat: das PMP (Project Management Professional). Das <em>PMBOK</em> (Project Management Body of Knowledge), das PMI-Standardwerk, definierte bis zur 6. Ausgabe (2017) fünf Prozessgruppen (Initiierung, Planung, Ausführung, Überwachung, Abschluss) und 49 Prozesse in zehn Wissensgebieten. In Deutschland ergänzt die GPM (Gesellschaft für Projektmanagement) seit 1979 das nationale Standardwerk und vergibt IPMA-Zertifikate. Eine deutsche Besonderheit: Die DIN 69901 normiert seit 1987 Begriffe und Verfahren — sie definiert insbesondere <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Lastenheft</span> und <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Pflichtenheft</span> als kanonische Dokumente.</p>
 
 <h3>Wasserfall — Royce 1970 (und seine Missdeutung)</h3>
 <p>Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Wasserfall-Methode</span> ist die bekannteste klassische Projektmanagement-Methode. Sie folgt einem sequenziellen Ablauf: Anforderungen → Design → Implementierung → Test → Betrieb. Jede Phase ist abgeschlossen, bevor die nächste beginnt. Die Methode wird häufig auf Winston Royces Aufsatz von 1970 zurückgeführt — ironischerweise zu Unrecht: Royce beschrieb das sequenzielle Modell, kritisierte es aber direkt im selben Aufsatz und schlug iterative Anpassungen vor. Doch Software-Manager der 1970er und 1980er griffen das Modell auf, weil es den damaligen Großrechner-Projekten und industriellen Produktionsroutinen entsprach. Die Wasserfall-Methode dominierte bis in die späten 1990er.</p>
 
 <h3>Die agile Wende — Snowbird 2001</h3>
-<p>Im Februar 2001 trafen sich 17 Software-Entwickler in einem Skigebiet in Snowbird, Utah, und formulierten das <em>Agile Manifesto</em>. Vier Werte und zwölf Prinzipien forderten einen Bruch mit der Wasserfall-Tradition: Individuen über Prozesse, funktionierende Software über Dokumentation, Kundenzusammenarbeit über Vertragsverhandlung, Reaktion auf Änderung über Plan-Befolgung. Die Idee: In komplexen, unvorhersehbaren Domänen — und das ist Software in 99 Prozent der Fälle — funktioniert lineare Planung nicht. Stattdessen iterative Entwicklung in kurzen Zyklen mit ständiger Anpassung. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">agile Methode</span> verbreitete sich in der Software-Industrie binnen einer Dekade — 2010 nutzten laut <em>State of Agile Report</em> 75 Prozent der Software-Teams agile Methoden, 2024 waren es 95 Prozent.</p>
+<p>Im Februar 2001 trafen sich 17 Software-Entwickler in einem Skigebiet in Snowbird, Utah, und formulierten das <em>Agile Manifesto</em>. Vier Werte und zwölf Prinzipien forderten, der Wasserfall-Tradition <span class="idiom idiom-ende" data-nr="82" tabindex="0" role="button">den Rücken zu kehren</span>: Individuen über Prozesse, funktionierende Software über Dokumentation, Kundenzusammenarbeit über Vertragsverhandlung, Reaktion auf Änderung über Plan-Befolgung. Die Idee: In komplexen, unvorhersehbaren Domänen — und das ist Software in 99 Prozent der Fälle — funktioniert lineare Planung nicht. Stattdessen iterative Entwicklung in kurzen Zyklen mit ständiger Anpassung. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">agile Methode</span> verbreitete sich in der Software-Industrie binnen einer Dekade — 2010 nutzten laut <em>State of Agile Report</em> 75 Prozent der Software-Teams agile Methoden, 2024 waren es 95 Prozent.</p>
 
 <h3>Scrum, Kanban, SAFe — die Frameworks</h3>
-<p><span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Scrum</span> ist das verbreitetste agile Framework. Ken Schwaber und Jeff Sutherland stellten es 1995 auf der OOPSLA-Konferenz in Austin vor; Sutherland inspirierte sich von einem Harvard-Business-Review-Artikel von Takeuchi und Nonaka (1986), die Rugby-Mannschaften als Vorbild für innovative Produktentwicklung beschrieben hatten. Scrum kennt drei Rollen (Product Owner, Scrum Master, Entwicklungsteam), fünf Events (Sprint, Sprint Planning, Daily Stand-up, Sprint Review, Sprint Retrospective) und drei Artefakte (Product Backlog, Sprint Backlog, Increment). Daneben existieren Kanban (David J. Anderson 2010, basierend auf Toyota Production System der 1950er), Extreme Programming (Kent Beck 1999), Lean Software Development (Mary Poppendieck 2003) und für Großorganisationen SAFe (Scaled Agile Framework, Dean Leffingwell 2011). Bei Großkonzernen wie Deutsche Bahn, Siemens oder SAP wird häufig SAFe eingesetzt.</p>
+<p><span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Scrum</span> ist das verbreitetste agile Framework. Ken Schwaber und Jeff Sutherland stellten es 1995 auf der OOPSLA-Konferenz in Austin vor; Sutherland schöpfte Anregungen aus einem Harvard-Business-Review-Artikel von Takeuchi und Nonaka (1986), die Rugby-Mannschaften als Vorbild für innovative Produktentwicklung beschrieben hatten. Scrum kennt drei Rollen (Product Owner, Scrum Master, Entwicklungsteam), fünf Events (Sprint, Sprint Planning, Daily Stand-up, Sprint Review, Sprint Retrospective) und drei Artefakte (Product Backlog, Sprint Backlog, Increment). Daneben existieren Kanban (David J. Anderson 2010, basierend auf Toyota Production System der 1950er), Extreme Programming (Kent Beck 1999), Lean Software Development (Mary Poppendieck 2003) und für Großorganisationen SAFe (Scaled Agile Framework, Dean Leffingwell 2011). Bei Großkonzernen wie Deutsche Bahn, Siemens oder SAP wird häufig SAFe eingesetzt.</p>
 
 <h3>Die Empirie — was funktioniert?</h3>
 <p>Die <em>Standish Group</em> erhebt seit 1994 Statistiken zum Erfolg von Software-Projekten. Der jährliche <em>CHAOS-Report</em> zeigt: Bei klassischen Wasserfall-Projekten gelingen nur 13 Prozent (in time, in budget, in scope), bei agilen 42 Prozent. Doch agile Methoden sind kein Wundermittel — bei Großprojekten mit klaren Anforderungen und stabilen Märkten (etwa Brückenbau, Pharma-Zulassung, Atomkraftwerks-Wartung) ist Wasserfall überlegen. Die Forschung zeigt: Die Wahl der Methode muss zur Domäne passen — agil bei hoher Komplexität und Unsicherheit, klassisch bei stabilen, vorhersagbaren Domänen. <em>Hybrid</em>-Modelle, die beide Welten kombinieren, gewinnen seit 2020 an Verbreitung.</p>
@@ -649,7 +678,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>2024-2026 verändert generative KI das Projektmanagement. Tools wie Microsoft Copilot, Asana Intelligence, ClickUp Brain analysieren Backlogs, schreiben Status-Reports, erkennen Risiken aus Sprint-Logs, schlagen Aufgaben-Zerlegungen vor. Eine McKinsey-Studie 2024 prognostiziert, dass KI bis 2030 etwa 30 Prozent der administrativen Projektmanagement-Tätigkeiten automatisieren wird — Status-Updates, Termin-Koordination, Dokumentation. Was bleibt, ist die Kommunikations- und Stakeholder-Arbeit — das, was Projektmanagement immer schon zu mehr als nur Aufgaben-Verwaltung machte: das Übersetzen zwischen Auftraggebern und Umsetzenden, das Moderieren von Konflikten, das Managen von Erwartungen.</p>
 
 <h3>Bilanz</h3>
-<p>Projektmanagement hat in den letzten 100 Jahren eine Reise von Bethlehem Steel zur Cloud zurückgelegt. Die Werkzeuge haben sich radikal verändert; die Grundprobleme bleiben gleich: Was wollen wir erreichen? Wer macht was, mit welchen Ressourcen, bis wann? Was ist das Risiko, dass es schiefgeht — und was tun wir dann? Wer 2026 ein Projekt managt, sollte beide Welten kennen — die klassische Wasserfall-Disziplin für stabile Domänen und die agile Iteration für komplexe. Methoden sind Werkzeuge — sie sind nur so gut wie das Problem, auf das sie angewendet werden. Das wichtigste Instrument bleibt: die Fähigkeit, Menschen zu koordinieren und ihre Arbeit auf ein gemeinsames Ziel auszurichten.</p></div>
+<p>Projektmanagement hat in den letzten 100 Jahren eine Reise von Bethlehem Steel zur Cloud zurückgelegt. Die Werkzeuge haben sich radikal verändert; die Grundprobleme bleiben gleich: Was wollen wir erreichen? Wer macht was, mit welchen Ressourcen, bis wann? Was ist das Risiko, dass es schiefgeht — und was tun wir dann? Wer 2026 ein Projekt managt, sollte beide Welten kennen — die klassische Wasserfall-Disziplin für stabile Domänen und die agile Iteration für komplexe. Methoden sind Werkzeuge — sie sind nur so gut wie das Problem, auf das sie angewendet werden. Das wichtigste Instrument bleibt: die Fähigkeit, Menschen so zu koordinieren, dass sie <span class="idiom idiom-ende" data-nr="41" tabindex="0" role="button">an einem Strang ziehen</span>.</p></div>
     </div>
   </div>
 
@@ -832,7 +861,10 @@ var satzbauData = [
     valid: [['der', 'kritische', 'Pfad', 'bestimmt', 'die', 'Mindestdauer', 'eines', 'Projekts', ',', 'weil', 'sich', 'seine', 'Aufgaben', 'nicht', 'verschieben', 'lassen']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "📊 the project management", "artikel": "das", "de": "Projektmanagement", "plural": "–"}, {"id": 2, "type": "n", "en": "📋 the requirements specification", "artikel": "das", "de": "Lastenheft", "plural": "Lastenhefte"}, {"id": 3, "type": "n", "en": "📝 the technical specification", "artikel": "das", "de": "Pflichtenheft", "plural": "Pflichtenhefte"}, {"id": 4, "type": "n", "en": "💧 the waterfall method", "artikel": "die", "de": "Wasserfall-Methode", "plural": "–"}, {"id": 5, "type": "n", "en": "⚡ the agile method", "artikel": "die", "de": "agile Methode", "plural": "agile Methoden"}, {"id": 6, "type": "n", "en": "🏉 the scrum", "artikel": "das", "de": "Scrum", "plural": "–"}, {"id": 7, "type": "n", "en": "📈 the Gantt chart", "artikel": "das", "de": "Gantt-Diagramm", "plural": "Gantt-Diagramme"}, {"id": 8, "type": "n", "en": "🎯 the goal", "artikel": "das", "de": "Ziel", "plural": "Ziele"}, {"id": 9, "type": "n", "en": "🪙 the resource", "artikel": "die", "de": "Ressource", "plural": "Ressourcen"}, {"id": 10, "type": "n", "en": "📅 the timeline", "artikel": "der", "de": "Zeitplan", "plural": "Zeitpläne"}, {"id": 11, "type": "adj", "en": "🤖 cross-functional", "artikel": "", "de": "bereichsübergreifend", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌱 fundamental", "artikel": "", "de": "tiefgreifend", "plural": "–"}, {"id": 13, "type": "v", "en": "🚀 to initiate", "artikel": "", "de": "initiieren", "plural": "–"}, {"id": 14, "type": "v", "en": "✅ to complete", "artikel": "", "de": "abschließen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "📊 the project management", "artikel": "das", "de": "Projektmanagement", "plural": "–"}, {"id": 2, "type": "n", "en": "📋 the requirements specification", "artikel": "das", "de": "Lastenheft", "plural": "Lastenhefte"}, {"id": 3, "type": "n", "en": "📝 the technical specification", "artikel": "das", "de": "Pflichtenheft", "plural": "Pflichtenhefte"}, {"id": 4, "type": "n", "en": "💧 the waterfall method", "artikel": "die", "de": "Wasserfall-Methode", "plural": "–"}, {"id": 5, "type": "n", "en": "⚡ the agile method", "artikel": "die", "de": "agile Methode", "plural": "agile Methoden"}, {"id": 6, "type": "n", "en": "🏉 the scrum", "artikel": "das", "de": "Scrum", "plural": "–"}, {"id": 7, "type": "n", "en": "📈 the Gantt chart", "artikel": "das", "de": "Gantt-Diagramm", "plural": "Gantt-Diagramme"}, {"id": 8, "type": "n", "en": "🎯 the goal", "artikel": "das", "de": "Ziel", "plural": "Ziele"}, {"id": 9, "type": "n", "en": "🪙 the resource", "artikel": "die", "de": "Ressource", "plural": "Ressourcen"}, {"id": 10, "type": "n", "en": "📅 the timeline", "artikel": "der", "de": "Zeitplan", "plural": "Zeitpläne"}, {"id": 11, "type": "adj", "en": "🤖 cross-functional", "artikel": "", "de": "bereichsübergreifend", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌱 fundamental", "artikel": "", "de": "tiefgreifend", "plural": "–"}, {"id": 13, "type": "v", "en": "🚀 to initiate", "artikel": "", "de": "initiieren", "plural": "–"}, {"id": 14, "type": "v", "en": "✅ to complete", "artikel": "", "de": "abschließen", "plural": "–"}
+ ,{"id": "rw41", "type": "p", "en": "💬 to pull together", "de": "an einem Strang ziehen", "plural": ""} /*RW*/
+ ,{"id": "rw82", "type": "p", "en": "💬 to turn one's back on", "de": "den Rücken kehren", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3025RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1782,6 +1814,8 @@ var SP_DATA = [
   ],
   "loesung": "abschließen"
  }
+ ,{"cue": "💬 to pull together", "luecke": "", "ok": ["strang"], "loesung": "an einem Strang ziehen (gemeinsam dasselbe Ziel verfolgen)"} /*RW*/
+ ,{"cue": "💬 to turn one's back on", "luecke": "", "ok": ["kehr|rücken", "gekehrt|rücken"], "loesung": "den Rücken kehren (sich von jemandem oder etwas abwenden, weggehen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1955,6 +1989,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 41, "grundform": "an einem Strang ziehen", "bedeutung": "gemeinsam dasselbe Ziel verfolgen", "bild": "Viele Menschen ziehen am selben Seil in dieselbe Richtung.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Wenn alle an einem Strang ziehen, schaffen wir die Frist."}, {"nr": 82, "grundform": "jm./etw. den Rücken kehren", "bedeutung": "sich von jemandem oder etwas abwenden, weggehen", "bild": "Man dreht sich um und zeigt nur noch den Rücken.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Viele junge Leute kehren dem Dorf den Rücken."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

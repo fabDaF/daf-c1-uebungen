@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -619,34 +646,35 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Brundtland-Bericht zur Doughnut-Ökonomie — Eine Geschichte der Nachhaltigkeit</div>
       <div class="section-sub">Eine wirtschafts- und umweltphilosophische Hintergrundanalyse zum Begriff Nachhaltigkeit und seinen Strategien.</div>
-      <div class="lese-text"><p>Wer 2026 das Wort <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Nachhaltigkeit</span> hört, denkt an Klimakrise, Bio-Siegel, Mülltrennung. Aber der Begriff ist 313 Jahre alt — und stammt nicht aus der Umweltbewegung, sondern aus der sächsischen Forstwirtschaft. 1713 veröffentlichte Hans Carl von Carlowitz in Freiberg sein Werk <em>Sylvicultura oeconomica</em>; er hatte als kursächsischer Berghauptmann beobachtet, dass die Wälder Sachsens durch den Holzbedarf der Bergwerke und Hütten erschöpft wurden. Sein Prinzip: Es darf nur so viel Holz geschlagen werden, wie nachwächst. Aus diesem forstwirtschaftlichen Pragmatismus wurde drei Jahrhunderte später das ethische Leitbild einer ganzen Zivilisation.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wer 2026 das Wort <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Nachhaltigkeit</span> hört, denkt an Klimakrise, Bio-Siegel, Mülltrennung. Aber der Begriff ist 313 Jahre alt — und stammt nicht aus der Umweltbewegung, sondern aus der sächsischen Forstwirtschaft. 1713 veröffentlichte Hans Carl von Carlowitz in Leipzig sein Werk <em>Sylvicultura oeconomica</em>; er hatte als kursächsischer Berghauptmann beobachtet, dass die Wälder Sachsens durch den Holzbedarf der Bergwerke und Hütten erschöpft wurden. Sein Prinzip: Es darf nur so viel Holz geschlagen werden, wie nachwächst. Aus diesem forstwirtschaftlichen Pragmatismus wurde drei Jahrhunderte später das ethische Leitbild einer ganzen Zivilisation.</p>
 
 <h3>Brundtland-Bericht 1987 — die globale Definition</h3>
 <p>Den Brückenschlag von der Forstpraxis zur Weltpolitik leistete die norwegische Politikerin Gro Harlem Brundtland. Im April 1987 legte ihre UN-Weltkommission für Umwelt und Entwicklung den Bericht <em>Our Common Future</em> vor. Die Schlüsseldefinition: <em>Nachhaltige Entwicklung ist eine Entwicklung, die die Bedürfnisse der Gegenwart befriedigt, ohne zu riskieren, dass künftige Generationen ihre eigenen Bedürfnisse nicht befriedigen können.</em> Diese Definition ist seit 1987 internationaler Standard; sie wurde 1992 in Rio bestätigt und liegt allen UN-Konferenzen seither zugrunde. Drei Pfeiler trägt sie: Ökologie, Ökonomie, Soziales — manchmal symbolisiert als gleichseitiges Dreieck, manchmal als ineinander verschachtelte Kreise.</p>
 
 <h3>Effizienz, Konsistenz, Suffizienz — die drei Strategien</h3>
-<p>Wie aber wird Nachhaltigkeit konkret? Das Wuppertal-Institut für Klima, Umwelt, Energie hat seit 2008 drei strategische Pfade definiert. Erstens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Effizienz</span>: Mit weniger Ressourcen mehr Leistung erbringen — das LED statt der Glühbirne, das Hybrid-Auto statt des Verbrenners. Zweitens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Konsistenz</span>: Stoffflüsse so umstellen, dass sie naturkompatibel sind — Solar statt Kohle, biologisch abbaubares Plastik, geschlossene Stoffkreisläufe. Drittens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Suffizienz</span>: Weniger statt mehr — kleinere Wohnungen, kürzere Reisen, weniger Konsum. Die ersten beiden Strategien sind politisch konsensfähig; die dritte ist umstritten, weil sie Lebensgewohnheiten in Frage stellt.</p>
+<p>Wie aber wird Nachhaltigkeit konkret? Das Wuppertal-Institut für Klima, Umwelt, Energie hat seit 2008 drei strategische Pfade definiert. Erstens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Effizienz</span>: Mit weniger Ressourcen mehr Leistung erbringen — die LED statt der Glühbirne, das Hybrid-Auto statt des Verbrenners. Zweitens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Konsistenz</span>: Stoffflüsse so umstellen, dass sie naturkompatibel sind — Solar statt Kohle, biologisch abbaubares Plastik, geschlossene Stoffkreisläufe. Drittens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Suffizienz</span>: Weniger statt mehr — kleinere Wohnungen, kürzere Reisen, weniger Konsum. Die ersten beiden Strategien sind politisch konsensfähig; die dritte ist vielen <span class="idiom idiom-ende" data-nr="40" tabindex="0" role="button">ein Dorn im Auge</span>, weil sie Lebensgewohnheiten in Frage stellt.</p>
 
 <h3>Das Jevons-Paradox und der Rebound</h3>
 <p>Effizienz allein reicht nicht. Das beobachtete der englische Ökonom William Stanley Jevons schon 1865 in seinem Buch <em>The Coal Question</em>: Als James Watts effizientere Dampfmaschine den Kohleverbrauch pro Pferdestärke senkte, stieg der absolute Kohleverbrauch — weil mehr Maschinen wirtschaftlich wurden. Diese Dynamik heißt heute Rebound-Effekt. Beispiel 2024: Die Energieeffizienz von Kühlschränken hat sich seit 1990 verdoppelt, doch ihr Volumen wuchs ebenfalls; das durchschnittliche Auto ist heute schneller, aber auch deutlich schwerer als ein Vergleichsmodell der 1970er. Wer Nachhaltigkeit nur über Effizienz definiert, übersieht diesen Mechanismus.</p>
 
 <h3>Vom BIP zum Doughnut</h3>
-<p>Die ökonomische Diskussion hat in den letzten 15 Jahren das Wachstumsdogma in Frage gestellt. Das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Bruttoinlandsprodukt</span>, das seit 1953 globaler Wohlstandsmesser ist, blendet Umweltschäden, Pflegearbeit und Vermögensverteilung aus. Alternativen wurden vorgeschlagen — der Human Development Index der UN seit 1990, der Bhutanesische Bruttonationalglück seit 1972 (international seit 2011), der Genuine Progress Indicator. Die einflussreichste Alternative ist Kate Raworths Doughnut-Modell von 2017 (Buch <em>Doughnut Economics</em>): Eine ringförmige Sicherheitsmarge zwischen ökologischen Obergrenzen (Klima, Biodiversität, Wasser, Boden) und sozialen Untergrenzen (Bildung, Gesundheit, Wohnen, Demokratie). Amsterdam ist 2020 die erste Stadt der Welt, die das Doughnut-Modell offiziell zur Wirtschaftspolitik erklärt hat; Kopenhagen, Brüssel, Portland folgten 2022-2024.</p>
+<p>Die ökonomische Diskussion hat in den letzten 15 Jahren das Wachstumsdogma in Frage gestellt. Das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Bruttoinlandsprodukt</span>, das seit 1953 globaler Wohlstandsmesser ist, blendet Umweltschäden, Pflegearbeit und Vermögensverteilung aus. Alternativen wurden vorgeschlagen — der Human Development Index der UN seit 1990, das bhutanische Bruttonationalglück seit 1972 (international seit 2011), der Genuine Progress Indicator. Die einflussreichste Alternative ist Kate Raworths Doughnut-Modell von 2017 (Buch <em>Doughnut Economics</em>): Eine ringförmige Sicherheitsmarge zwischen ökologischen Obergrenzen (Klima, Biodiversität, Wasser, Boden) und sozialen Untergrenzen (Bildung, Gesundheit, Wohnen, Demokratie). Amsterdam ist 2020 die erste Stadt der Welt, die das Doughnut-Modell offiziell zur Wirtschaftspolitik erklärt hat; Kopenhagen, Brüssel, Portland folgten 2022-2024.</p>
 
 <h3>Das Bundesverfassungsgerichts-Urteil März 2021</h3>
-<p>Eine deutsche Nachhaltigkeits-Institution, die noch wenig bekannt ist: Artikel 20a Grundgesetz. Seit 1994 verpflichtet er den Staat, <em>auch in Verantwortung für die künftigen Generationen die natürlichen Lebensgrundlagen und die Tiere zu schützen</em>. Im März 2021 fällte das Bundesverfassungsgericht ein wegweisendes Urteil: Das deutsche Klimaschutzgesetz von 2019 wurde teilweise als verfassungswidrig erklärt, weil es die Reduktionslast nach 2030 zu sehr in die Zukunft verschiebe und damit die Freiheit künftiger Generationen unverhältnismäßig einschränke. Das Urteil zwang die Bundesregierung zu einer Verschärfung. Es ist das prominenteste Beispiel weltweit dafür, dass <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Generationengerechtigkeit</span> juristisch durchsetzbar ist — und es hat ähnliche Klagen in den Niederlanden, Frankreich und Belgien ausgelöst.</p>
+<p>Eine deutsche Nachhaltigkeits-Institution, die noch wenig bekannt ist: Artikel 20a Grundgesetz. Seit 1994 verpflichtet er den Staat, <em>auch in Verantwortung für die künftigen Generationen die natürlichen Lebensgrundlagen und die Tiere zu schützen</em> — den Tierschutz allerdings erst seit 2002. Im März 2021 fällte das Bundesverfassungsgericht ein wegweisendes Urteil: Das deutsche Klimaschutzgesetz von 2019 wurde teilweise für verfassungswidrig erklärt, weil es die Reduktionslast nach 2030 zu sehr in die Zukunft verschiebe und damit die Freiheit künftiger Generationen unverhältnismäßig einschränke. Das Urteil zwang die Bundesregierung zu einer Verschärfung. Es ist das prominenteste Beispiel weltweit dafür, dass <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Generationengerechtigkeit</span> juristisch durchsetzbar ist — und es hat ähnliche Klagen in den Niederlanden, Frankreich und Belgien ausgelöst.</p>
 
 <h3>Die UN-Sustainable Development Goals</h3>
 <p>Im September 2015 verabschiedete die UN-Generalversammlung die <em>Agenda 2030</em> mit 17 Sustainable Development Goals (SDGs). Sie reichen von Armutsbekämpfung (SDG 1) und Hunger (SDG 2) über Bildung (SDG 4) und Gleichstellung (SDG 5) bis Klimaschutz (SDG 13), Meere (SDG 14) und Frieden (SDG 16). Die SDGs sind nicht rechtsverbindlich, aber sie strukturieren weltweit die nationale Berichterstattung; Deutschland legt seit 2016 alle vier Jahre einen Indikatorenbericht vor (Statistisches Bundesamt). Der UN-Halbzeit-Report 2023 zeigte: Nur 15 Prozent der SDG-Indikatoren sind auf Kurs, 50 Prozent stagnieren oder verschlechtern sich; die Klimaziele am dramatischsten. Die Kritik: Die SDGs sind zu viele, zu unverbindlich, zu konsumistisch — sie fordern <em>nachhaltigen Konsum</em>, nicht weniger Konsum.</p>
 
 <h3>Greenwashing und Ökosiegel</h3>
-<p>Die Marktantwort auf Nachhaltigkeitsbedürfnis ist die Kennzeichnung — und ihre Schattenseite. Der Blauer Engel, ältestes Umweltzeichen weltweit (Deutschland 1978), ist staatlich getragen und glaubwürdig. Das EU-Bio-Siegel (2010), Fair Trade (1988), MSC für Fisch (1997), FSC für Holz (1993) folgen. Doch das EU-Greenwashing-Verbot vom März 2024 stellte fest: Über 50 Prozent der Umweltwerbung enthielt unbegründete Behauptungen. Begriffe wie <em>klimaneutral</em>, <em>nachhaltig</em>, <em>umweltfreundlich</em> dürfen seither nur mit überprüfbarer Belege verwendet werden. Die Marktmacht der Verbraucher ist real — aber sie braucht informationelle Klarheit.</p>
+<p>Die Marktantwort auf Nachhaltigkeitsbedürfnis ist die Kennzeichnung — und ihre Schattenseite. Der Blaue Engel, ältestes Umweltzeichen weltweit (Deutschland 1978), ist staatlich getragen und glaubwürdig. Das EU-Bio-Siegel (2010), Fair Trade (1988), MSC für Fisch (1997), FSC für Holz (1993) folgen. Doch das EU-Greenwashing-Verbot vom März 2024 stellte fest: Über 50 Prozent der Umweltwerbung enthielt unbegründete Behauptungen. Begriffe wie <em>klimaneutral</em>, <em>nachhaltig</em>, <em>umweltfreundlich</em> dürfen seit September 2026 nur mit überprüfbaren Belegen verwendet werden. Die Marktmacht der Verbraucher ist real — aber sie braucht informationelle Klarheit.</p>
 
 <h3>Die Generation-Z-Frage</h3>
-<p>Wer 2026 unter 30 ist, wurde in eine Welt geboren, in der Nachhaltigkeit Selbstverständlichkeit ist. 67 Prozent der unter 25-Jährigen achten 2024 nach eigenen Angaben auf Nachhaltigkeit von Marken (Sinus-Studie); 41 Prozent kaufen Second Hand bei Vinted oder Sellpy; 38 Prozent boykottieren bestimmte Marken. Doch dieselbe Generation ist auch die hochfrequenteste Influencer-Konsumenten — TikTok-Hauls, Dupes, Mikro-Trends. Die psychologische Forschung (Universität Bochum 2024) spricht von <em>Sustainability Stress</em>: Junge Menschen kennen die Probleme, fühlen sich verantwortlich, aber überfordert. Die Lösung scheint nicht in mehr Information zu liegen, sondern in struktureller Politik — Abgaben, Standards, Subventionen, die das nachhaltige Verhalten zur einfachen Wahl machen.</p>
+<p>Wer 2026 unter 30 ist, wurde in eine Welt geboren, in der Nachhaltigkeit Selbstverständlichkeit ist. 67 Prozent der unter 25-Jährigen achten 2024 nach eigenen Angaben auf Nachhaltigkeit von Marken (Sinus-Studie); 41 Prozent kaufen Second Hand bei Vinted oder Sellpy; 38 Prozent boykottieren bestimmte Marken. Doch dieselbe Generation konsumiert auch am häufigsten Influencer-Inhalte — TikTok-Hauls, Dupes, Mikro-Trends. Die psychologische Forschung (Universität Bochum 2024) spricht von <em>Sustainability Stress</em>: Junge Menschen kennen die Probleme, fühlen sich verantwortlich, aber überfordert. Die Lösung scheint nicht in mehr Information zu liegen, sondern in struktureller Politik — Abgaben, Standards, Subventionen, die das nachhaltige Verhalten zur einfachen Wahl machen.</p>
 
 <h3>Bilanz</h3>
-<p>Nachhaltigkeit war 1713 eine forstwirtschaftliche Empirie, 1987 eine UN-Definition, 2017 ein ökonomisches Modell, 2021 ein verfassungsrechtlicher Maßstab. Die Idee, dass die Gegenwart die Zukunft nicht plündern darf, ist alt; die institutionellen Werkzeuge, sie zu erzwingen, sind jung. Was 2026 noch fehlt, ist ein gesellschaftlicher Konsens über Suffizienz — über das gute Genug, das nicht Verzicht heißt, sondern die andere Lebensqualität. Wer Nachhaltigkeit ernst nimmt, übt nicht moralischen Kreuzzug; er denkt langfristig, generationenfreundlich, kreislauffähig. Das ist 2026 nicht romantisch, sondern realistisch.</p></div>
+<p>Nachhaltigkeit war 1713 eine forstwirtschaftliche Empirie, 1987 eine UN-Definition, 2017 ein ökonomisches Modell, 2021 ein verfassungsrechtlicher Maßstab. Die Idee, dass die Gegenwart die Zukunft nicht plündern darf, ist alt; die institutionellen Werkzeuge, sie zu erzwingen, sind jung. Was 2026 noch fehlt, ist ein gesellschaftlicher Konsens über Suffizienz — über das gute Genug, das nicht Verzicht heißt, sondern die andere Lebensqualität. Wer Nachhaltigkeit ernst nimmt, führt keinen moralischen Kreuzzug; er denkt langfristig, generationenfreundlich, kreislauffähig. Das ist 2026 nicht romantisch, sondern realistisch.</p></div>
     </div>
   </div>
 
@@ -831,7 +859,9 @@ var satzbauData = [
     valid: [['Generationengerechtigkeit', 'ist', 'seit', '1994', 'im', 'deutschen', 'Grundgesetz', 'verankert', ',', 'obwohl', 'viele', 'Bürger', 'das', 'nicht', 'wissen']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "♻️ the sustainability", "artikel": "die", "de": "Nachhaltigkeit", "plural": "–"}, {"id": 2, "type": "n", "en": "🛍️ the consumption", "artikel": "der", "de": "Konsum", "plural": "–"}, {"id": 3, "type": "n", "en": "🌳 the resource", "artikel": "die", "de": "Ressource", "plural": "Ressourcen"}, {"id": 4, "type": "n", "en": "⚖️ the generational justice", "artikel": "die", "de": "Generationengerechtigkeit", "plural": "–"}, {"id": 5, "type": "n", "en": "📈 the GDP", "artikel": "das", "de": "Bruttoinlandsprodukt", "plural": "Bruttoinlandsprodukte"}, {"id": 6, "type": "n", "en": "🌱 the sufficiency", "artikel": "die", "de": "Suffizienz", "plural": "–"}, {"id": 7, "type": "n", "en": "⚡ the efficiency", "artikel": "die", "de": "Effizienz", "plural": "–"}, {"id": 8, "type": "n", "en": "🦶 the ecological footprint", "artikel": "der", "de": "ökologische Fußabdruck", "plural": "ökologische Fußabdrücke"}, {"id": 9, "type": "n", "en": "🏷️ the eco-label", "artikel": "das", "de": "Ökosiegel", "plural": "Ökosiegel"}, {"id": 10, "type": "n", "en": "💭 the ethos / mindset", "artikel": "das", "de": "Ethos", "plural": "–"}, {"id": 11, "type": "adj", "en": "🛒 consumption-oriented", "artikel": "", "de": "konsumorientiert", "plural": "–"}, {"id": 12, "type": "adj", "en": "⚠️ unavoidable", "artikel": "", "de": "unausweichlich", "plural": "–"}, {"id": 13, "type": "v", "en": "🍴 to consume", "artikel": "", "de": "verzehren", "plural": "–"}, {"id": 14, "type": "v", "en": "🌱 to thrive", "artikel": "", "de": "gedeihen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "♻️ the sustainability", "artikel": "die", "de": "Nachhaltigkeit", "plural": "–"}, {"id": 2, "type": "n", "en": "🛍️ the consumption", "artikel": "der", "de": "Konsum", "plural": "–"}, {"id": 3, "type": "n", "en": "🌳 the resource", "artikel": "die", "de": "Ressource", "plural": "Ressourcen"}, {"id": 4, "type": "n", "en": "⚖️ the generational justice", "artikel": "die", "de": "Generationengerechtigkeit", "plural": "–"}, {"id": 5, "type": "n", "en": "📈 the GDP", "artikel": "das", "de": "Bruttoinlandsprodukt", "plural": "Bruttoinlandsprodukte"}, {"id": 6, "type": "n", "en": "🌱 the sufficiency", "artikel": "die", "de": "Suffizienz", "plural": "–"}, {"id": 7, "type": "n", "en": "⚡ the efficiency", "artikel": "die", "de": "Effizienz", "plural": "–"}, {"id": 8, "type": "n", "en": "🦶 the ecological footprint", "artikel": "der", "de": "ökologische Fußabdruck", "plural": "ökologische Fußabdrücke"}, {"id": 9, "type": "n", "en": "🏷️ the eco-label", "artikel": "das", "de": "Ökosiegel", "plural": "Ökosiegel"}, {"id": 10, "type": "n", "en": "💭 the ethos / mindset", "artikel": "das", "de": "Ethos", "plural": "–"}, {"id": 11, "type": "adj", "en": "🛒 consumption-oriented", "artikel": "", "de": "konsumorientiert", "plural": "–"}, {"id": 12, "type": "adj", "en": "⚠️ unavoidable", "artikel": "", "de": "unausweichlich", "plural": "–"}, {"id": 13, "type": "v", "en": "🍴 to consume", "artikel": "", "de": "verzehren", "plural": "–"}, {"id": 14, "type": "v", "en": "🌱 to thrive", "artikel": "", "de": "gedeihen", "plural": "–"}
+ ,{"id": "rw40", "type": "p", "en": "💬 to be a thorn in sb.'s side", "de": "ein Dorn im Auge sein", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3018SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1781,6 +1811,7 @@ var SP_DATA = [
   ],
   "loesung": "gedeihen"
  }
+ ,{"cue": "💬 to be a thorn in sb.'s side", "luecke": "", "ok": ["dorn|auge"], "loesung": "ein Dorn im Auge sein (jemanden sehr stören)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1954,6 +1985,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 40, "grundform": "jm. ein Dorn im Auge sein", "bedeutung": "jemanden sehr stören", "bild": "Ein Dorn im Auge tut ständig weh.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die neue Regelung ist vielen Mitarbeitern ein Dorn im Auge."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

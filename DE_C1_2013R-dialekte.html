@@ -645,6 +645,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,23 +738,24 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Die Stimmen Deutschlands — Eine Reise durch die Dialektlandschaft</div>
       <div class="section-sub">Eine soziolinguistische Hintergrundanalyse über die deutschen Dialekte — von der Benrather Linie bis zur Mundart-Renaissance der Gegenwart.</div>
-      <div class="lese-text">
-        <p>Im Sommer 2025 sorgte ein Münchner Taxifahrer für eine kleine virale Welle. Auf einem Smartphone-Video, das innerhalb weniger Tage millionenfach geklickt wurde, verstand ein Tourist aus Hamburg seinen Fahrer kein einziges Wort lang nicht — und dachte am Ende der Fahrt, der Mann habe Russisch gesprochen. Es war Bairisch. Die Episode ist anekdotisch, aber sie führt mitten in die linguistische Wahrheit Deutschlands: Das, was wir <em>Deutsch</em> nennen, ist eine Konstruktion über einer kleinteiligen, vielstimmigen Sprachlandschaft, in der jede Region ihre eigene <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mundart</span> pflegt — manche schwach, manche heftig.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
+        <p>Im Sommer 2025 sorgte ein Münchner Taxifahrer für eine kleine virale Welle. Auf einem Smartphone-Video, das innerhalb weniger Tage millionenfach geklickt wurde, verstand ein Tourist aus Hamburg kein einziges Wort seines Fahrers — und dachte am Ende der Fahrt, der Mann habe Russisch gesprochen. Es war Bairisch. Die Episode ist anekdotisch, aber sie führt mitten in die linguistische Wahrheit Deutschlands: Das, was wir <em>Deutsch</em> nennen, ist eine Konstruktion über einer kleinteiligen, vielstimmigen Sprachlandschaft, in der jede Region ihre eigene <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mundart</span> pflegt — manche schwach, manche heftig.</p>
 
         <h3>Die Benrather Linie — Deutschland sprachlich halbiert</h3>
-        <p>Wer Deutschland sprachlich verstehen will, muss von der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Benrather Linie</span> wissen. Diese imaginäre Grenze verläuft von Aachen über Düsseldorf bis nach Frankfurt an der Oder und trennt das hochdeutsche Sprachgebiet im Süden vom niederdeutschen im Norden. Ihren spitzen Beinamen verdankt sie einem einzigen Wort: <em>maken — machen</em>. Im Norden blieb das k erhalten, im Süden wurde es zum ch. Ursache war die zweite, hochdeutsche <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Lautverschiebung</span>, die zwischen 600 und 800 nach Christus stattfand und die deutsche Sprachlandschaft systematisch zerlegte. Bis heute zeigt jede Karte, die deutsche Wortvarianten verzeichnet, eine zerklüftete Bruchlinie, die quer durch das Land verläuft. Linguisten zählen rund zwanzig <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Dialektverbände</span> — vom Bairischen im Südosten über das Alemannische im Südwesten bis zum Niederdeutschen entlang der Nordsee.</p>
+        <p>Wer Deutschland sprachlich verstehen will, muss von der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Benrather Linie</span> wissen. Diese imaginäre Grenze verläuft von Aachen über Düsseldorf bis nach Frankfurt an der Oder und trennt das hochdeutsche Sprachgebiet im Süden vom niederdeutschen im Norden. Ihren spitzen Beinamen verdankt sie einem einzigen Wort: <em>maken — machen</em>. Im Norden blieb das k erhalten, im Süden wurde es zum ch. Ursache war die zweite, hochdeutsche <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Lautverschiebung</span>, die zwischen 600 und 800 nach Christus stattfand und die deutsche Sprachlandschaft systematisch zerlegte. Bis heute <span class="idiom" data-nr="90" tabindex="0" role="button">springt</span> auf jeder Karte, die deutsche Wortvarianten verzeichnet, eine zerklüftete Bruchlinie <span class="idiom idiom-ende" data-nr="90" tabindex="0" role="button">ins Auge</span>, die quer durch das Land verläuft. Linguisten zählen rund zwanzig <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Dialektverbände</span> — vom Bairischen im Südosten über das Alemannische im Südwesten bis zum Niederdeutschen entlang der Nordsee.</p>
 
         <h3>Bairisch — Diphthonge aus dem Mittelalter</h3>
         <p>Wer ins Bairische hineinhört, hört Sprachgeschichte: Es bewahrt die mittelhochdeutschen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Diphthonge</span>, also jene Doppellaute, die das Hochdeutsche längst zu langen Monophthongen geglättet hat. Wer in München <em>I woaß</em> sagt, sagt phonetisch genau das, was im 13. Jahrhundert Wolfram von Eschenbach gesagt hätte. Eine zweite Auffälligkeit: Im Anlaut sind die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Plosive</span> p und b, t und d, k und g zusammengefallen. So wird der Parkplatz zum <em>Barkblatz</em>, was Norddeutsche regelmäßig in das Klischee vom unerklärlichen Süddeutschen führt. Plosive und Nasalkonsonanten in Folge verschmelzen zu einer Einheit: <em>haben</em> wird zu <em>ham</em>. Bairisch ist 2024 nach einer Erhebung des Instituts für Deutsche Sprache in Mannheim weiterhin der lebendigste Großdialekt Deutschlands; etwa 41 Prozent der bayerischen Bevölkerung gibt an, ihn im Alltag zu sprechen.</p>
 
         <h3>Plattdeutsch — eine bedrohte Sprache mit eigenem Status</h3>
-        <p>Anders als das Bairische ist das Plattdeutsche, das in Norddeutschland gesprochen wird, sprachpolitisch eine eigene Sprache: Seit 1999 ist es als Regionalsprache nach der Europäischen Charta anerkannt. Im Plattdeutschen blieb das k aus dem Westgermanischen erhalten — <em>ik</em> statt <em>ich</em>, <em>maken</em> statt <em>machen</em>, <em>Schip</em> statt <em>Schiff</em>. Auch das t wurde nicht zum s oder z verschoben: <em>dat</em> statt <em>das</em>, <em>wat</em> statt <em>was</em>, <em>slopen</em> statt <em>schlafen</em>. Doch der Befund ist dramatisch: Die Studie <em>Status und Gebrauch des Niederdeutschen 2024</em> des Instituts für niederdeutsche Sprache in Bremen kam zu dem Ergebnis, dass weniger als zwei Prozent der Norddeutschen die Sprache noch fließend beherrschen — Tendenz fallend. Plattdeutsch ist eine <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Verkehrssprache</span> der Großeltern geworden, mit dem alle Konnotationen, die solche Sprachen begleiten: Wärme, Verlust, Heimat als Erinnerungswort.</p>
+        <p>Anders als das Bairische ist das Plattdeutsche, das in Norddeutschland gesprochen wird, sprachpolitisch eine eigene Sprache: Seit 1999 ist es als Regionalsprache nach der Europäischen Charta anerkannt. Im Plattdeutschen blieb das k aus dem Westgermanischen erhalten — <em>ik</em> statt <em>ich</em>, <em>maken</em> statt <em>machen</em>, <em>Schip</em> statt <em>Schiff</em>. Auch das t wurde nicht zum s oder z verschoben: <em>dat</em> statt <em>das</em>, <em>wat</em> statt <em>was</em>, <em>slopen</em> statt <em>schlafen</em>. Doch der Befund ist dramatisch: Die Studie <em>Status und Gebrauch des Niederdeutschen 2024</em> des Instituts für niederdeutsche Sprache in Bremen kam zu dem Ergebnis, dass weniger als zwei Prozent der Norddeutschen die Sprache noch fließend beherrschen — Tendenz fallend. Plattdeutsch ist eine <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Verkehrssprache</span> der Großeltern geworden, mit all den Konnotationen, die solche Sprachen begleiten: Wärme, Verlust, Heimat als Erinnerungswort.</p>
 
         <h3>Berlinerisch — die Sprache der Großstadt</h3>
         <p>Die Berliner Schnauze hat einen Sonderstatus: Sie ist kein historisch gewachsener Dialekt im Sinne des Bairischen, sondern eine im 19. Jahrhundert in der Großstadt entstandene Mischvarietät. Charakteristisch ist die Verschmelzung von Akkusativ und Dativ — der berühmte Satz <em>kannst du ma helfen</em> kennt kein <em>mir</em> mehr, sondern nur noch das eingeebnete <em>ma</em>. Auffällig ist auch die Substitution des g durch ein j: <em>jut</em> statt <em>gut</em>, <em>Berjin</em> statt <em>Berlin</em>. Diphthonge werden zu langen Monophthongen monophthongiert — <em>au</em> wird zu <em>oo</em>, <em>ei</em> zu <em>ee</em>: <em>een</em> statt <em>ein</em>, <em>kloon</em> statt <em>klein</em>. Wer im Wedding aufgewachsen ist, kann <em>kieken</em> sagen statt <em>gucken</em>, ohne dass es als Pose verstanden würde — ein klares soziales Signal von Zugehörigkeit, das junge Berliner mit nichtdeutscher Familiengeschichte heute oft bewusst aufgreifen, um sich als Berliner zu markieren.</p>
 
         <h3>Schwäbisch — Idiom mit Zähigkeit</h3>
-        <p>Im Südwesten herrscht das Schwäbische, eine oberdeutsche Variante mit eigenem Vokalreichtum. Die Umlaute ö und ü werden weitgehend zu e und i: <em>Fiaß</em> statt <em>Füße</em>, <em>Brieder</em> statt <em>Brüder</em>. Die Fortis-Laute k, p, t klingen oft wie ihre stimmhaften Gegenstücke: <em>Boscht</em> statt <em>Post</em>, <em>Schdual</em> statt <em>Stuhl</em>. Sch-Laute treten überall vor d, t, b, p auf: <em>Angschd</em> statt <em>Angst</em>, <em>Wurschd</em> statt <em>Wurst</em>. Berühmt sind die schwäbischen Falle in der Bedeutung: <em>heben</em> meint <em>halten</em>, <em>schaffen</em> meint <em>arbeiten</em> — wer in Stuttgart fragt, ob jemand mal die Tür <em>heben</em> könne, will, dass sie nicht ins Schloss fällt. Eine Studie der Universität Stuttgart aus dem Frühjahr 2026 zeigt, dass Schwäbisch im wirtschaftsstarken Stuttgarter Raum als Standortfaktor wahrgenommen wird — und dass jüngere Akademiker den Dialekt bewusst pflegen.</p>
+        <p>Im Südwesten herrscht das Schwäbische, eine oberdeutsche Variante mit eigenem Vokalreichtum. Die Umlaute ö und ü werden weitgehend zu e und i: <em>Fiaß</em> statt <em>Füße</em>, <em>Brieder</em> statt <em>Brüder</em>. Die Fortis-Laute k, p, t klingen oft wie ihre stimmhaften Gegenstücke: <em>Boscht</em> statt <em>Post</em>, <em>Schdual</em> statt <em>Stuhl</em>. Sch-Laute treten überall vor d, t, b, p auf: <em>Angschd</em> statt <em>Angst</em>, <em>Wurschd</em> statt <em>Wurst</em>. Berühmt sind die schwäbischen Fälle in der Bedeutung: <em>heben</em> meint <em>halten</em>, <em>schaffen</em> meint <em>arbeiten</em> — wer in Stuttgart fragt, ob jemand mal die Tür <em>heben</em> könne, will, dass sie nicht ins Schloss fällt. Eine Studie der Universität Stuttgart aus dem Frühjahr 2026 zeigt, dass Schwäbisch im wirtschaftsstarken Stuttgarter Raum als Standortfaktor wahrgenommen wird — und dass jüngere Akademiker den Dialekt bewusst pflegen.</p>
 
         <h3>Bilanz: Mundart ist ein soziales Kostüm</h3>
         <p>Wer Deutsch lernt, lernt eine Hochsprache — eine Konstruktion, die auf der Übersetzungsleistung Luthers und der späteren Schriftnormierung im 19. Jahrhundert beruht. Der gesprochene Alltag aber ist regional, schichtspezifisch und hochsensibel codiert. Mundart signalisiert Herkunft, signalisiert Nähe oder Distanz, signalisiert Gelassenheit oder Pose. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Soziolinguistik</span> spricht von Code-Switching: Sprecher wechseln je nach Gesprächssituation zwischen Hochdeutsch und Mundart, oft innerhalb desselben Gesprächs. Mundart ist also kein Atavismus, sondern ein soziales Kostüm. Wer es trägt, sagt etwas über sich, über sein Gegenüber und über die Situation, in der beide stehen — auch wenn er glaubt, nur Sprache zu benutzen.</p>
@@ -1115,6 +1143,7 @@ var WORTSCHATZ = [
   { id:12, type:"v", en:"🤝 to merge, to fall together",                artikel:"",    de:"verschmelzen",       plural:"–" },
   { id:13, type:"v", en:"💧 to soften / weaken (a sound)",              artikel:"",    de:"abschwächen",        plural:"–" },
   { id:14, type:"v", en:"📌 to retain, to preserve (a feature)",        artikel:"",    de:"erhalten bleiben",   plural:"–" }
+ ,{"id": "rw90", "type": "p", "en": "💬 to catch one's eye", "de": "ins Auge springen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2425,6 +2454,7 @@ var SP_DATA = [
   ],
   "loesung": "erhalten bleiben"
  }
+ ,{"cue": "💬 to catch one's eye", "luecke": "", "ok": ["spring|auge", "sprang|auge", "gesprungen|auge"], "loesung": "ins Auge springen (sofort auffallen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2598,6 +2628,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 90, "grundform": "jm. ins Auge springen", "bedeutung": "sofort auffallen", "bild": "Etwas springt dem Betrachter förmlich entgegen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Der Fehler in der Tabelle springt sofort ins Auge."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

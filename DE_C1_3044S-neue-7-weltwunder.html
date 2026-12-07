@@ -576,6 +576,34 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -610,7 +638,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <div class="vocab-card"><div class="vocab-term">die Petra (Sg.)</div><div class="vocab-def">antike Felsenstadt in Jordanien; im 6. Jh. v. Chr. von den Nabatäern als Karawanenstadt erbaut; bekannt für die Felsfassaden, vor allem das <em>Schatzhaus</em> Al-Khazneh; UNESCO-Welterbe seit 1985; im Hollywood-Film <em>Indiana Jones und der letzte Kreuzzug</em> 1989 berühmt geworden.</div></div>
 <div class="vocab-card"><div class="vocab-term">das Taj Mahal (Sg.)</div><div class="vocab-def">Mausoleum in Agra, Indien; zwischen 1632 und 1648 vom Mogul-Kaiser Shah Jahan zum Andenken an seine verstorbene Frau Mumtaz Mahal erbaut; weißer Marmor mit Edelsteinintarsien; UNESCO-Welterbe seit 1983; eines der neuen 7 Weltwunder.</div></div>
 <div class="vocab-card"><div class="vocab-term">die Chinesische Mauer (Sg.)</div><div class="vocab-def">längstes Bauwerk der Welt; zwischen dem 7. Jh. v. Chr. und dem 17. Jh. n. Chr. erbaut; etwa 21 000 km Gesamtlänge; UNESCO-Welterbe seit 1987; eines der neuen 7 Weltwunder.</div></div>
-<div class="vocab-card"><div class="vocab-term">der Christus der Erlöser (Sg.)</div><div class="vocab-def">Statue auf dem Corcovado-Berg in Rio de Janeiro, Brasilien; 1931 eingeweiht, 38 m hoch (mit Sockel); vom polnisch-französischen Bildhauer Paul Landowski entworfen, brasilianischer Ingenieur Heitor da Silva Costa; eines der jüngsten Bauwerke unter den neuen 7 Weltwundern.</div></div></div>
+<div class="vocab-card"><div class="vocab-term">die Christusstatue (Cristo Redentor) (Sg.)</div><div class="vocab-def">Statue auf dem Corcovado-Berg in Rio de Janeiro, Brasilien; 1931 eingeweiht, 38 m hoch (mit Sockel); vom polnisch-französischen Bildhauer Paul Landowski entworfen, brasilianischer Ingenieur Heitor da Silva Costa; eines der jüngsten Bauwerke unter den neuen 7 Weltwundern.</div></div></div>
     </div>
   </div>
 
@@ -619,34 +647,35 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Heiligen Berg in Athen zur globalen Online-Abstimmung — Eine Geschichte der Weltwunder</div>
       <div class="section-sub">Eine kultur- und tourismushistorische Hintergrundanalyse zu den klassischen und neuen Weltwundern.</div>
-      <div class="lese-text"><p>Der Begriff <em>Weltwunder</em> ist alt — älter als die meisten Weltreligionen. Im 2. Jahrhundert vor Christus stellte der griechische Dichter Antipatros von Sidon eine Liste der sieben prominentesten Bauwerke des Mittelmeerraums zusammen. Sie umfasste die Pyramiden von Gizeh, die Hängenden Gärten von Babylon, den Tempel der Artemis in Ephesos, das Mausoleum von Halikarnassos, den Koloss von Rhodos, den Leuchtturm von Alexandria und die Zeus-Statue von Olympia. Sieben war eine heilige Zahl — sieben Tage der Schöpfung, sieben Planeten der antiken Astronomie. Von diesen sieben antiken <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Weltwunder</span>n existiert heute nur noch eines: die Pyramiden von Gizeh. Der Rest fiel Erdbeben, Bränden, Plünderungen oder islamischer Eroberung zum Opfer.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Der Begriff <em>Weltwunder</em> ist alt — älter als die meisten Weltreligionen. Im 2. Jahrhundert vor Christus stellte der griechische Dichter Antipatros von Sidon eine Liste der sieben prominentesten Bauwerke des Mittelmeerraums zusammen. Sie umfasste die Pyramiden von Gizeh, die Hängenden Gärten von Babylon, den Tempel der Artemis in Ephesos, das Mausoleum von Halikarnassos, den Koloss von Rhodos, den Leuchtturm von Alexandria und die Zeus-Statue von Olympia. Sieben war eine heilige Zahl — sieben Tage der Schöpfung, sieben Planeten der antiken Astronomie. Von diesen sieben antiken <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Weltwunder</span>n existiert heute nur noch eines: die Pyramiden von Gizeh. Der Rest fiel Erdbeben, Bränden, Plünderungen oder islamischer Eroberung zum Opfer.</p>
 
 <h3>Bernard Webers Internet-Idee 1999</h3>
 <p>2 200 Jahre nach Antipatros wollte ein Schweizer das Konzept revitalisieren. Bernard Weber, ein Schweizer Filmemacher und Abenteurer mit kanadischer Staatsbürgerschaft, gründete 1999 die <em>New7Wonders Foundation</em>. Seine Idee: das Internet zu nutzen, um die Welt eine neue Liste der sieben modernen Weltwunder wählen zu lassen. Über sieben Jahre sammelten die New7Wonders eine Vorauswahl von 200 Kandidaten weltweit, reduzierten sie auf 21 Finalisten, und ermöglichten dann eine Online-Abstimmung. Am 7. Juli 2007 (07.07.2007 — heilige Sieben-Symbolik) wurde in Lissabon das Ergebnis verkündet. Etwa 100 Millionen Menschen weltweit hatten abgestimmt — die größte demokratische Abstimmung der Geschichte bis zu diesem Zeitpunkt.</p>
 
 <h3>Die sieben Gewinner</h3>
-<p>Die Gewinner waren: Erstens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Chinesische Mauer</span> — gebaut über 23 Jahrhunderte, 21 000 km lang, sichtbar (entgegen dem Mythos) <em>nicht</em> vom Mond. Zweitens das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Kolosseum</span> in Rom — erbaut 72-80 n. Chr. unter Vespasian und Titus, bis zu 50 000 Zuschauer für Gladiatorenkämpfe. Drittens <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Petra</span> in Jordanien — von den Nabatäern aus rotem Sandstein gehauen, ihre Hauptstadt zwischen dem 4. Jh. v. Chr. und dem 1. Jh. n. Chr. Viertens <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Machu Picchu</span> in Peru — von Pachacuti Inca Yupanqui um 1450 erbaut, 1911 vom Yale-Historiker Hiram Bingham wiederentdeckt. Fünftens Chichén Itzá in Mexiko — präkolumbianische Maya-Stadt mit der Stufenpyramide El Castillo, die zur Tag-und-Nacht-Gleiche eine Schlangen-Schatten-Illusion erzeugt. Sechstens das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Taj Mahal</span> in Indien — Mausoleum von Shah Jahan für seine 1631 verstorbene Frau Mumtaz Mahal, fertiggestellt 1648. Siebtens der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Christus der Erlöser</span> in Rio de Janeiro — die einzige Wahl unter 90 Jahren alt.</p>
+<p>Die Gewinner waren: Erstens die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Chinesische Mauer</span> — gebaut über 23 Jahrhunderte, 21 000 km lang, sichtbar (entgegen dem Mythos) <em>nicht</em> vom Mond. Zweitens das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Kolosseum</span> in Rom — erbaut 72-80 n. Chr. unter Vespasian und Titus, bis zu 50 000 Zuschauer für Gladiatorenkämpfe. Drittens <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Petra</span> in Jordanien — von den Nabatäern aus rotem Sandstein gehauen, ihre Hauptstadt zwischen dem 4. Jh. v. Chr. und dem 1. Jh. n. Chr. Viertens <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Machu Picchu</span> in Peru — von Pachacuti Inca Yupanqui um 1450 erbaut, 1911 vom Yale-Historiker Hiram Bingham wiederentdeckt. Fünftens Chichén Itzá in Mexiko — präkolumbianische Maya-Stadt mit der Stufenpyramide El Castillo, die zur Tag-und-Nacht-Gleiche eine Schlangen-Schatten-Illusion erzeugt. Sechstens das <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Taj Mahal</span> in Indien — Mausoleum von Shah Jahan für seine 1631 verstorbene Frau Mumtaz Mahal, fertiggestellt 1648. Siebtens der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Christus der Erlöser</span> in Rio de Janeiro — das einzige gewählte Bauwerk aus dem 20. Jahrhundert.</p>
 
 <h3>Die Pyramiden von Gizeh als <em>Ehrenkandidat</em></h3>
-<p>Eine Besonderheit: Die Pyramiden von Gizeh waren ursprünglich auf der Kandidatenliste, doch die ägyptische Regierung protestierte massiv. Sie betrachtete es als Beleidigung, dass die einzige erhaltene der antiken Sieben in einer Online-Abstimmung gegen jüngere Bauwerke antreten sollte. Bernard Weber zog die Pyramiden zurück — sie wurden als <em>Ehrenkandidat</em> gewürdigt, ohne zur Wahl zu stehen. Das Argument war pragmatisch und kulturell sensibel: Die Pyramiden sind zu groß und zu alt, um in einem demokratischen Auswahlverfahren <em>verlieren</em> zu dürfen.</p>
+<p>Eine Besonderheit: Die Pyramiden von Gizeh waren ursprünglich auf der Kandidatenliste, doch die ägyptische Regierung protestierte massiv. Sie fühlte sich <span class="idiom idiom-ende" data-nr="43" tabindex="0" role="button">vor den Kopf gestoßen</span>, weil die einzige erhaltene der antiken Sieben in einer Online-Abstimmung gegen jüngere Bauwerke antreten sollte. Bernard Weber zog die Pyramiden zurück — sie wurden als <em>Ehrenkandidat</em> gewürdigt, ohne zur Wahl zu stehen. Das Argument war pragmatisch und kulturell sensibel: Die Pyramiden sind zu groß und zu alt, um in einem demokratischen Auswahlverfahren <em>verlieren</em> zu dürfen.</p>
 
 <h3>Kritik der Online-Abstimmung</h3>
 <p>Die UNESCO selbst distanzierte sich 2007 explizit von der Wahl. Sie nannte sie ein <em>privatisiertes, mediales Spektakel</em> ohne wissenschaftliche Grundlage. Tatsächlich kämpften nationale Tourismus-Organisationen mit aggressiven Kampagnen um Stimmen. Brasilien startete eine offizielle Werbekampagne mit dem damaligen Präsidenten Lula da Silva als Galionsfigur, um den Christus der Erlöser zu pushen. Jordanien rief nationale Kampagnen für Petra aus. Indien mobilisierte Bollywood-Stars für das Taj Mahal. Die Wahl spiegelte deshalb nicht nur kulturellen Wert, sondern auch organisatorische Mobilisierungs-Power. Das relativiert die <em>demokratische</em> Bedeutung des Ergebnisses.</p>
 
 <h3>UNESCO-Welterbe seit 1972</h3>
-<p>Im Gegensatz zu Webers privater Initiative gibt es seit 1972 ein institutionalisiertes System. Am 16. November 1972 verabschiedete die UNESCO in Paris das <em>Übereinkommen zum Schutz des Kultur- und Naturerbes der Welt</em>. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Welterbestätte</span>n werden vom Welterbekomitee bewertet, das aus 21 vom UNESCO-Generalkonferenz gewählten Vertragsstaaten besteht. Voraussetzungen für die Aufnahme: Ein <em>außergewöhnlicher universeller Wert</em>; klare Kriterien (zehn insgesamt — sechs für Kulturerbe, vier für Naturerbe); ein nationaler Schutzstatus; ein Managementplan. 2026 sind etwa 1 200 Welterbestätten in 168 Ländern eingetragen — 933 Kultur-, 227 Natur- und 39 gemischte Stätten. Italien führt mit 60 Stätten; in Deutschland sind 54 Stätten anerkannt (darunter Aachener Dom, Kölner Dom, Wattenmeer, Naumburger Dom).</p>
+<p>Im Gegensatz zu Webers privater Initiative gibt es seit 1972 ein institutionalisiertes System. Am 16. November 1972 verabschiedete die UNESCO in Paris das <em>Übereinkommen zum Schutz des Kultur- und Naturerbes der Welt</em>. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Welterbestätte</span>n werden vom Welterbekomitee bewertet, das aus 21 von der Generalversammlung der Vertragsstaaten gewählten Vertragsstaaten besteht. Voraussetzungen für die Aufnahme: Ein <em>außergewöhnlicher universeller Wert</em>; klare Kriterien (zehn insgesamt — sechs für Kulturerbe, vier für Naturerbe); ein nationaler Schutzstatus; ein Managementplan. Seit Juli 2026 sind rund 1 270 Welterbestätten in 173 Ländern eingetragen — 991 Kultur-, 240 Natur- und 42 gemischte Stätten. Italien führt mit 62 Stätten; in Deutschland sind 55 Stätten anerkannt (darunter Aachener Dom, Kölner Dom, Wattenmeer, Naumburger Dom).</p>
 
 <h3>Bedrohte Stätten und die Rote Liste</h3>
-<p>Eine Sonderkategorie sind die <em>bedrohten</em> Welterbestätten. 2026 stehen 56 Stätten auf der Roten Liste — bedroht durch Krieg (Aleppo seit 2013, Mossul seit 2014, Palmyra seit 2015), Klimawandel (Galápagos-Inseln), Bauwut (Wiener Stadtzentrum 2017-2024 wegen Hochhausplanung), oder Überlastung durch Tourismus. Venedig wurde 2021 auf die Rote Liste gesetzt — wegen Kreuzfahrtschiffen und Massentourismus. Die UNESCO-Politik sieht für die Streichung von Welterbestätten einen formalen Prozess vor: Erst rote Liste, dann Beobachtung, dann Streichung. Tatsächlich gestrichen wurden bis 2026 nur drei Stätten: das Wildreservat Arabian Oryx (Oman) 2007, das Dresdner Elbtal 2009 (wegen Waldschlößchenbrücke) und Liverpools Hafenviertel 2021 (wegen Hochhausbebauung).</p>
+<p>Eine Sonderkategorie sind die <em>bedrohten</em> Welterbestätten. 2026 stehen 56 Stätten auf der Roten Liste — bedroht durch Krieg (Aleppo und Palmyra seit 2013, Hatra im Irak seit 2015), Bauwut (deswegen stand das Wiener Stadtzentrum von 2017 bis 2026 auf der Liste), Klimawandel oder Überlastung durch Tourismus. Venedig entging 2021 und 2023 nur knapp der Roten Liste — wegen Kreuzfahrtschiffen und Massentourismus. Die UNESCO-Politik sieht für die Streichung von Welterbestätten einen formalen Prozess vor: Erst rote Liste, dann Beobachtung, dann Streichung. Tatsächlich gestrichen wurden bis 2026 nur drei Stätten: das Wildreservat Arabian Oryx (Oman) 2007, das Dresdner Elbtal 2009 (wegen Waldschlößchenbrücke) und Liverpools Hafenviertel 2021 (wegen Hochhausbebauung).</p>
 
 <h3>Das Dresdner Elbtal — der deutsche Skandal</h3>
-<p>Im Dezember 2004 wurde das Dresdner Elbtal als 30. deutsches UNESCO-Welterbe eingetragen. Doch fünf Jahre später, im Juni 2009, wurde dieser Status wieder aberkannt. Grund: der Bau der Waldschlößchenbrücke, eine vierspurige Autobahnbrücke mitten durch die Welterbe-geschützte Flussaue. Trotz UNESCO-Warnungen, internationaler Proteste und einer Volksabstimmung der Dresdner Bürger 2005 wurde die Brücke gebaut. Das Welterbe-Komitee aberkannte den Status — eine bis dahin nie dagewesene Maßnahme in Deutschland. Der Fall illustriert ein Spannungsverhältnis: kulturelles Erbe versus regionale Verkehrspolitik. Vergleichbar ist die Situation am Wiener Stadtzentrum, das seit 2017 auf der Roten Liste steht und akut von Streichung bedroht ist.</p>
+<p>Im Juli 2004 wurde das Dresdner Elbtal als 30. deutsches UNESCO-Welterbe eingetragen. Doch fünf Jahre später, im Juni 2009, wurde dieser Status wieder aberkannt. Grund: der Bau der Waldschlößchenbrücke, eine vierspurige Straßenbrücke mitten durch die Welterbe-geschützte Flussaue. Trotz UNESCO-Warnungen, internationaler Proteste und einer Volksabstimmung der Dresdner Bürger 2005 wurde die Brücke gebaut. Das Welterbe-Komitee aberkannte den Status — eine bis dahin nie dagewesene Maßnahme in Deutschland. Der Fall illustriert ein Spannungsverhältnis: kulturelles Erbe versus regionale Verkehrspolitik. Vergleichbar war die Situation im Wiener Stadtzentrum, das von 2017 bis 2026 auf der Roten Liste stand.</p>
 
 <h3>Massentourismus und Welterbe</h3>
-<p>Welterbe-Status ist ein zweischneidiges Schwert. Er bringt Schutz und internationale Sichtbarkeit — aber auch Tourismus-Massen, die die Stätten gefährden. Machu Picchu wird 2026 von 1,8 Millionen Besuchern pro Jahr betreten; die UNESCO empfiehlt 2 500 pro Tag, peruanische Behörden lassen 4 500 zu. Venedig erlässt seit 2024 eine Eintrittsgebühr von 5 Euro pro Tagesgast. Barcelona kämpft seit 2023 mit Anti-Tourismus-Demonstrationen. Die Frage ist offen: Ist Welterbe-Schutz vereinbar mit globalem Massentourismus? Die UNESCO entwickelt seit 2024 nachhaltige Tourismus-Konzepte mit Quotenregelungen und digitalen Buchungssystemen.</p>
+<p>Welterbe-Status ist ein zweischneidiges Schwert. Er bringt Schutz und internationale Sichtbarkeit — aber auch Tourismus-Massen, die die Stätten gefährden. Machu Picchu wird 2026 von 1,8 Millionen Besuchern pro Jahr betreten; die UNESCO empfiehlt 2 500 pro Tag, peruanische Behörden lassen 4 500 zu. Venedig erlässt seit 2024 eine Eintrittsgebühr von 5 Euro pro Tagesgast. Barcelona kämpft seit 2023 mit Anti-Tourismus-Demonstrationen. Die Frage ist offen: Lassen sich Welterbe-Schutz und globaler Massentourismus <span class="idiom idiom-ende" data-nr="38" tabindex="0" role="button">unter einen Hut bringen</span>? Die UNESCO entwickelt seit 2024 nachhaltige Tourismus-Konzepte mit Quotenregelungen und digitalen Buchungssystemen.</p>
 
 <h3>Bilanz</h3>
-<p>Die <em>Neuen 7 Weltwunder</em> 2007 waren ein Marketing-Coup, kein wissenschaftlicher Akt. Doch sie haben etwas erreicht: Sie haben die Vielfalt globaler Architektur in das Bewusstsein einer westlich geprägten Öffentlichkeit gerückt. Welche Liste wir glauben — die antike, die UNESCO-, die New7Wonders- oder eine eigene — sagt etwas darüber aus, was wir als kulturell bedeutsam betrachten. Wer 2026 ein neues Bauwerk als wundervoll bezeichnen will, hat hunderte Auswahl: vom Burj Khalifa in Dubai über das Sydney Opera House bis zum japanischen Itsukushima-Schrein. Wunder sind, was wir bewundern. Und das ist immer eine politische, kulturelle, persönliche Wahl.</p></div>
+<p>Die <em>Neuen 7 Weltwunder</em> 2007 waren ein Marketing-Coup, kein wissenschaftlicher Akt. Doch sie haben etwas erreicht: Sie haben die Vielfalt globaler Architektur in das Bewusstsein einer westlich geprägten Öffentlichkeit gerückt. Welche Liste wir glauben — die antike, die UNESCO-, die New7Wonders- oder eine eigene — sagt etwas darüber aus, was wir als kulturell bedeutsam betrachten. Wer 2026 ein neues Bauwerk als wundervoll bezeichnen will, hat die Auswahl unter Hunderten: vom Burj Khalifa in Dubai über das Sydney Opera House bis zum japanischen Itsukushima-Schrein. Wunder sind, was wir bewundern. Und das ist immer eine politische, kulturelle, persönliche Wahl.</p></div>
     </div>
   </div>
 
@@ -784,7 +813,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 </div>
 </div>
 <script>
-var VORENTLASTUNG = [{"term": "das Weltwunder (-)", "def": "Bauwerk oder Naturphänomen von außergewöhnlicher Bedeutung; in der Antike (3. Jh. v. Chr., Antipatros) als Liste der sieben prominenten Bauwerke des Mittelmeerraums formuliert; 2007 durch Online-Abstimmung neu gewählt; heute auch Synonym für UNESCO-Welterbestätten."}, {"term": "die Welterbestätte (-n)", "def": "vom UNESCO-Welterbekomitee anerkannte kulturelle, natürliche oder gemischte Stätte mit außergewöhnlichem universellem Wert; im Welterbeübereinkommen vom 16. November 1972 in Paris definiert; 2026 sind etwa 1 200 Stätten in 168 Ländern eingetragen."}, {"term": "das Kolosseum (Sg.)", "def": "Amphitheater in Rom; zwischen 72 und 80 n. Chr. unter Kaiser Vespasian und Titus erbaut; bis zu 50 000 Zuschauer; größtes erhaltenes Amphitheater der Antike; UNESCO-Welterbe seit 1980; eines der neuen 7 Weltwunder."}, {"term": "der Machu Picchu (Sg.)", "def": "Inka-Stadt in den peruanischen Anden, 2 430 m hoch; vermutlich um 1450 unter Pachacuti Inca Yupanqui erbaut; 1911 vom amerikanischen Historiker Hiram Bingham wiederentdeckt; UNESCO-Welterbe seit 1983; eines der neuen 7 Weltwunder."}, {"term": "die Petra (Sg.)", "def": "antike Felsenstadt in Jordanien; im 6. Jh. v. Chr. von den Nabatäern als Karawanenstadt erbaut; bekannt für die Felsfassaden, vor allem das <em>Schatzhaus</em> Al-Khazneh; UNESCO-Welterbe seit 1985; im Hollywood-Film <em>Indiana Jones und der letzte Kreuzzug</em> 1989 berühmt geworden."}, {"term": "das Taj Mahal (Sg.)", "def": "Mausoleum in Agra, Indien; zwischen 1632 und 1648 vom Mogul-Kaiser Shah Jahan zum Andenken an seine verstorbene Frau Mumtaz Mahal erbaut; weißer Marmor mit Edelsteinintarsien; UNESCO-Welterbe seit 1983; eines der neuen 7 Weltwunder."}, {"term": "die Chinesische Mauer (Sg.)", "def": "längstes Bauwerk der Welt; zwischen dem 7. Jh. v. Chr. und dem 17. Jh. n. Chr. erbaut; etwa 21 000 km Gesamtlänge; UNESCO-Welterbe seit 1987; eines der neuen 7 Weltwunder."}, {"term": "der Christus der Erlöser (Sg.)", "def": "Statue auf dem Corcovado-Berg in Rio de Janeiro, Brasilien; 1931 eingeweiht, 38 m hoch (mit Sockel); vom polnisch-französischen Bildhauer Paul Landowski entworfen, brasilianischer Ingenieur Heitor da Silva Costa; eines der jüngsten Bauwerke unter den neuen 7 Weltwundern."}];
+var VORENTLASTUNG = [{"term": "das Weltwunder (-)", "def": "Bauwerk oder Naturphänomen von außergewöhnlicher Bedeutung; in der Antike (3. Jh. v. Chr., Antipatros) als Liste der sieben prominenten Bauwerke des Mittelmeerraums formuliert; 2007 durch Online-Abstimmung neu gewählt; heute auch Synonym für UNESCO-Welterbestätten."}, {"term": "die Welterbestätte (-n)", "def": "vom UNESCO-Welterbekomitee anerkannte kulturelle, natürliche oder gemischte Stätte mit außergewöhnlichem universellem Wert; im Welterbeübereinkommen vom 16. November 1972 in Paris definiert; 2026 sind etwa 1 200 Stätten in 168 Ländern eingetragen."}, {"term": "das Kolosseum (Sg.)", "def": "Amphitheater in Rom; zwischen 72 und 80 n. Chr. unter Kaiser Vespasian und Titus erbaut; bis zu 50 000 Zuschauer; größtes erhaltenes Amphitheater der Antike; UNESCO-Welterbe seit 1980; eines der neuen 7 Weltwunder."}, {"term": "der Machu Picchu (Sg.)", "def": "Inka-Stadt in den peruanischen Anden, 2 430 m hoch; vermutlich um 1450 unter Pachacuti Inca Yupanqui erbaut; 1911 vom amerikanischen Historiker Hiram Bingham wiederentdeckt; UNESCO-Welterbe seit 1983; eines der neuen 7 Weltwunder."}, {"term": "die Petra (Sg.)", "def": "antike Felsenstadt in Jordanien; im 6. Jh. v. Chr. von den Nabatäern als Karawanenstadt erbaut; bekannt für die Felsfassaden, vor allem das <em>Schatzhaus</em> Al-Khazneh; UNESCO-Welterbe seit 1985; im Hollywood-Film <em>Indiana Jones und der letzte Kreuzzug</em> 1989 berühmt geworden."}, {"term": "das Taj Mahal (Sg.)", "def": "Mausoleum in Agra, Indien; zwischen 1632 und 1648 vom Mogul-Kaiser Shah Jahan zum Andenken an seine verstorbene Frau Mumtaz Mahal erbaut; weißer Marmor mit Edelsteinintarsien; UNESCO-Welterbe seit 1983; eines der neuen 7 Weltwunder."}, {"term": "die Chinesische Mauer (Sg.)", "def": "längstes Bauwerk der Welt; zwischen dem 7. Jh. v. Chr. und dem 17. Jh. n. Chr. erbaut; etwa 21 000 km Gesamtlänge; UNESCO-Welterbe seit 1987; eines der neuen 7 Weltwunder."}, {"term": "die Christusstatue (Cristo Redentor) (Sg.)", "def": "Statue auf dem Corcovado-Berg in Rio de Janeiro, Brasilien; 1931 eingeweiht, 38 m hoch (mit Sockel); vom polnisch-französischen Bildhauer Paul Landowski entworfen, brasilianischer Ingenieur Heitor da Silva Costa; eines der jüngsten Bauwerke unter den neuen 7 Weltwundern."}];
 var GENUS_DATA = [ { word: "Tempel", cat: "der" }, { word: "Ruine", cat: "die" }, { word: "Bauwerk", cat: "das" }, { word: "Tourist", cat: "der" },
   { word: "Wunder", cat: "das" },
   { word: "Schloss", cat: "das" },
@@ -825,7 +854,10 @@ var satzbauData = [
     valid: [['UNESCO-Welterbestätten', 'schützen', 'die', 'Vielfalt', 'menschlicher', 'Kultur', ',', 'damit', 'kommende', 'Generationen', 'sie', 'noch', 'erleben', 'können']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌍 the wonder of the world", "artikel": "das", "de": "Weltwunder", "plural": "Weltwunder"}, {"id": 2, "type": "n", "en": "🏛️ the heritage site", "artikel": "die", "de": "Welterbestätte", "plural": "Welterbestätten"}, {"id": 3, "type": "n", "en": "🏟️ the Colosseum", "artikel": "das", "de": "Kolosseum", "plural": "–"}, {"id": 4, "type": "n", "en": "🌋 the Machu Picchu", "artikel": "der", "de": "Machu Picchu", "plural": "–"}, {"id": 5, "type": "n", "en": "🏛️ the Petra", "artikel": "die", "de": "Petra", "plural": "–"}, {"id": 6, "type": "n", "en": "🕌 the Taj Mahal", "artikel": "das", "de": "Taj Mahal", "plural": "–"}, {"id": 7, "type": "n", "en": "🛡️ the Great Wall of China", "artikel": "die", "de": "Chinesische Mauer", "plural": "–"}, {"id": 8, "type": "n", "en": "⛰️ the Christ the Redeemer", "artikel": "der", "de": "Christus der Erlöser", "plural": "–"}, {"id": 9, "type": "n", "en": "🎭 the cultural heritage", "artikel": "das", "de": "Kulturerbe", "plural": "Kulturerben"}, {"id": 10, "type": "n", "en": "🌳 the natural heritage", "artikel": "das", "de": "Naturerbe", "plural": "–"}, {"id": 11, "type": "adj", "en": "🏛️ majestic", "artikel": "", "de": "majestätisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌟 unforgettable", "artikel": "", "de": "unvergesslich", "plural": "–"}, {"id": 13, "type": "v", "en": "🗳️ to vote", "artikel": "", "de": "abstimmen", "plural": "–"}, {"id": 14, "type": "v", "en": "🏛️ to preserve", "artikel": "", "de": "bewahren", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌍 the wonder of the world", "artikel": "das", "de": "Weltwunder", "plural": "Weltwunder"}, {"id": 2, "type": "n", "en": "🏛️ the heritage site", "artikel": "die", "de": "Welterbestätte", "plural": "Welterbestätten"}, {"id": 3, "type": "n", "en": "🏟️ the Colosseum", "artikel": "das", "de": "Kolosseum", "plural": "–"}, {"id": 4, "type": "n", "en": "🌋 the Machu Picchu", "artikel": "der", "de": "Machu Picchu", "plural": "–"}, {"id": 5, "type": "n", "en": "🏛️ the Petra", "artikel": "die", "de": "Petra", "plural": "–"}, {"id": 6, "type": "n", "en": "🕌 the Taj Mahal", "artikel": "das", "de": "Taj Mahal", "plural": "–"}, {"id": 7, "type": "n", "en": "🛡️ the Great Wall of China", "artikel": "die", "de": "Chinesische Mauer", "plural": "–"}, {"id": 8, "type": "n", "en": "⛰️ the Christ the Redeemer", "artikel": "der", "de": "Christus der Erlöser", "plural": "–"}, {"id": 9, "type": "n", "en": "🎭 the cultural heritage", "artikel": "das", "de": "Kulturerbe", "plural": "Kulturerben"}, {"id": 10, "type": "n", "en": "🌳 the natural heritage", "artikel": "das", "de": "Naturerbe", "plural": "–"}, {"id": 11, "type": "adj", "en": "🏛️ majestic", "artikel": "", "de": "majestätisch", "plural": "–"}, {"id": 12, "type": "adj", "en": "🌟 unforgettable", "artikel": "", "de": "unvergesslich", "plural": "–"}, {"id": 13, "type": "v", "en": "🗳️ to vote", "artikel": "", "de": "abstimmen", "plural": "–"}, {"id": 14, "type": "v", "en": "🏛️ to preserve", "artikel": "", "de": "bewahren", "plural": "–"}
+ ,{"id": "rw38", "type": "p", "en": "💬 to juggle / reconcile", "de": "unter einen Hut bringen", "plural": ""} /*RW*/
+ ,{"id": "rw43", "type": "p", "en": "💬 to offend sb.", "de": "vor den Kopf stoßen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3044SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1725,7 +1757,7 @@ var SP_DATA = [
   "ok": [
    "chris|der"
   ],
-  "loesung": "der Christus der Erlöser"
+  "loesung": "die Christusstatue (Cristo Redentor)"
  },
  {
   "cue": "🎭 the cultural heritage",
@@ -1775,6 +1807,8 @@ var SP_DATA = [
   ],
   "loesung": "bewahren"
  }
+ ,{"cue": "💬 to juggle / reconcile", "luecke": "", "ok": ["hut|unter"], "loesung": "unter einen Hut bringen (verschiedene Dinge miteinander vereinbaren)"} /*RW*/
+ ,{"cue": "💬 to offend sb.", "luecke": "", "ok": ["stoß|kopf", "stieß|kopf", "gestoßen|kopf"], "loesung": "vor den Kopf stoßen (jemanden verletzen, kränken)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1948,6 +1982,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 38, "grundform": "etw. unter einen Hut bringen", "bedeutung": "verschiedene Dinge miteinander vereinbaren", "bild": "Mehrere Köpfe sollen unter einen einzigen Hut passen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Familie und Beruf unter einen Hut zu bringen, ist nicht leicht."}, {"nr": 43, "grundform": "jn. vor den Kopf stoßen", "bedeutung": "jemanden verletzen, kränken", "bild": "Ein Stoß gegen die Stirn – man ist überrascht und verletzt.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Mit seiner Absage hat er die Kunden vor den Kopf gestoßen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

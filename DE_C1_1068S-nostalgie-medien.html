@@ -645,6 +645,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,7 +738,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 ‚Es war einmal …‘ — die merkwürdige Sehnsucht der 2020er Jahre nach 1985</div>
       <div class="section-sub">Eine medienkundliche Hintergrundanalyse zu einem der auffälligsten Stilmerkmale der Pop-Kultur unserer Zeit.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Wer in einem deutschen Lokalradio im April 2026 einschaltet, hört mit hoher Wahrscheinlichkeit ein Lied, das vor 1995 erschienen ist. Wer die Charts der letzten zwölf Monate untersucht, findet in den Top 50 mehr Re-Releases, Coverversionen oder bewusste Reproduktionen alter Songs als Original-Neuerscheinungen. Eine Streaming-Statistik von Spotify aus dem Januar 2026 zeigt: Über 60 Prozent der weltweit gehörten Lieder stammen aus den letzten 30 Jahren. Die Vergangenheit ist 2026 die größte Konkurrenz der Gegenwart geworden — eine Beobachtung, die für eine ganze Pop-Kultur des <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Retro</span>-Bewusstseins gilt.</p>
 
         <h3>Stranger Things und die 80er</h3>
@@ -727,7 +755,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Drei Erklärungen werden in der Soziologie diskutiert. Erstens: <em>Generationenrückschau</em>. Die Mittfünfziger, die heute Kaufkraft haben, sehnen sich nach ihrer Jugend — das ist eine alte Beobachtung; jede Generation produziert ihren eigenen ‚Goldenen Zeitalter‘-Kult. Zweitens: <em>Komplexitätsmüdigkeit</em>. In einer Welt von Klimakrise, Krieg, Inflation und KI-Umbruch wirken die Achtziger — verklärt — als einfacher und überschaubarer. Drittens: <em>Sensorische Eigenständigkeit</em>. Vinyl-Knistern, Polaroid-Wartezeit, Walkman-Klick — alle diese Erlebnisse haben eine taktile, materielle Dimension, die digitale Medien nicht bieten. Das ist mehr als ‚alt‘ — es ist <em>physisch</em>, ein Gegenpol zur algorithmisch konsumierten Welt.</p>
 
         <h3>Die Schattenseite</h3>
-        <p>Eine kritische Beobachtung muss aber ergänzt werden: Nostalgie kann politisch gefährlich werden. Wer die Achtziger als ‚einfacher und besser‘ verklärt, blendet aus, was sie auch waren — Tschernobyl 1986, Aids-Krise, Mauerfall noch nicht in Sicht, Bundeskanzler Helmut Kohl, der Gangsterrap noch nicht erfunden. Manche Forscher warnen seit etwa 2020 vor einer ‚<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">reaktionären Nostalgie</span>‘, die in der politischen Rechten als Sehnsucht nach einer scheinbar geordneten Vergangenheit instrumentalisiert wird. Wer ‚Make America Great Again‘ liest, liest die nostalgische Grundstimmung mit. Pop-Nostalgie ist nicht automatisch unpolitisch.</p>
+        <p>Eine kritische Beobachtung muss aber ergänzt werden: Nostalgie kann politisch gefährlich werden. Wer die Achtziger als ‚einfacher und besser‘ verklärt, blendet aus, was sie auch waren — Tschernobyl 1986, Aids-Krise, Mauerfall noch nicht in Sicht, Bundeskanzler Helmut Kohl, der Gangsterrap noch nicht erfunden. Manche Forscher warnen seit etwa 2020 vor einer ‚<span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">reaktionären Nostalgie</span>‘, die in der politischen Rechten als Sehnsucht nach einer scheinbar geordneten Vergangenheit instrumentalisiert wird. Wer ‚Make America Great Again‘ hört, muss nicht erst <span class="idiom idiom-ende" data-nr="28" tabindex="0" role="button">zwischen den Zeilen lesen</span>: Die nostalgische Grundstimmung steckt schon im ‚Again‘. Pop-Nostalgie ist nicht automatisch unpolitisch.</p>
 
         <h3>Bilanz: Sehnsucht mit Vorbehalt</h3>
         <p>Die Nostalgie-Welle der 2020er Jahre ist ein faszinierendes kulturelles Phänomen — sie zeigt, dass Menschen materielle, sensorische, sich überschaubare Erlebnisse weiter brauchen, dass eine durchdigitalisierte Welt nicht alle Bedürfnisse erfüllt. Sie wird aber problematisch, wenn aus ‚damals war Vinyl schöner‘ ein ‚damals war alles besser‘ wird. Wer beim nächsten Plattenspieler-Kauf seinen Vintage-Walkman aufhebt oder Stranger Things bingewatcht, sollte sich die Frage stellen: Welche Vergangenheit erinnere ich gerade — und welche blende ich aus?</p>
@@ -1110,6 +1138,7 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to revive / re-issue",                 artikel:"",    de:"wiederbeleben",          plural:"" },
   { id:13, type:"adj", en:"nostalgic",                              artikel:"",    de:"nostalgisch",           plural:"" },
   { id:14, type:"adj", en:"reactionary",                            artikel:"",    de:"reaktionär",            plural:"" }
+ ,{"id": "rw28", "type": "p", "en": "💬 to read between the lines", "de": "zwischen den Zeilen lesen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2420,6 +2449,7 @@ var SP_DATA = [
   ],
   "loesung": "reaktionär"
  }
+ ,{"cue": "💬 to read between the lines", "luecke": "", "ok": ["zeilen|zwischen"], "loesung": "zwischen den Zeilen lesen (verstehen, was nicht direkt gesagt wird)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2593,6 +2623,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 28, "grundform": "zwischen den Zeilen lesen", "bedeutung": "verstehen, was nicht direkt gesagt wird", "bild": "Die eigentliche Botschaft steht im leeren Raum zwischen den Zeilen.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Wer zwischen den Zeilen liest, merkt, dass der Chef unzufrieden ist."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

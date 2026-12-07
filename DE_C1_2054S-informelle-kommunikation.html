@@ -650,6 +650,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -716,7 +743,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Wenn nichts gesagt wird, weil viel geredet wird — Eine kleine Theorie der informellen Kommunikation</div>
       <div class="section-sub">Eine sprach- und sozialwissenschaftliche Hintergrundanalyse zu Smalltalk, Sprachregistern und der Kunst des unverbindlichen Gesprächs.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Wer im April 2026 morgens den Lift im Bürohaus betritt und die Kollegin trifft, wird selten eine Diskussion über die Reform des deutschen Wahlrechts beginnen. Eher fällt ein Satz wie <em>Na, gut ins Wochenende gestartet?</em> — und damit beginnt ein kommunikatives Spiel, dessen Regeln in keinem Lehrbuch stehen, das aber in jeder Kultur und Sprache existiert: die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">informelle Kommunikation</span>.</p>
 
         <h3>Phatische Kommunikation — Malinowskis Beobachtung 1923</h3>
@@ -743,7 +771,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Eine zweite Schule der informellen Kommunikation geht auf den kanadischen Soziologen Erving Goffman zurück. In <em>The Presentation of Self in Everyday Life</em> 1959 prägte er das Konzept des <em>face</em> — das Gesicht, das jeder im sozialen Verkehr wahren möchte. Informelle Kommunikation ist immer auch Gesichtswahrung: Niemand soll bloßgestellt werden, niemand soll sich gedemütigt fühlen, jeder soll mit Anstand aus der Begegnung gehen. Goffman beschrieb auch das <em>Frontstage</em>-<em>Backstage</em>-Phänomen: Im Frontstage-Bereich (Sitzung, Vorstellungsgespräch) gilt das formelle Register, im Backstage (Kaffeeküche, Raucherecke) das informelle. Wer beides verwechselt, gerät in soziale Schwierigkeiten.</p>
 
         <h3>Anglizismen und Jugendsprache</h3>
-        <p>Im informellen Deutsch des frühen 21. Jahrhunderts spielt Englisch eine wichtige Rolle. Wörter wie <em>chillen, daten, posten, liken, ghosten, simpen, lit, cringe, vibe, woke</em> sind im informellen Register fest etabliert; einige sind bereits formal eingedeutscht (<em>chillen</em> wurde 2017 in den Duden aufgenommen). Die <em>Jugendsprache</em> ist ein eigenes informelles Subregister, das jährlich vom Pons-Verlag mit der Wahl des <em>Jugendwortes des Jahres</em> dokumentiert wird — 2024 gewann <em>Aura</em>, 2025 <em>Schere</em>. Wer den Anschluss an junge Kollegen oder Verwandte halten will, beobachtet diese Trends — wer im beruflichen Schreiben Jugendsprache nutzt, wirkt schnell unprofessionell.</p>
+        <p>Im informellen Deutsch des frühen 21. Jahrhunderts spielt Englisch eine wichtige Rolle. Wörter wie <em>chillen, daten, posten, liken, ghosten, simpen, lit, cringe, vibe, woke</em> sind im informellen Register fest etabliert; einige sind bereits formal eingedeutscht (<em>chillen</em> wurde 2017 in den Duden aufgenommen). Die <em>Jugendsprache</em> ist ein eigenes informelles Subregister, das jährlich vom Langenscheidt-Verlag mit der Wahl des <em>Jugendwortes des Jahres</em> dokumentiert wird — 2024 gewann <em>Aura</em>, 2025 <em>das crazy</em>. Wer sprachlich <span class="idiom idiom-ende" data-nr="20" tabindex="0" role="button">auf dem Laufenden</span> bleiben und den Anschluss an junge Kollegen oder Verwandte halten will, beobachtet diese Trends — wer im beruflichen Schreiben Jugendsprache nutzt, wirkt schnell unprofessionell.</p>
 
         <h3>Bilanz: Eine Kunst, die zählt</h3>
         <p>Informelle Kommunikation ist keine Kommunikation zweiter Klasse. Sie macht in den meisten Berufsalltagen 60 bis 70 Prozent der gesprochenen Sprache aus, und sie ist die Grundlage jenes <em>guten Drahtes</em>, der Karrieren erleichtert oder verbaut. Wer C1-Niveau anstrebt, muss nicht nur fehlerfrei schreiben, sondern auch zwischen Registern wechseln können, Modalpartikeln einsetzen, Smalltalk-Themen erkennen, Hedges variieren und Gesicht wahren. Das ist sprachpraktisch anspruchsvoll — und kulturell tief verwurzelt. Wer es beherrscht, hat einen entscheidenden Vorteil: Er fällt nicht mehr als <em>Ausländer</em> auf, sondern wird gehört, weil er die ungeschriebenen Regeln spricht.</p>
@@ -1110,6 +1138,7 @@ var WORTSCHATZ = [
   { id:12, type:"adj", en:"🤝 friendly / amiable",                      artikel:"",    de:"freundlich",            plural:"–" },
   { id:13, type:"v", en:"💬 to chat / to chit-chat",                     artikel:"",    de:"plaudern",              plural:"–" },
   { id:14, type:"v", en:"😊 to chat each other up casually",             artikel:"",    de:"sich austauschen",      plural:"–" }
+ ,{"id": "rw20", "type": "p", "en": "💬 to be up to date", "de": "auf dem Laufenden sein", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2419,6 +2448,7 @@ var SP_DATA = [
   ],
   "loesung": "sich austauschen"
  }
+ ,{"cue": "💬 to be up to date", "luecke": "", "ok": ["laufend|auf"], "loesung": "auf dem Laufenden sein (über das Neueste informiert sein)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2592,6 +2622,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 20, "grundform": "auf dem Laufenden sein", "bedeutung": "über das Neueste informiert sein", "bild": "Man hält mit allem Schritt, was gerade läuft.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Halten Sie mich bitte auf dem Laufenden."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -620,7 +647,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom transaktionalen Stressmodell zur Achtsamkeitsmeditation — wie wir uns vor uns selbst schützen</div>
       <div class="section-sub">Eine psychologisch-medizinische Hintergrundanalyse zur wichtigsten Lebenskompetenz des 21. Jahrhunderts.</div>
-      <div class="lese-text"><p>Wenn der Wecker um 6:30 Uhr klingelt und das Smartphone schon 47 ungelesene Nachrichten zeigt, beginnt der Stress, bevor der erste Kaffee getrunken ist. Wenn die Diagnose <em>chronisch krank</em> fällt, der Job verloren geht oder eine Beziehung zerbricht, ist das Stressniveau dramatisch höher. Wie wir mit solchen Situationen umgehen, ist eine der wichtigsten Lebensfragen — die Psychologie spricht von <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Bewältigungsmechanismen</span>. Wer funktionale Strategien lernt, lebt nicht nur länger, sondern auch zufriedener. Dieser Text gibt einen Überblick über die wichtigsten Forschungsergebnisse und ihre Anwendung im Alltag.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wenn der Wecker um 6:30 Uhr klingelt und das Smartphone schon 47 ungelesene Nachrichten zeigt, beginnt der Stress, bevor der erste Kaffee getrunken ist. Wenn die Diagnose <em>chronisch krank</em> fällt, der Job verloren geht oder eine Beziehung zerbricht, ist das Stressniveau dramatisch höher. Wie wir mit solchen Situationen umgehen, ist eine der wichtigsten Lebensfragen — die Psychologie spricht von <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Bewältigungsmechanismen</span>. Wer funktionale Strategien lernt, lebt nicht nur länger, sondern auch zufriedener. Dieser Text gibt einen Überblick über die wichtigsten Forschungsergebnisse und ihre Anwendung im Alltag.</p>
 
 <h3>Was sind Bewältigungsmechanismen?</h3>
 <p>Der Begriff <em>coping</em> wurde 1966 vom amerikanischen Psychologen Richard Lazarus eingeführt. Bewältigung bedeutet die kognitive und verhaltensmäßige Reaktion auf Anforderungen, die als belastend wahrgenommen werden. Lazarus und seine spätere Mitarbeiterin Susan Folkman entwickelten 1984 in <em>Stress, Appraisal, and Coping</em> das transaktionale Stressmodell: Stress entsteht, wenn ein Mensch eine Situation als bedrohlich bewertet (<em>primary appraisal</em>) und seine eigenen Ressourcen als unzureichend einschätzt (<em>secondary appraisal</em>). Die Bewältigung kann dann <em>problemorientiert</em> (das Problem direkt angehen) oder <em>emotionsorientiert</em> (die eigenen Gefühle regulieren) ausfallen. Beide Strategien sind je nach Situation sinnvoll — wer die Wahl hat, ist flexibler.</p>
@@ -629,7 +657,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Die Forschung unterscheidet <em>funktionale</em> (auch <em>konstruktive</em>) von <em>dysfunktionalen</em> Strategien. Funktional sind Methoden, die das Problem nachhaltig abschwächen oder lösen: Hilfe suchen, ein Gespräch führen, Sport, Meditation, Schlafhygiene, Verhaltens­therapie, das Aufschreiben von Sorgen, Selbsthilfegruppen. Dysfunktional sind Methoden, die kurzfristig Erleichterung bringen, langfristig aber das Problem verschärfen: Alkohol, Drogen, übermäßiges Essen, Schuldzuweisungen an andere, Konflikt­ausweichen, Internetkonsum bis spät in die Nacht. Eine Studie von Carver und Scheier (Miami, 1989) mit dem <em>COPE Inventory</em> dokumentierte, dass Menschen mit überwiegend funktionalen Strategien weniger Depressionen, weniger körperliche Erkrankungen und höhere Lebenszufriedenheit aufweisen — auch nach Kontrolle für Persönlichkeit und sozialen Status.</p>
 
 <h3>Achtsamkeit — Jon Kabat-Zinn und MBSR</h3>
-<p>Eine der wirkungsvollsten Bewältigungsmethoden ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Achtsamkeit</span> (englisch <em>mindfulness</em>). Sie hat ihre Wurzeln im Buddhismus — die Pali-Bezeichnung <em>sati</em> aus dem 5. Jahrhundert v. Chr. — wurde aber seit den 1970ern säkularisiert. Jon Kabat-Zinn, Molekularbiologe an der University of Massachusetts Medical School, entwickelte 1979 das <em>Mindfulness-Based Stress Reduction</em>-Programm (MBSR) — ein achtwöchiger Kurs mit täglicher Meditation, Body-Scan und achtsamer Bewegung (Yoga). MBSR ist seit 1995 in den deutschen Krankenkassenkatalog aufgenommen worden; jährlich nehmen rund 50.000 Deutsche teil. Studien (Goyal et al., JAMA Internal Medicine, 2014) belegen Wirksamkeit gegen Angst, Depression und chronischen Schmerz; die Effektstärken liegen bei moderaten d=0.3–0.5 — nicht spektakulär, aber messbar und nebenwirkungsarm.</p>
+<p>Eine der wirkungsvollsten Bewältigungsmethoden ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Achtsamkeit</span> (englisch <em>mindfulness</em>). Sie hat ihre Wurzeln im Buddhismus — die Pali-Bezeichnung <em>sati</em> aus dem 5. Jahrhundert v. Chr. — wurde aber seit den 1970ern säkularisiert. Jon Kabat-Zinn, Molekularbiologe an der University of Massachusetts Medical School, entwickelte 1979 das <em>Mindfulness-Based Stress Reduction</em>-Programm (MBSR) — ein achtwöchiger Kurs mit täglicher Meditation, Body-Scan und achtsamer Bewegung (Yoga). MBSR-Kurse können in Deutschland als zertifizierte Präventionskurse von den Krankenkassen bezuschusst werden; jährlich nehmen rund 50.000 Deutsche teil. Studien (Goyal et al., JAMA Internal Medicine, 2014) belegen Wirksamkeit gegen Angst, Depression und chronischen Schmerz; die Effektstärken liegen bei moderaten d=0.3–0.5 — nicht spektakulär, aber messbar und nebenwirkungsarm.</p>
 
 <h3>Meditation — neuronale Veränderungen</h3>
 <p>Sara Lazar (Harvard Medical School) zeigte 2005 mit MRT-Aufnahmen, dass langjährige Meditierende eine deutlich dickere graue Substanz im präfrontalen Cortex und in der Insula aufweisen — den Hirnregionen für Aufmerksamkeit und Selbst­wahrnehmung. Eine Folgestudie 2011 mit MBSR-Teilnehmern zeigte schon nach acht Wochen messbare Veränderungen — die Amygdala (Furchtzentrum) verkleinerte sich, der Hippocampus (Gedächtnis) wuchs. Diese Befunde wurden in den 2020ern durch das <em>Brain Health Imaging Center</em> der University of Toronto und das <em>Max-Planck-Institut für Kognitions- und Neurowissenschaften</em> Leipzig (Tania Singer) bestätigt. <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Meditation</span> ist neuronal verändernd — die Plastizität des Gehirns lässt sich durch Übung gezielt nutzen.</p>
@@ -641,7 +669,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Eine der ältesten und gleichzeitig modernsten Bewältigungsformen ist die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Selbsthilfe</span>. <em>Anonyme Alkoholiker</em> wurden 1935 in Akron, Ohio, von Bill Wilson und Bob Smith gegründet — ihr 12-Schritte-Programm hilft 2026 weltweit etwa 2 Millionen Menschen pro Jahr. In Deutschland gibt es nach NAKOS-Statistiken (Berlin) über 100.000 Selbsthilfegruppen zu allen denkbaren Themen — von Krebspatienten über chronisch Kranke bis zu Hinterbliebenen. Studien (Kelly, Harvard, 2017) bestätigen: Wer regelmäßig an einer Gruppe teilnimmt, hat dreimal höhere Chancen auf Genesung als wer es nicht tut. Der Mechanismus: <em>Universalität</em> (ich bin nicht allein), <em>Hoffnung</em> (andere haben es geschafft) und <em>Lerngemeinschaft</em> (ich höre, wie andere bewältigen).</p>
 
 <h3>Kognitive Verhaltenstherapie — der Goldstandard</h3>
-<p>Die wissenschaftlich am besten belegte Therapie für die meisten psychischen Probleme ist die <em>kognitive Verhaltenstherapie</em> (CBT). Sie wurde von Aaron Beck (University of Pennsylvania) ab 1960 entwickelt und basiert auf einer einfachen Einsicht: Nicht die Ereignisse machen uns krank, sondern unsere Gedanken über sie. Wer eine schlechte Note bekommt und denkt <em>Ich bin ein Versager</em>, leidet anders als wer denkt <em>Diesmal habe ich nicht genug gelernt — ich bessere mich</em>. CBT lehrt, automatische negative Gedanken zu erkennen, zu hinterfragen und durch realistischere zu ersetzen. Die Wirksamkeit ist in über 5.000 Studien dokumentiert; die Krankenkassen in Deutschland übernehmen die Kosten seit 1987. Eine moderne Variante, die <em>Acceptance and Commitment Therapy</em> (ACT, Steven Hayes 1999), kombiniert CBT mit Achtsamkeit und gewinnt seit 2010 stark an Popularität.</p>
+<p>Die wissenschaftlich am besten belegte Therapie für die meisten psychischen Probleme ist die <em>kognitive Verhaltenstherapie</em> (CBT). Sie wurde von Aaron Beck (University of Pennsylvania) ab 1960 entwickelt und basiert auf einer einfachen Einsicht: Nicht die Ereignisse machen uns krank, sondern unsere Gedanken über sie. Wer eine schlechte Note bekommt und denkt <em>Ich bin ein Versager</em>, leidet anders als wer denkt <em>Diesmal habe ich nicht genug gelernt — ich bessere mich</em>. CBT lehrt, automatische negative Gedanken zu erkennen, zu hinterfragen und durch realistischere zu ersetzen. Die Wirksamkeit ist in über 5.000 Studien <span class="idiom idiom-ende" data-nr="14" tabindex="0" role="button">schwarz auf weiß</span> belegt; die Krankenkassen in Deutschland übernehmen die Kosten seit 1987. Eine moderne Variante, die <em>Acceptance and Commitment Therapy</em> (ACT, Steven Hayes 1999), kombiniert CBT mit Achtsamkeit und gewinnt seit 2010 stark an Popularität.</p>
 
 <h3>Bilanz</h3>
 <p>Bewältigungsmechanismen sind erlernbar. Funktional ist, was nachhaltig hilft — Schlaf, Bewegung, Achtsamkeit, soziale Unterstützung, professionelle Hilfe bei Bedarf. Dysfunktional ist, was kurzfristig betäubt und langfristig verschärft — Alkohol, Drogen, übermäßiger Konsum, Vermeidung. Wer in jungen Jahren ein Repertoire an funktionalen Strategien aufbaut, ist im Alter resilienter — und Resilienz ist die Lebenskompetenz schlechthin. Bonanno und Kabat-Zinn würden zustimmen: Du musst nicht warten, bis das Leben dich trifft. Trainiere die Mechanismen jetzt — eine kurze tägliche Meditation, ein wöchentlicher Spaziergang, ein offenes Gespräch mit einer Vertrauensperson, ein Lerntagebuch. Diese kleinen Praktiken sind die Versicherung gegen die größeren Stürme.</p></div>
@@ -831,7 +859,9 @@ var satzbauData = [
     valid: [['regelmäßige', 'Meditation', 'verändert', 'das', 'Gehirn', 'auf', 'nachweisbare', 'Weise', ',', 'wie', 'moderne', 'Bildgebungsverfahren', 'eindrücklich', 'zeigen']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🛡️ the coping mechanism", "artikel": "der", "de": "Bewältigungsmechanismus", "plural": "Bewältigungsmechanismen"}, {"id": 2, "type": "n", "en": "🧘 the mindfulness", "artikel": "die", "de": "Achtsamkeit", "plural": "–"}, {"id": 3, "type": "n", "en": "💪 the resilience", "artikel": "die", "de": "Resilienz", "plural": "–"}, {"id": 4, "type": "n", "en": "🤝 the self-help", "artikel": "die", "de": "Selbsthilfe", "plural": "–"}, {"id": 5, "type": "n", "en": "🧘 the meditation", "artikel": "die", "de": "Meditation", "plural": "Meditationen"}, {"id": 6, "type": "n", "en": "📋 the behavior therapy", "artikel": "die", "de": "Verhaltenstherapie", "plural": "Verhaltenstherapien"}, {"id": 7, "type": "n", "en": "😣 the stress", "artikel": "der", "de": "Stress", "plural": "–"}, {"id": 8, "type": "n", "en": "🎯 the strategy", "artikel": "die", "de": "Strategie", "plural": "Strategien"}, {"id": 9, "type": "n", "en": "😌 the well-being", "artikel": "das", "de": "Wohlbefinden", "plural": "–"}, {"id": 10, "type": "n", "en": "🌟 the support", "artikel": "die", "de": "Unterstützung", "plural": "Unterstützungen"}, {"id": 11, "type": "adj", "en": "✅ functional", "artikel": "", "de": "funktional", "plural": "–"}, {"id": 12, "type": "adj", "en": "❌ dysfunctional", "artikel": "", "de": "dysfunktional", "plural": "–"}, {"id": 13, "type": "v", "en": "🛡️ to cope, manage", "artikel": "", "de": "bewältigen", "plural": "–"}, {"id": 14, "type": "v", "en": "🧘 to meditate", "artikel": "", "de": "meditieren", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🛡️ the coping mechanism", "artikel": "der", "de": "Bewältigungsmechanismus", "plural": "Bewältigungsmechanismen"}, {"id": 2, "type": "n", "en": "🧘 the mindfulness", "artikel": "die", "de": "Achtsamkeit", "plural": "–"}, {"id": 3, "type": "n", "en": "💪 the resilience", "artikel": "die", "de": "Resilienz", "plural": "–"}, {"id": 4, "type": "n", "en": "🤝 the self-help", "artikel": "die", "de": "Selbsthilfe", "plural": "–"}, {"id": 5, "type": "n", "en": "🧘 the meditation", "artikel": "die", "de": "Meditation", "plural": "Meditationen"}, {"id": 6, "type": "n", "en": "📋 the behavior therapy", "artikel": "die", "de": "Verhaltenstherapie", "plural": "Verhaltenstherapien"}, {"id": 7, "type": "n", "en": "😣 the stress", "artikel": "der", "de": "Stress", "plural": "–"}, {"id": 8, "type": "n", "en": "🎯 the strategy", "artikel": "die", "de": "Strategie", "plural": "Strategien"}, {"id": 9, "type": "n", "en": "😌 the well-being", "artikel": "das", "de": "Wohlbefinden", "plural": "–"}, {"id": 10, "type": "n", "en": "🌟 the support", "artikel": "die", "de": "Unterstützung", "plural": "Unterstützungen"}, {"id": 11, "type": "adj", "en": "✅ functional", "artikel": "", "de": "funktional", "plural": "–"}, {"id": 12, "type": "adj", "en": "❌ dysfunctional", "artikel": "", "de": "dysfunktional", "plural": "–"}, {"id": 13, "type": "v", "en": "🛡️ to cope, manage", "artikel": "", "de": "bewältigen", "plural": "–"}, {"id": 14, "type": "v", "en": "🧘 to meditate", "artikel": "", "de": "meditieren", "plural": "–"}
+ ,{"id": "rw14", "type": "p", "en": "💬 in black and white", "de": "schwarz auf weiß", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3066SC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1782,6 +1812,7 @@ var SP_DATA = [
   ],
   "loesung": "meditieren"
  }
+ ,{"cue": "💬 in black and white", "luecke": "", "ok": ["schwarz|weiß"], "loesung": "schwarz auf weiß (schriftlich, als sicherer Beweis)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1955,6 +1986,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 14, "grundform": "schwarz auf weiß", "bedeutung": "schriftlich, als sicherer Beweis", "bild": "Schwarze Schrift auf weißem Papier.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Das möchte ich bitte schwarz auf weiß haben."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

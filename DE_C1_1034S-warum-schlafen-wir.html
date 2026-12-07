@@ -645,6 +645,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -711,7 +738,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Ein Drittel des Lebens — warum die Schlafforschung so spät erst zur Wissenschaft wurde</div>
       <div class="section-sub">Eine wissenschaftsjournalistische Hintergrundanalyse zur Frage, warum wir schlafen — und was die letzten 15 Jahre an Forschung verändert haben.</div>
-      <div class="lese-text">
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text">
         <p>Wir verbringen rund ein Drittel unseres Lebens schlafend. Eine 80-jährige hat im Lauf ihres Lebens etwa 26 Jahre verschlafen — ein Befund, der bis weit ins 20. Jahrhundert hinein als peinliche Ineffizienz galt, die man durch geeignete medizinische Aufklärung möglichst weit zurückdrängen wollte. Erst seit den späten 1990er Jahren hat sich die Sicht radikal geändert. Schlaf gilt heute als eine der zentralen biologischen Prozesse, in denen das Gehirn nicht etwa abschaltet, sondern höchst aktiv ist — ein selbstständiger Reinigungs-, Konsolidierungs- und Rebalancierungs-Vorgang, ohne den weder Lernen noch Gesundheit funktionieren.</p>
 
         <h3>Was im Schlaf passiert — die fünf Phasen</h3>
@@ -721,7 +749,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <p>Den vermutlich wichtigsten Befund der jüngeren Schlafforschung lieferten 2013 Maiken Nedergaard und ihr Team an der Universität Rochester. Sie entdeckten beim Mäusegehirn das sogenannte <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">glymphatische System</span>: ein Reinigungs-Netzwerk aus Liquor-Strömen, das während des Tiefschlafs den Zellzwischenraum auf bis zu sechzig Prozent erweitert und Stoffwechselabfälle aus dem Gehirn herausspült. Darunter auch das Beta-Amyloid-Eiweiß, dessen Anhäufung mit Alzheimer in Verbindung steht. Wer chronisch zu wenig schläft, dessen Gehirn wird also schlechter ‚gereinigt‘ — was, wie eine ganze Reihe von Folgestudien zeigt, das Demenzrisiko langfristig erhöht. Die Erkenntnis war ein Paradigmenwechsel: Schlaf ist nicht passive Ruhe, sondern aktive Wartung.</p>
 
         <h3>Wie viel Schlaf braucht der Mensch?</h3>
-        <p>Die Empfehlungen sind seit Jahrzehnten bekannt, aber sie werden konsequent ignoriert. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">National Sleep Foundation</span> und die deutsche Gesellschaft für Schlafforschung empfehlen Erwachsenen sieben bis neun Stunden, Jugendlichen acht bis zehn, Kindern und Babys deutlich mehr. Tatsächlich erreicht in Industrieländern nur etwa ein Drittel der Bevölkerung diese Werte regelmäßig. Schlafmangel ist eine der hartnäckigsten <em>Volkskrankheiten</em> der Gegenwart, mit dokumentierten Folgen: erhöhte Risiken für Herz-Kreislauf-Erkrankungen, Diabetes Typ 2, Depression, Adipositas und — seit 2007 von der WHO klassifiziert — bei langjährig im Schichtbetrieb Arbeitenden ein erhöhtes Krebsrisiko.</p>
+        <p>Die Empfehlungen sind seit Jahrzehnten bekannt, aber im Alltag <span class="idiom" data-nr="89" tabindex="0" role="button">fallen</span> sie regelmäßig <span class="idiom idiom-ende" data-nr="89" tabindex="0" role="button">unter den Tisch</span>. Die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">National Sleep Foundation</span> und die deutsche Gesellschaft für Schlafforschung empfehlen Erwachsenen sieben bis neun Stunden, Jugendlichen acht bis zehn, Kindern und Babys deutlich mehr. Tatsächlich erreicht in Industrieländern nur etwa ein Drittel der Bevölkerung diese Werte regelmäßig. Schlafmangel ist eine der hartnäckigsten <em>Volkskrankheiten</em> der Gegenwart, mit dokumentierten Folgen: erhöhte Risiken für Herz-Kreislauf-Erkrankungen, Diabetes Typ 2, Depression, Adipositas und — seit 2007 von der WHO klassifiziert — bei langjährig im Schichtbetrieb Arbeitenden ein erhöhtes Krebsrisiko.</p>
 
         <h3>Schlaf und Gedächtnis</h3>
         <p>Eine zweite Erkenntnislinie betrifft das Lernen. Studien der letzten zwanzig Jahre haben deutlich gezeigt, dass Schlaf — und besonders der Tiefschlaf — eine entscheidende Rolle bei der <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Konsolidierung</span> von Gedächtnisinhalten spielt. Wer eine neue Vokabel lernt, ein Klavierstück übt oder eine motorische Routine einstudiert, transferiert die Information während des Schlafs vom Hippocampus in den Neokortex — sie wird sozusagen vom Kurzzeitspeicher ins Langzeitarchiv verschoben. Daraus folgt eine pädagogische Konsequenz, die der amerikanische Schlafforscher Matthew Walker in seinem Bestseller <em>Why We Sleep</em> (2017) drastisch formuliert: Wer für eine Klausur eine Nacht durchmacht, verliert mehr, als er hinzulernt.</p>
@@ -1109,6 +1137,7 @@ var WORTSCHATZ = [
   { id:12, type:"v",   en:"to flush out (waste)",                    artikel:"",    de:"ausspülen",             plural:"" },
   { id:13, type:"adj", en:"chronic (sleep deprivation)",             artikel:"",    de:"chronisch",             plural:"" },
   { id:14, type:"adj", en:"restorative (sleep)",                     artikel:"",    de:"erholsam",              plural:"" }
+ ,{"id": "rw89", "type": "p", "en": "💬 to fall by the wayside", "de": "unter den Tisch fallen", "plural": ""} /*RW*/
 ];
 
 // ═══════════════════════════════════════════════════════
@@ -2418,6 +2447,7 @@ var SP_DATA = [
   ],
   "loesung": "erholsam"
  }
+ ,{"cue": "💬 to fall by the wayside", "luecke": "", "ok": ["fall|tisch", "fiel|tisch", "gefallen|tisch"], "loesung": "unter den Tisch fallen (vergessen oder nicht beachtet werden)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -2591,6 +2621,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 89, "grundform": "unter den Tisch fallen", "bedeutung": "vergessen oder nicht beachtet werden", "bild": "Was unter den Tisch fällt, sieht niemand mehr.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Bei der Planung ist das Budget für Weiterbildung unter den Tisch gefallen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

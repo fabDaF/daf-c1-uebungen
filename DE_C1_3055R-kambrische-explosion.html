@@ -576,6 +576,33 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
 })();
 </script>
+<style id="redewendung-css">/* REDEWENDUNG-BAUSTEIN v2 */
+.idiom{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:1px 4px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idiom.idiom-ende::after{content:" \1F4AC";font-size:.72em;vertical-align:.3em}
+.idiom.idiom-aktiv{background:#9fe1cb}
+.idiom:focus-visible{outline:2px solid #1d9e75;outline-offset:2px}
+.idiom-hint{font-family:system-ui,-apple-system,sans-serif;font-size:.88rem;color:#0b4d3c;background:#e8f8f1;border-left:4px solid #5dcaa5;border-radius:6px;padding:.55rem .9rem;margin:0 0 1rem}
+.idiom-hint .idiom-probe{background:#bdeedb;color:#0b4d3c;border-radius:4px;padding:0 4px}
+.idiom-pop{position:absolute;z-index:9999;max-width:340px;background:#fff;color:#1f2937;border:1px solid #5dcaa5;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:.85rem 1rem;font-family:system-ui,-apple-system,sans-serif;font-size:.9rem;line-height:1.45;text-align:left;hyphens:none}
+.idiom-pop h4{margin:0 0 .4rem;font-size:1rem;color:#0f6e56}
+.idiom-pop p{margin:.3rem 0;text-indent:0}
+.idiom-pop .lbl{font-weight:600}
+.idiom-pop .warn{color:#b91c1c}
+#wortschatzContainer .luecken-item.ws-rw{border-left-color:#5dcaa5!important;background:#e8f8f1!important}
+.ws-item.ws-rw{border-left:4px solid #5dcaa5}
+.ws-item.ws-rw:not(.correct):not(.wrong){background:#e8f8f1}
+#wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#0f6e56!important}
+html[data-theme="dark"] .idiom{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom.idiom-aktiv{background:#1d6b56}
+html[data-theme="dark"] .idiom-hint{background:#143533;color:#9fe1cb}
+html[data-theme="dark"] .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}
+html[data-theme="dark"] .idiom-pop{background:#2a2d45;color:#e5e7eb}
+html[data-theme="dark"] .idiom-pop h4{color:#9fe1cb}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}
+html[data-theme="dark"] .ws-item.ws-rw:not(.correct):not(.wrong){background:#143533}
+html[data-theme="dark"] #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .idiom{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom.idiom-aktiv{background:#1d6b56}:root:not([data-theme="light"]) .idiom-hint{background:#143533;color:#9fe1cb}:root:not([data-theme="light"]) .idiom-hint .idiom-probe{background:#145444;color:#c9f5e4}:root:not([data-theme="light"]) .idiom-pop{background:#2a2d45;color:#e5e7eb}:root:not([data-theme="light"]) .idiom-pop h4{color:#9fe1cb}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw{background:#143533!important}:root:not([data-theme="light"]) #wortschatzContainer .luecken-item.ws-rw>div:first-child{color:#9fe1cb!important}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -620,19 +647,20 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="sec-inner">
       <div class="section-title">📄 Vom Burgess-Schiefer bis zu Snowball Earth — die kambrische Explosion</div>
       <div class="section-sub">Eine paläontologisch-evolutionsbiologische Hintergrundanalyse zur größten Artenexplosion der Erdgeschichte.</div>
-      <div class="lese-text"><p>Wenn man die Erdgeschichte auf einen 24-Stunden-Tag herunterskaliert, entsteht das Leben gegen 4 Uhr morgens; der Übergang zu echten Mehrzellern geschieht erst kurz vor 21 Uhr. Und dann, gegen 21:08 Uhr — also vor etwa 540 Millionen Jahren —, passiert etwas Erstaunliches: in einem geologisch winzigen Zeitfenster von fünf bis zehn Millionen Jahren tauchen plötzlich fast alle modernen Tierstämme auf, von den Wirbeltieren bis zu den Gliederfüßern. Charles Darwin nannte dieses Rätsel in seiner <em>Origin of Species</em> 1859 das größte Problem seiner Theorie. Heute hat es einen Namen — die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">kambrische Explosion</span>.</p>
+      <div class="idiom-hint" id="redewendung-hinweis"><span class="idiom-probe">So markiert</span> = Redewendung. Die Bedeutung ist hier nicht wörtlich. Tippen Sie darauf.</div>
+            <div class="lese-text"><p>Wenn man die Erdgeschichte auf einen 24-Stunden-Tag herunterskaliert, entsteht das Leben gegen 4 Uhr morgens; der Übergang zu echten Mehrzellern geschieht erst kurz vor 21 Uhr. Und dann, gegen 21:08 Uhr — also vor etwa 540 Millionen Jahren —, passiert etwas Erstaunliches: in einem geologisch winzigen Zeitfenster von fünf bis zehn Millionen Jahren tauchen plötzlich fast alle modernen Tierstämme auf, von den Wirbeltieren bis zu den Gliederfüßern. Charles Darwin nannte dieses Rätsel in seiner <em>Origin of Species</em> 1859 das größte Problem seiner Theorie. Heute hat es einen Namen — die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">kambrische Explosion</span>.</p>
 
 <h3>Was ist die kambrische Explosion?</h3>
 <p>Die kambrische Explosion bezeichnet das nahezu gleichzeitige Auftreten aller heute existierenden Tierstämme im frühen Kambrium, vor 541 bis 530 Millionen Jahren. Vorher dominierten einfache Lebensformen — Bakterien, Algen, einige weiche Vorläufer wie die <em>Ediacara-Fauna</em> aus Australien (gefunden 1946 von Reginald Sprigg). Im Kambrium dann: Trilobiten, Schwämme, Quallen, Mollusken, Stachelhäuter, frühe Wirbeltiere, Gliederfüßer — alle hatten plötzlich Augen, Beine, Mundwerkzeuge, Skelette. Es ist, als hätte die Natur in einem einzigen Atemzug die ganze Werkzeugkiste der Tierwelt herausgekramt.</p>
 
 <h3>Charles Walcott und die Burgess-Schiefer</h3>
-<p>Der entscheidende Beweis liegt in den Burgess-Schiefern in den kanadischen Rocky Mountains. Im Sommer 1909 stieg der amerikanische Paläontologe Charles Walcott bei der Erkundung des Burgess-Passes in British Columbia von seinem Pferd, weil ein Stein gestoßen wurde. Beim Aufheben fand er ein perfekt erhaltenes Trilobiten-Fossil. Walcott kehrte 1910 mit Mitteln der Smithsonian Institution zurück und legte über vier Sommer rund 65.000 Fossilien frei — viele davon aus weichem Gewebe, was paläontologisch eine Sensation war. Die Burgess-Schiefer sind heute UNESCO-Welterbe und werden seit den 1970ern systematisch neu interpretiert. Stephen Jay Gould, Harvard-Paläontologe, machte sie mit seinem 1989 erschienenen Buch <em>Wonderful Life</em> einer breiten Öffentlichkeit bekannt.</p>
+<p>Der entscheidende Beweis liegt in den Burgess-Schiefern in den kanadischen Rocky Mountains. Im Sommer 1909 stieg der amerikanische Paläontologe Charles Walcott bei der Erkundung des Burgess-Passes in British Columbia von seinem Pferd, weil — so eine oft erzählte, wohl erfundene Anekdote — das Tier über eine Schieferplatte gestolpert war. Beim Aufheben fand er ein perfekt erhaltenes Trilobiten-Fossil. Walcott kehrte 1910 mit Mitteln der Smithsonian Institution zurück und legte über vier Sommer rund 65.000 Fossilien frei — viele davon aus weichem Gewebe, was paläontologisch eine Sensation war. Die Burgess-Schiefer sind heute UNESCO-Welterbe und werden seit den 1970ern systematisch neu interpretiert. Stephen Jay Gould, Harvard-Paläontologe, machte sie mit seinem 1989 erschienenen Buch <em>Wonderful Life</em> einer breiten Öffentlichkeit bekannt.</p>
 
 <h3>Chengjiang — Chinas Schatzkammer</h3>
-<p>Walcotts Burgess-Schiefer sind etwa 508 Millionen Jahre alt. 1984 entdeckte der chinesische Paläontologe Hou Xianguang in Yunnan, Süd-China, eine noch ältere und reichhaltigere Lagerstätte: die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Fossilien</span> von Chengjiang sind 525 Millionen Jahre alt — also aus dem absoluten Beginn der Explosion. Über 200 Tierarten sind dort dokumentiert, darunter die ältesten bekannten Wirbeltiere (<em>Myllokunmingia</em>) und ein Top-Räuber namens <em>Anomalocaris</em>, ein bis ein Meter langes, schwimmendes Tier mit zwei greifenden Mundtaschen. Chengjiang ist seit 2012 UNESCO-Welterbe und liefert bis heute neue Funde.</p>
+<p>Walcotts Burgess-Schiefer sind etwa 508 Millionen Jahre alt. 1984 entdeckte der chinesische Paläontologe Hou Xianguang in Yunnan, Süd-China, eine noch ältere und reichhaltigere Lagerstätte: die <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Fossilien</span> von Chengjiang sind rund 518 Millionen Jahre alt — also aus dem absoluten Beginn der Explosion. Über 200 Tierarten sind dort dokumentiert, darunter die ältesten bekannten Wirbeltiere (<em>Myllokunmingia</em>) und ein Top-Räuber namens <em>Anomalocaris</em>, ein bis zu einem Meter langes, schwimmendes Tier mit zwei Greifarmen vor dem Mund. Chengjiang ist seit 2012 UNESCO-Welterbe und liefert bis heute neue Funde.</p>
 
 <h3>Trilobiten und Anomalocaris — Bizarrheiten der Tiefe</h3>
-<p>Die Trilobiten sind die Lieblinge der Sammler — etwa 20.000 Arten lebten zwischen 540 und 250 Millionen Jahren vor heute, also fast 300 Millionen Jahre. Sie waren <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mehrzeller</span> mit gepanzertem Skelett, Facettenaugen aus Kalzit und sechs Beinpaaren. Die größten Arten erreichten 70 Zentimeter, die kleinsten 2 Millimeter. Daneben tauchen in den Burgess-Schiefern und in Chengjiang Tiere auf, die wie Science-Fiction-Schöpfungen wirken — <em>Hallucigenia</em> mit sieben Stachelpaaren, <em>Opabinia</em> mit fünf Augen und einem rüsselartigen Greifarm, <em>Wiwaxia</em> mit Schuppenpanzer. Stephen Jay Gould argumentierte: Wenn die Evolution noch einmal von vorne beginnen würde, käme nicht zwangsläufig der Mensch heraus — die Wege der Geschichte sind kontingent, nicht determiniert.</p>
+<p>Die Sammler haben die Trilobiten <span class="idiom idiom-ende" data-nr="67" tabindex="0" role="button">ins Herz geschlossen</span> — etwa 20.000 Arten lebten zwischen 540 und 250 Millionen Jahren vor heute, also fast 300 Millionen Jahre. Sie waren <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Mehrzeller</span> mit gepanzertem Skelett, Facettenaugen aus Kalzit und zahlreichen Beinpaaren. Die größten Arten erreichten 70 Zentimeter, die kleinsten 2 Millimeter. Daneben tauchen in den Burgess-Schiefern und in Chengjiang Tiere auf, die wie Science-Fiction-Schöpfungen wirken — <em>Hallucigenia</em> mit sieben Stachelpaaren, <em>Opabinia</em> mit fünf Augen und einem rüsselartigen Greifarm, <em>Wiwaxia</em> mit Schuppenpanzer. Stephen Jay Gould argumentierte: Wenn die Evolution noch einmal von vorne beginnen würde, käme nicht zwangsläufig der Mensch heraus — die Wege der Geschichte sind kontingent, nicht determiniert.</p>
 
 <h3>Die Sauerstoff-These</h3>
 <p>Was hat die Explosion ausgelöst? Eine erste Theorie verweist auf den Sauerstoff. Über zwei Milliarden Jahre hinweg reicherten Cyanobakterien die Atmosphäre allmählich mit Sauerstoff an. Im späten Präkambrium erreichte der Sauerstoffgehalt im Meerwasser eine kritische Schwelle — vermutlich 5 bis 10 Prozent des heutigen Niveaus. Damit wurden komplexe aerobe Stoffwechselprozesse möglich, die für große, aktive Tiere nötig sind. Eine Studie der Universität Oxford (Donnadieu et al., 2014) datiert diese Sauerstoff-Sättigung auf etwa 542 Millionen Jahre — perfekt für den kambrischen Beginn.</p>
@@ -641,7 +669,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <p>Eine zweite, faszinierende Theorie veröffentlichte der englische Biologe Andrew Parker 2003 in seinem Buch <em>In the Blink of an Eye</em>. Parker argumentiert: die kambrische Explosion sei vor allem eine visuelle Revolution gewesen. Das Auge, in seiner einfachen Form als Lichtsensor, sei zum ersten Mal komplexer geworden — Trilobiten hatten bereits voll funktionsfähige Facettenaugen. Mit der Fähigkeit zu sehen, entstand das, was Parker das <em>biologische Wettrüsten</em> nennt: Beutetiere mussten sich tarnen oder fliehen, Räuber mussten besser werden im Verfolgen. Schalen, Stacheln, Geschwindigkeit, Beine und Skelette entwickelten sich in rasantem Tempo. Eine einfache Erfindung — das Auge — habe die ganze Tierwelt umgestaltet.</p>
 
 <h3>Calcium und der Skelettboom</h3>
-<p>Eine dritte Hypothese verweist auf die Geologie. Vulkanausbrüche im späten Präkambrium ließen die Calciumkonzentration in den Meeren stark ansteigen. Calcium war als Baustoff verfügbar — und plötzlich konnten Lebewesen Schalen, Stacheln und Skelette aus Calciumcarbonat oder Calciumphosphat aufbauen. Vorher war das Meer für Skelette zu calciumarm; jetzt war es übersättigt. Die spektakuläre Erhaltung der kambrischen Fossilien hat hier ihre Ursache — Weichteile vergehen, harte Skelette bleiben über Hunderte Millionen Jahre erhalten und liegen in den heutigen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Gesteinsschichten</span>.</p>
+<p>Eine dritte Hypothese verweist auf die Geologie. Vulkanausbrüche im späten Präkambrium ließen die Calciumkonzentration in den Meeren stark ansteigen. Calcium war als Baustoff verfügbar — und plötzlich konnten Lebewesen Schalen, Stacheln und Skelette aus Calciumcarbonat oder Calciumphosphat aufbauen. Vorher war das Meer für Skelette zu calciumarm; jetzt war es übersättigt. Die reiche Fossilüberlieferung des Kambriums hat hier ihre Ursache — Weichteile vergehen, harte Skelette bleiben über Hunderte Millionen Jahre erhalten und liegen in den heutigen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Gesteinsschichten</span>.</p>
 
 <h3>Snowball Earth und die Eiszeit-These</h3>
 <p>Eine vierte Theorie, kontrovers diskutiert, sieht den Auslöser in einer globalen <span class="vocab-hl" title="📖 Vokabel aus der Vorentlastung">Eiszeit</span>. Die <em>Snowball-Earth-Hypothese</em>, 1992 von Joseph Kirschvink (Caltech) formuliert, geht davon aus, dass die Erde im Cryogenium (vor 720 bis 635 Millionen Jahren) zweimal vollständig eingefroren war — die Pole bis zum Äquator. Nach dem Auftauen waren die Meere mit gelösten Mineralien gesättigt, die Atmosphäre mit CO₂ angereichert. Die explosionsartige Erholung des Lebens nach dieser Katastrophe soll die kambrische Explosion mit ausgelöst haben. Die Theorie ist umstritten — geologische Spuren der vollständigen Vereisung sind nicht überall zu finden — aber sie hat sich in den letzten zwei Jahrzehnten zunehmend durchgesetzt.</p>
@@ -833,7 +861,9 @@ var satzbauData = [
     valid: [['Trilobiten', 'waren', 'während', 'des', 'gesamten', 'Paläozoikums', 'weit', 'verbreitet', ',', 'bevor', 'sie', 'am', 'Ende', 'vollständig', 'ausstarben']],
     punct: '.' }
 ];
-var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌳 the evolution", "artikel": "die", "de": "Evolution", "plural": "Evolutionen"}, {"id": 2, "type": "n", "en": "🦴 the fossil", "artikel": "das", "de": "Fossil", "plural": "Fossilien"}, {"id": 3, "type": "n", "en": "🧬 the multicellular organism", "artikel": "der", "de": "Mehrzeller", "plural": "Mehrzeller"}, {"id": 4, "type": "n", "en": "🪨 the rock layer", "artikel": "die", "de": "Gesteinsschicht", "plural": "Gesteinsschichten"}, {"id": 5, "type": "n", "en": "❄️ the ice age", "artikel": "die", "de": "Eiszeit", "plural": "Eiszeiten"}, {"id": 6, "type": "n", "en": "⚔️ the arms race", "artikel": "das", "de": "Wettrüsten", "plural": "–"}, {"id": 7, "type": "n", "en": "☀️ the ozone layer", "artikel": "die", "de": "Ozonschicht", "plural": "–"}, {"id": 8, "type": "n", "en": "🦕 the trilobite", "artikel": "der", "de": "Trilobit", "plural": "Trilobiten"}, {"id": 9, "type": "n", "en": "🐚 the shell", "artikel": "die", "de": "Schale", "plural": "Schalen"}, {"id": 10, "type": "n", "en": "🌋 the volcanic eruption", "artikel": "der", "de": "Vulkanausbruch", "plural": "Vulkanausbrüche"}, {"id": 11, "type": "adj", "en": "💨 aerobic", "artikel": "", "de": "aerob", "plural": "–"}, {"id": 12, "type": "adj", "en": "💀 extinct", "artikel": "", "de": "ausgestorben", "plural": "–"}, {"id": 13, "type": "v", "en": "💀 to die out", "artikel": "", "de": "aussterben", "plural": "–"}, {"id": 14, "type": "v", "en": "🔄 to adapt", "artikel": "", "de": "anpassen", "plural": "–"}];
+var WORTSCHATZ = [{"id": 1, "type": "n", "en": "🌳 the evolution", "artikel": "die", "de": "Evolution", "plural": "Evolutionen"}, {"id": 2, "type": "n", "en": "🦴 the fossil", "artikel": "das", "de": "Fossil", "plural": "Fossilien"}, {"id": 3, "type": "n", "en": "🧬 the multicellular organism", "artikel": "der", "de": "Mehrzeller", "plural": "Mehrzeller"}, {"id": 4, "type": "n", "en": "🪨 the rock layer", "artikel": "die", "de": "Gesteinsschicht", "plural": "Gesteinsschichten"}, {"id": 5, "type": "n", "en": "❄️ the ice age", "artikel": "die", "de": "Eiszeit", "plural": "Eiszeiten"}, {"id": 6, "type": "n", "en": "⚔️ the arms race", "artikel": "das", "de": "Wettrüsten", "plural": "–"}, {"id": 7, "type": "n", "en": "☀️ the ozone layer", "artikel": "die", "de": "Ozonschicht", "plural": "–"}, {"id": 8, "type": "n", "en": "🦕 the trilobite", "artikel": "der", "de": "Trilobit", "plural": "Trilobiten"}, {"id": 9, "type": "n", "en": "🐚 the shell", "artikel": "die", "de": "Schale", "plural": "Schalen"}, {"id": 10, "type": "n", "en": "🌋 the volcanic eruption", "artikel": "der", "de": "Vulkanausbruch", "plural": "Vulkanausbrüche"}, {"id": 11, "type": "adj", "en": "💨 aerobic", "artikel": "", "de": "aerob", "plural": "–"}, {"id": 12, "type": "adj", "en": "💀 extinct", "artikel": "", "de": "ausgestorben", "plural": "–"}, {"id": 13, "type": "v", "en": "💀 to die out", "artikel": "", "de": "aussterben", "plural": "–"}, {"id": 14, "type": "v", "en": "🔄 to adapt", "artikel": "", "de": "anpassen", "plural": "–"}
+ ,{"id": "rw67", "type": "p", "en": "💬 to take sb. to one's heart", "de": "ins Herz schließen", "plural": ""} /*RW*/
+];
 
 var BEST_KEY = 'best_3055RC1_3_';
 var _tv = {}, _ti = {}, _tr = {};
@@ -1783,6 +1813,7 @@ var SP_DATA = [
   ],
   "loesung": "anpassen"
  }
+ ,{"cue": "💬 to take sb. to one's heart", "luecke": "", "ok": ["schließ|herz", "schloss|herz", "geschlossen|herz"], "loesung": "ins Herz schließen (jemanden sehr lieb gewinnen)"} /*RW*/
 ];
 // ======== SPRECH-TRAINER GENERISCH (mündlicher Abruf unter Zeitdruck) — FB-SPRECH-GENERIC ========
 // Daten kommen aus SP_DATA (pro Lektion): { cue, luecke?, hint?, ok:[Wortanfänge], loesung, beispiel? }
@@ -1956,6 +1987,41 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+</script>
+<script id="redewendungen-daten" type="application/json">[{"nr": 67, "grundform": "jn. ins Herz schließen", "bedeutung": "jemanden sehr lieb gewinnen", "bild": "Man schließt jemanden in sein Herz ein und behält ihn dort.", "register_text": "✅ Passt überall – auch im Bericht oder Vortrag", "hinweis": "", "beispiel": "Die Kinder haben die neue Lehrerin sofort ins Herz geschlossen."}]</script>
+<script id="redewendung-js">/* REDEWENDUNG-BAUSTEIN v2 */
+(function(){
+  var D={};try{JSON.parse(document.getElementById('redewendungen-daten').textContent).forEach(function(r){D[r.nr]=r;});}catch(e){}
+  var pop=null,aktiv=null;
+  function teile(nr){return document.querySelectorAll('.idiom[data-nr="'+nr+'"]');}
+  function zu(){if(pop){pop.remove();pop=null;} if(aktiv){teile(aktiv).forEach(function(x){x.classList.remove('idiom-aktiv');});aktiv=null;}}
+  function auf(el){
+    var nr=el.getAttribute('data-nr'),r=D[nr]; if(!r) return;
+    zu(); aktiv=nr; teile(nr).forEach(function(x){x.classList.add('idiom-aktiv');});
+    pop=document.createElement('div'); pop.className='idiom-pop'; pop.setAttribute('role','dialog');
+    var h=document.createElement('h4'); h.textContent='💬 '+r.grundform; pop.appendChild(h);
+    function zeile(l,v,k){if(!v)return;var p=document.createElement('p');if(k)p.className=k;var b=document.createElement('span');b.className='lbl';b.textContent=l+' ';p.appendChild(b);p.appendChild(document.createTextNode(v));pop.appendChild(p);}
+    zeile('Bedeutung:',r.bedeutung); zeile('Das Bild dahinter:',r.bild);
+    zeile('Wo sagt man das?',r.register_text); zeile('⚠️',r.hinweis,'warn'); zeile('Beispiel:',r.beispiel);
+    document.body.appendChild(pop);
+    var q=el.getBoundingClientRect(),w=document.documentElement.clientWidth;
+    pop.style.left=Math.max(8,Math.min(window.scrollX+q.left,window.scrollX+w-pop.offsetWidth-12))+'px';
+    pop.style.top=(window.scrollY+q.bottom+8)+'px';
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('.idiom'):null;
+    if(el){e.stopPropagation(); if(aktiv===el.getAttribute('data-nr')){zu();}else{auf(el);} return;}
+    if(pop&&!pop.contains(e.target)) zu();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){zu();return;}
+    var el=document.activeElement;
+    if((e.key==='Enter'||e.key===' ')&&el&&el.classList&&el.classList.contains('idiom')){e.preventDefault();auf(el);}
+  });
+  window.addEventListener('resize',zu);
+  function wsMark(){document.querySelectorAll('#wortschatzContainer .luecken-item, .ws-item').forEach(function(r){var f=r.firstElementChild;if(f&&f.textContent.indexOf('\uD83D\uDCAC')!==-1)r.classList.add('ws-rw');});}
+  wsMark();if(window.MutationObserver)new MutationObserver(function(){wsMark();}).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>
